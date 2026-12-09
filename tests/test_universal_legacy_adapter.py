@@ -1,0 +1,31 @@
+import json
+import sys
+import unittest
+from pathlib import Path
+from jsonschema import Draft202012Validator, FormatChecker
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from export_universal_legacy_observations import convert
+
+class AdapterTests(unittest.TestCase):
+    def test_complete_accounting_and_schema(self):
+        ledger = json.loads((ROOT / "data/ibera_direct_feeding_evidence_v56.json").read_text(encoding="utf-8"))
+        schema = json.loads((ROOT / "data/universal_feeding_observation.schema.json").read_text(encoding="utf-8"))
+        validator = Draft202012Validator(schema, format_checker=FormatChecker())
+        result = convert(ledger)
+        self.assertEqual(len(result["records"]) + len(result["blocked"]), len(ledger["observations"]))
+        self.assertEqual(len(result["records"]), 4)
+        self.assertEqual(len(result["blocked"]), 6)
+        self.assertEqual(result, convert(ledger))
+        self.assertEqual(len({r["record_id"] for r in result["records"]}), 4)
+        for record in result["records"]:
+            validator.validate(record)
+            self.assertEqual(record["food"]["taxon"]["rank"], "genus")
+            self.assertEqual(record["review_status"], "candidate")
+            self.assertIsNone(record["safety_verdict"])
+        for blocked in result["blocked"]:
+            self.assertEqual(blocked["reason"], "missing_source_url")
+
+if __name__ == "__main__":
+    unittest.main()
