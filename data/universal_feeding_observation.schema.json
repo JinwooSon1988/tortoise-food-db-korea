@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Universal feeding evidence observation v1",
+  "type": "object",
+  "required": [
+    "record_id",
+    "consumer",
+    "food",
+    "event",
+    "setting",
+    "source",
+    "review_status",
+    "safety_verdict"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "consumer": {
+      "type": "object",
+      "required": [
+        "scientific_name",
+        "rank",
+        "identifier"
+      ],
+      "properties": {
+        "scientific_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "rank": {
+          "enum": [
+            "species",
+            "subspecies",
+            "genus",
+            "family",
+            "higher",
+            "unresolved"
+          ]
+        },
+        "identifier": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "food": {
+      "type": "object",
+      "required": [
+        "kind",
+        "label",
+        "taxon",
+        "part"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "organism",
+            "processed_food",
+            "formulated_feed",
+            "mineral",
+            "other",
+            "unresolved"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "taxon": {
+          "anyOf": [
+            {
+              "type": "object",
+              "required": [
+                "scientific_name",
+                "rank",
+                "identifier"
+              ],
+              "properties": {
+                "scientific_name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "rank": {
+                  "enum": [
+                    "species",
+                    "subspecies",
+                    "genus",
+                    "family",
+                    "higher",
+                    "unresolved"
+                  ]
+                },
+                "identifier": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                }
+              },
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "part": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "event": {
+      "enum": [
+        "observed_ingestion",
+        "offered_only",
+        "dietary_detection",
+        "reported_ingestion",
+        "experimental_diet",
+        "refusal",
+        "habitat_presence",
+        "unresolved"
+      ]
+    },
+    "setting": {
+      "enum": [
+        "wild",
+        "captive",
+        "laboratory",
+        "human_study",
+        "unresolved"
+      ]
+    },
+    "life_stage": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "url",
+        "locator",
+        "license"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "doi": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "review_status": {
+      "enum": [
+        "candidate",
+        "source_verified",
+        "rejected"
+      ]
+    },
+    "safety_verdict": {
+      "type": "null"
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "review_status": {
+            "const": "source_verified"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "source": {
+            "properties": {
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
