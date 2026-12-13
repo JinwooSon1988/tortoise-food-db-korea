@@ -10,8 +10,8 @@ def species(key, name, **extra):
 class IntakeTests(unittest.TestCase):
     def run_pages(self, pages):
         def get(path, params):
-            if path == "species/match":
-                return dict(rank="CLASS", canonicalName="Reptilia", matchType="EXACT", usageKey=358)
+            if path == "species/358":
+                return dict(rank="CLASS", canonicalName="Reptilia", taxonomicStatus="ACCEPTED", key=358)
             return pages[params["offset"]]
         return collect(get)
     def test_pagination_and_no_inference(self):
