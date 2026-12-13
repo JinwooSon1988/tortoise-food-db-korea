@@ -13,10 +13,10 @@ def fetch(path, params):
         return json.load(response)
 
 def collect(get):
-    match = get("species/match", {"name": "Reptilia", "rank": "CLASS", "kingdom": "Animalia"})
-    if match.get("rank") != "CLASS" or match.get("canonicalName") != "Reptilia" or match.get("matchType") != "EXACT" or not isinstance(match.get("usageKey"), int):
-        raise ValueError("Unresolved reptile class")
-    key = match["usageKey"]
+    match = get("species/358", {})
+    if match.get("rank") != "CLASS" or match.get("canonicalName") != "Reptilia" or match.get("taxonomicStatus") != "ACCEPTED" or match.get("key") != 358:
+        raise ValueError("Unresolved reptile class: " + json.dumps(match))
+    key = match["key"]
     rows, names, rejected = {}, {}, []
     offset = 0
     while True:
