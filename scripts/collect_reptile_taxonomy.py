@@ -13,36 +13,41 @@ def fetch(path, params):
         return json.load(response)
 
 def collect(get):
-    match = get("species/358", {})
-    if match.get("rank") != "CLASS" or match.get("canonicalName") != "Reptilia" or match.get("taxonomicStatus") != "ACCEPTED" or match.get("key") != 358:
-        raise ValueError("Unresolved reptile class: " + json.dumps(match))
-    key = match["key"]
-    rows, names, rejected = {}, {}, []
-    offset = 0
-    while True:
-        page = get("species/search", {"higherTaxonKey": key, "rank": "SPECIES", "status": "ACCEPTED", "datasetKey": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c", "limit": 1000, "offset": offset})
-        results = page["results"]
-        if not isinstance(results, list) or not isinstance(page.get("endOfRecords"), bool):
-            raise ValueError("Malformed GBIF page")
-        for item in results:
-            name, ident = item.get("canonicalName", ""), item.get("key")
-            if item.get("rank") != "SPECIES" or item.get("taxonomicStatus") != "ACCEPTED" or item.get("classKey") != key or not isinstance(ident, int) or not re.fullmatch(r"[A-Z][a-z-]+ [a-z][a-z-]+", name):
-                rejected.append({"key": ident, "name": name, "reason": "identity_or_scope"})
-                continue
-            if ident in rows or name.casefold() in names:
-                raise ValueError("Duplicate species identity; inspect pagination or taxonomy")
-            names[name.casefold()] = ident
-            rows[ident] = {"scientific_name": name, "taxon_id": "gbif:" + str(ident), "source_url": "https://www.gbif.org/species/" + str(ident), "order": item.get("order"), "family": item.get("family"), "identity_status": "taxonomy_candidate", "diet_categories": [], "feeding_verdict": None}
-        if page["endOfRecords"]:
-            break
-        if not results:
-            raise ValueError("Unexpected empty intermediate page")
-        offset += len(results)
-        if offset >= 100000:
-            raise ValueError("Pagination safety bound exceeded")
+    groups = ("Crocodylia", "Squamata", "Testudines", "Sphenodontia")
+    rows, names, rejected, keys = {}, {}, [], {}
+    for group in groups:
+        match = get("species/match", {"name": group, "kingdom": "Animalia"})
+        if match.get("canonicalName") != group or match.get("matchType") != "EXACT" or match.get("status") != "ACCEPTED" or match.get("rank") not in ("CLASS", "ORDER") or not isinstance(match.get("usageKey"), int):
+            raise ValueError("Unresolved reptile group: " + json.dumps(match))
+        key = match["usageKey"]
+        if key in keys.values():
+            raise ValueError("Duplicate group key")
+        keys[group] = key
+        offset = 0
+        while True:
+            page = get("species/search", {"higherTaxonKey": key, "rank": "SPECIES", "status": "ACCEPTED", "datasetKey": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c", "limit": 1000, "offset": offset})
+            results = page["results"]
+            if not isinstance(results, list) or not isinstance(page.get("endOfRecords"), bool):
+                raise ValueError("Malformed GBIF page")
+            for item in results:
+                name, ident = item.get("canonicalName", ""), item.get("key")
+                if item.get("rank") != "SPECIES" or item.get("taxonomicStatus") != "ACCEPTED" or key not in (item.get("classKey"), item.get("orderKey")) or not isinstance(ident, int) or not re.fullmatch(r"[A-Z][a-z-]+ [a-z][a-z-]+", name):
+                    rejected.append({"key": ident, "name": name, "group": group, "reason": "identity_or_scope"})
+                    continue
+                if ident in rows or name.casefold() in names:
+                    raise ValueError("Duplicate species identity; inspect pagination or taxonomy")
+                names[name.casefold()] = ident
+                rows[ident] = {"scientific_name": name, "taxon_id": "gbif:" + str(ident), "source_url": "https://www.gbif.org/species/" + str(ident), "reptile_group": group, "order": item.get("order"), "family": item.get("family"), "identity_status": "taxonomy_candidate", "diet_categories": [], "feeding_verdict": None}
+            if page["endOfRecords"]:
+                break
+            if not results:
+                raise ValueError("Unexpected empty intermediate page")
+            offset += len(results)
+            if offset >= 100000:
+                raise ValueError("Pagination safety bound exceeded")
     if not rows:
         raise ValueError("No reptile species returned")
-    return {"scope": "research_only_taxonomy_not_feeding_evidence", "source": "GBIF Backbone Taxonomy", "class_key": key, "record_count": len(rows), "rejected": rejected, "records": sorted(rows.values(), key=lambda r: r["scientific_name"])}
+    return {"scope": "research_only_taxonomy_not_feeding_evidence", "source": "GBIF Backbone Taxonomy", "group_keys": keys, "record_count": len(rows), "rejected": rejected, "records": sorted(rows.values(), key=lambda r: r["scientific_name"])}
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
