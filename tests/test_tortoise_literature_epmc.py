@@ -130,5 +130,28 @@ class EuropePMCTests(unittest.TestCase):
             self.assertFalse((root / "leads.jsonl").exists())
 
 
+    def test_custom_query_matrix_preserves_provenance(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            queries = ("Squamata diet", "Testudines feeding")
+            def fetcher(query, size):
+                return [{"source": "MED", "id": "123", "title": "Reptile study"}]
+            counts = collect(root / "leads.jsonl", root / "report.json", fetcher=fetcher, queries=queries)
+            self.assertEqual(counts["queries"], 2)
+            self.assertEqual(counts["raw_hits"], 2)
+            self.assertEqual(counts["unique_publications"], 1)
+            row = json.loads((root / "leads.jsonl").read_text())
+            self.assertEqual(row["matching_queries"], list(queries))
+            self.assertIsNone(row["feeding_verdict"])
+
+    def test_invalid_query_sets_fail_before_network(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for queries in ((), ("",), ("diet", "diet")):
+                with self.assertRaisesRegex(ValueError, "invalid query set"):
+                    collect(root / "leads.jsonl", root / "report.json", queries=queries,
+                            fetcher=lambda *args: self.fail("network called"))
+            self.assertFalse((root / "leads.jsonl").exists())
+
 if __name__ == "__main__":
     unittest.main()
