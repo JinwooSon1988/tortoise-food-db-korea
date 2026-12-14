@@ -1,0 +1,32 @@
+name: Reptile taxonomy intake
+on:
+  pull_request:
+    paths:
+      - scripts/collect_reptile_taxonomy.py
+      - tests/test_reptile_taxonomy_intake.py
+      - .github/workflows/reptile-taxonomy-intake.yml
+  push:
+    branches: [main]
+    paths:
+      - scripts/collect_reptile_taxonomy.py
+      - .github/workflows/reptile-taxonomy-intake.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m py_compile scripts/collect_reptile_taxonomy.py
+      - run: python tests/test_reptile_taxonomy_intake.py
+      - run: python scripts/collect_reptile_taxonomy.py --output research-output/reptile-taxonomy.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reptile-taxonomy-research-only
+          path: research-output/reptile-taxonomy.json
+          retention-days: 90
