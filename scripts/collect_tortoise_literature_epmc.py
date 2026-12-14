@@ -93,20 +93,22 @@ def fetch_pages(query, page_size, max_pages=3, opener=urlopen):
     return rows
 
 
-def collect(output, report, workers=12, page_size=100, fetcher=None, max_pages=3):
+def collect(output, report, workers=12, page_size=100, fetcher=None, max_pages=3, queries=QUERIES):
     if not 1 <= workers <= 12 or not 1 <= page_size <= 1000 or not 1 <= max_pages <= 10:
         raise ValueError("invalid concurrency or page size")
     if output.resolve() == report.resolve() or output.exists() or report.exists():
         raise ValueError("distinct new output and report paths required")
     if fetcher is None:
         fetcher = lambda query, size: fetch_pages(query, size, max_pages=max_pages)
+    if not queries or len(set(queries)) != len(queries) or any(not isinstance(q, str) or not q.strip() for q in queries):
+        raise ValueError("invalid query set")
     # Fail closed: all searches must succeed before publishing anything.
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
-        futures = [pool.submit(fetcher, query, page_size) for query in QUERIES]
+        futures = [pool.submit(fetcher, query, page_size) for query in queries]
         results = [future.result() for future in futures]
     unique = {}
     occurrences = 0
-    for query, articles in zip(QUERIES, results):
+    for query, articles in zip(queries, results):
         for article in articles:
             occurrences += 1
             if not isinstance(article, dict):
@@ -160,7 +162,7 @@ def collect(output, report, workers=12, page_size=100, fetcher=None, max_pages=3
         fd2, tmp2 = tempfile.mkstemp(prefix=".epmc-report-", dir=report.parent)
         try:
             with os.fdopen(fd2, "w", encoding="utf-8") as stream:
-                json.dump({"queries": len(QUERIES), "raw_hits": occurrences, "unique_publications": len(unique), "with_abstract": abstract_count,
+                json.dump({"queries": len(queries), "raw_hits": occurrences, "unique_publications": len(unique), "with_abstract": abstract_count,
                            "status": "unmatched_literature_leads_only",
                            "note": "No plant, tortoise species or feeding verdict inferred from search results."},
                           stream, indent=2)
@@ -173,7 +175,7 @@ def collect(output, report, workers=12, page_size=100, fetcher=None, max_pages=3
     finally:
         if os.path.exists(tmp):
             os.unlink(tmp)
-    return {"queries": len(QUERIES), "raw_hits": occurrences, "unique_publications": len(unique),
+    return {"queries": len(queries), "raw_hits": occurrences, "unique_publications": len(unique),
             "with_abstract": abstract_count}
 
 
