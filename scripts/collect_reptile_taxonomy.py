@@ -1,16 +1,29 @@
 #!/usr/bin/env python3
 """Research-only GBIF accepted reptile species intake; no dietary inference."""
 import argparse
+import http.client
+import time
+import urllib.error
 import json
 import re
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
-def fetch(path, params):
+def fetch(path, params, opener=urllib.request.urlopen, sleep=time.sleep):
     url = "https://api.gbif.org/v1/" + path + "?" + urllib.parse.urlencode(params)
-    with urllib.request.urlopen(url, timeout=60) as response:
-        return json.load(response)
+    for attempt in range(5):
+        try:
+            request = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "GeobukbapResearch/1.0"})
+            with opener(request, timeout=60) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == 4:
+                raise
+        except (http.client.IncompleteRead, urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError):
+            if attempt == 4:
+                raise
+        sleep(min(30, 2 ** (attempt + 1)))
 
 def collect(get):
     groups = ("Crocodylia", "Squamata", "Testudines", "Sphenodontia")
@@ -25,7 +38,8 @@ def collect(get):
         keys[group] = key
         offset = 0
         while True:
-            page = get("species/search", {"higherTaxonKey": key, "rank": "SPECIES", "status": "ACCEPTED", "datasetKey": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c", "limit": 1000, "offset": offset})
+            page = get("species/search", {"higherTaxonKey": key, "rank": "SPECIES", "status": "ACCEPTED", "datasetKey": "d7dddbf4-2cf0-4f39-9b2a-bb099caae36c", "limit": 250, "offset": offset})
+            print(f"GBIF {group} offset={offset}", flush=True)
             results = page["results"]
             if not isinstance(results, list) or not isinstance(page.get("endOfRecords"), bool):
                 raise ValueError("Malformed GBIF page")
