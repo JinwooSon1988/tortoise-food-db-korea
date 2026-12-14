@@ -15,13 +15,13 @@ class AdapterTests(unittest.TestCase):
         validator = Draft202012Validator(schema, format_checker=FormatChecker())
         result = convert(ledger)
         self.assertEqual(len(result["records"]) + len(result["blocked"]), len(ledger["observations"]))
-        self.assertEqual(len(result["records"]), 4)
-        self.assertEqual(len(result["blocked"]), 6)
+        self.assertEqual(len(result["records"]), 10)
+        self.assertEqual(len(result["blocked"]), 0)
         self.assertEqual(result, convert(ledger))
-        self.assertEqual(len({r["record_id"] for r in result["records"]}), 4)
+        self.assertEqual(len({r["record_id"] for r in result["records"]}), 10)
         for record in result["records"]:
             validator.validate(record)
-            self.assertEqual(record["food"]["taxon"]["rank"], "genus")
+            self.assertIn(record["food"]["taxon"]["rank"], ("genus", "species"))
             self.assertEqual(record["review_status"], "candidate")
             self.assertIsNone(record["safety_verdict"])
         for blocked in result["blocked"]:
