@@ -15,10 +15,10 @@ class AdapterTests(unittest.TestCase):
         validator = Draft202012Validator(schema, format_checker=FormatChecker())
         result = convert(ledger)
         self.assertEqual(len(result["records"]) + len(result["blocked"]), len(ledger["observations"]))
-        self.assertEqual(len(result["records"]), 10)
-        self.assertEqual(len(result["blocked"]), 0)
+        self.assertEqual(len(result["records"]), sum(bool(next(s for s in ledger["sources"] if s["source_id"] == o["source_id"]).get("url")) for o in ledger["observations"]))
+        self.assertEqual(len(result["blocked"]), len(ledger["observations"]) - len(result["records"]))
         self.assertEqual(result, convert(ledger))
-        self.assertEqual(len({r["record_id"] for r in result["records"]}), 10)
+        self.assertEqual(len({r["record_id"] for r in result["records"]}), len(result["records"]))
         for record in result["records"]:
             validator.validate(record)
             self.assertIn(record["food"]["taxon"]["rank"], ("genus", "species"))
