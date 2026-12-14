@@ -27,5 +27,23 @@ class AdapterTests(unittest.TestCase):
         for blocked in result["blocked"]:
             self.assertEqual(blocked["reason"], "missing_source_url")
 
+    def test_duplicate_observation_rejected(self):
+        ledger = json.loads((ROOT / "data/ibera_direct_feeding_evidence_v56.json").read_text(encoding="utf-8"))
+        ledger["observations"].append(ledger["observations"][0].copy())
+        with self.assertRaisesRegex(ValueError, "Duplicate observation"):
+            convert(ledger)
+
+    def test_verdict_enabled_ledger_rejected(self):
+        ledger = json.loads((ROOT / "data/ibera_direct_feeding_evidence_v56.json").read_text(encoding="utf-8"))
+        ledger["feeding_verdict_use"] = True
+        with self.assertRaisesRegex(ValueError, "observation-only"):
+            convert(ledger)
+
+    def test_duplicate_source_rejected(self):
+        ledger = json.loads((ROOT / "data/ibera_direct_feeding_evidence_v56.json").read_text(encoding="utf-8"))
+        ledger["sources"].append(ledger["sources"][0].copy())
+        with self.assertRaisesRegex(ValueError, "Duplicate source IDs"):
+            convert(ledger)
+
 if __name__ == "__main__":
     unittest.main()
