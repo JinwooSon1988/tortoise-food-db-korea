@@ -1,8 +1,10 @@
 import sys
+import io
+import http.client
 import unittest
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from collect_reptile_taxonomy import collect
+from collect_reptile_taxonomy import collect, fetch
 
 def species(key, name, **extra):
     return dict(key=key, canonicalName=name, rank="SPECIES", taxonomicStatus="ACCEPTED", classKey=358, **extra)
@@ -21,6 +23,16 @@ class IntakeTests(unittest.TestCase):
         result = self.run_pages({0: dict(results=[species(1,"Testudo graeca")],endOfRecords=False),1:dict(results=[species(2,"Python regius")],endOfRecords=True)})
         self.assertEqual(result["record_count"],2)
         self.assertTrue(all(r["feeding_verdict"] is None and not r["diet_categories"] for r in result["records"]))
+    def test_interrupted_response_retried(self):
+        calls, waits = [], []
+        def opener(request, timeout):
+            calls.append(request.full_url)
+            if len(calls) == 1:
+                raise http.client.IncompleteRead(b"partial")
+            return io.BytesIO(b'{"results":[]}')
+        self.assertEqual(fetch("species/search", {}, opener, waits.append), {"results":[]})
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(waits, [2])
     def test_duplicate_fails(self):
         with self.assertRaises(ValueError):
             self.run_pages({0:dict(results=[species(1,"Testudo graeca"),species(1,"Testudo graeca")],endOfRecords=True)})
