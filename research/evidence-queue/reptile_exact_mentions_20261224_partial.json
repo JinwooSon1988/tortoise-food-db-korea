@@ -1,0 +1,71 @@
+{
+  "scope": "research_only_exact_name_mentions",
+  "feeding_verdict_use": false,
+  "taxonomy_groups": [
+    "Crocodylia",
+    "Sphenodontia",
+    "Testudines"
+  ],
+  "missing_groups": [
+    "Squamata"
+  ],
+  "taxonomy_records": 1419,
+  "publications_screened": 1333,
+  "publication_records_with_match": 125,
+  "distinct_matched_taxa": 74,
+  "mention_pairs": 179,
+  "taxonomy_flags": {
+    "true": 910,
+    "unknown": 143,
+    "false": 366
+  },
+  "mention_flags": {
+    "false": 165,
+    "unknown": 6,
+    "true": 8
+  },
+  "matched_taxa_by_flag": {
+    "false": 62,
+    "true": 8,
+    "unknown": 4
+  },
+  "priority_counts": {
+    "first_review_title_topic": 14,
+    "review_topic_mention": 83,
+    "low_priority_mention": 68,
+    "verify_extinction_status": 6,
+    "archive_extinct_flag": 8
+  },
+  "literature_queries_completed": 60,
+  "literature_queries_possibly_capped": 5,
+  "note": "Exact accepted binomial in title/abstract only. No synonym expansion, feeding-event inference, or safety assessment. GBIF extinct flag unverified independently.",
+  "input_artifacts": {
+    "literature": "artifact455.zip",
+    "taxonomy": [
+      "reptile-taxonomy-order-Crocodylia.zip",
+      "reptile-taxonomy-order-Sphenodontia.zip",
+      "reptile-taxonomy-order-Testudines.zip"
+    ]
+  },
+  "source_runs": {
+    "literature": {
+      "run_id": 51524010010,
+      "artifact_id": 17743315797
+    },
+    "taxonomy": {
+      "run_id": 51524318883,
+      "artifact_ids": {
+        "Crocodylia": 17742957120,
+        "Sphenodontia": 17742727983,
+        "Testudines": 17743057394
+      }
+    }
+  },
+  "input_sha256": {
+    "artifact455.zip": "246b4f5eac8bde416f3c084134974be6b496fe6d41478de1ae30b1339a343b46",
+    "reptile-taxonomy-order-Crocodylia.zip": "a9ae662addb89db09f4ff60657e2833c824873663869c875ccfedd058ede3755",
+    "reptile-taxonomy-order-Sphenodontia.zip": "8a75194e44803fbf9a24481abdbaec063f1a3b54a9d38664baeb54bc3e09baf0",
+    "reptile-taxonomy-order-Testudines.zip": "3a658221b0573665b2f1068132572bf1fd40881bb9c1cb07a8565319ffd07d90"
+  },
+  "csv_sha256": "7c5ff6c724a3b8ad263755498e78eef7a9f2d379c79406bad0dc0c358c95db5c"
+}
