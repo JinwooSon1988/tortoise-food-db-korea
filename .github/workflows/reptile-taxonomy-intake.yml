@@ -4,6 +4,7 @@ on:
     paths:
       - scripts/collect_reptile_taxonomy.py
       - tests/test_reptile_taxonomy_intake.py
+      - tests/test_reptile_taxonomy_resume.py
       - .github/workflows/reptile-taxonomy-intake.yml
   push:
     branches: [main]
@@ -13,20 +14,80 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: reptile-taxonomy-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
-  intake:
+  qa:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m py_compile scripts/collect_reptile_taxonomy.py
-      - run: python tests/test_reptile_taxonomy_intake.py
-      - run: python scripts/collect_reptile_taxonomy.py --output research-output/reptile-taxonomy.json
+      - run: python -m unittest discover -s tests -p 'test_reptile_taxonomy*.py'
+  intake:
+    needs: qa
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        group: [Crocodylia, Squamata, Testudines, Sphenodontia]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore group checkpoints from this run only
+        uses: actions/cache/restore@v4
+        with:
+          path: research-output/checkpoints/
+          key: reptile-taxonomy-${{ github.run_id }}-${{ matrix.group }}-${{ hashFiles('scripts/collect_reptile_taxonomy.py') }}-${{ github.run_attempt }}
+          restore-keys: |
+            reptile-taxonomy-${{ github.run_id }}-${{ matrix.group }}-${{ hashFiles('scripts/collect_reptile_taxonomy.py') }}-
+      - name: Collect exact group with a soft deadline before runner termination
+        run: python scripts/collect_reptile_taxonomy.py --group "${{ matrix.group }}" --output research-output/reptile-taxonomy.json --checkpoints research-output/checkpoints --soft-time-limit 2700
+      - name: Save successful pages even if collection did not complete
+        if: always() && !cancelled()
+        uses: actions/cache/save@v4
+        with:
+          path: research-output/checkpoints/
+          key: reptile-taxonomy-${{ github.run_id }}-${{ matrix.group }}-${{ hashFiles('scripts/collect_reptile_taxonomy.py') }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always() && !cancelled()
+        with:
+          name: reptile-taxonomy-order-${{ matrix.group }}
+          path: research-output/
+          overwrite: true
+          if-no-files-found: warn
+          retention-days: 90
+  consolidate:
+    needs: intake
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: reptile-taxonomy-order-*
+          path: group-artifacts/
+      - name: Verify all groups and reject cross-group conflicts
+        run: |
+          python scripts/collect_reptile_taxonomy.py --merge-inputs \
+            group-artifacts/reptile-taxonomy-order-Crocodylia/reptile-taxonomy.json \
+            group-artifacts/reptile-taxonomy-order-Squamata/reptile-taxonomy.json \
+            group-artifacts/reptile-taxonomy-order-Testudines/reptile-taxonomy.json \
+            group-artifacts/reptile-taxonomy-order-Sphenodontia/reptile-taxonomy.json \
+            --output research-output/reptile-taxonomy.json
       - uses: actions/upload-artifact@v4
         with:
           name: reptile-taxonomy-research-only
           path: research-output/reptile-taxonomy.json
+          overwrite: true
+          if-no-files-found: error
           retention-days: 90
