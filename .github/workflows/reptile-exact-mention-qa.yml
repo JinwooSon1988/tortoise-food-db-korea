@@ -1,0 +1,27 @@
+name: Reptile exact mention QA
+on:
+  pull_request:
+    paths:
+      - 'scripts/match_reptile_literature_taxa.py'
+      - 'tests/test_match_reptile_literature_taxa.py'
+      - 'research/evidence-queue/reptile_exact_mentions_*'
+      - '.github/workflows/reptile-exact-mention-qa.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/match_reptile_literature_taxa.py'
+      - 'tests/test_match_reptile_literature_taxa.py'
+      - 'research/evidence-queue/reptile_exact_mentions_*'
+      - '.github/workflows/reptile-exact-mention-qa.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p 'test_match_reptile_literature_taxa.py' -v
