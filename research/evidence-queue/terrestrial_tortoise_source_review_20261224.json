@@ -1,0 +1,1032 @@
+{
+  "schema_version": 1,
+  "scope": "research_only_terrestrial_tortoise_review",
+  "source_queue": "research/evidence-queue/reptile_exact_mentions_20261224_full.csv",
+  "source_queue_sha256": "70d4f72367295585ed52a03ab172b4cdbd7b0f92bf96fcb482d3bba7bccf2570",
+  "review_date": "2026-12-24",
+  "selection_note": "Exact genus allowlist for known terrestrial tortoise genera present in the existing queue; not a comprehensive taxonomy determination.",
+  "selected_pair_count": 28,
+  "unique_publication_count": 17,
+  "review_level_counts": {
+    "fulltext": 5,
+    "abstract": 11,
+    "publisher_abstract": 1
+  },
+  "observation_count": 18,
+  "source_count_with_observations": 5,
+  "feeding_verdict_use": false,
+  "public_eligible": false,
+  "reviews": [
+    {
+      "source_database": "MED",
+      "source_record_id": "33193160",
+      "doi": "10.3389/fmicb.2020.569249",
+      "discovery_url": "https://europepmc.org/article/MED/33193160",
+      "matched_taxa": [
+        {
+          "name": "Aldabrachelys gigantea",
+          "taxon_id": "gbif:7696021",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "fulltext",
+      "disposition": "managed_diet_context",
+      "summary": "Wild access and managed foods differ across three locations; banana leaves provided to visitors for feeding at the botanical garden. Individual consumption not recorded.",
+      "source_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.569249/full",
+      "source_locator": "Materials and methods: Environment and Housing",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "40520638",
+      "doi": "10.7717/peerj.19566",
+      "discovery_url": "https://europepmc.org/article/MED/40520638",
+      "matched_taxa": [
+        {
+          "name": "Aldabrachelys gigantea",
+          "taxon_id": "gbif:7696021",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "fulltext",
+      "disposition": "general_diet_context",
+      "summary": "Microbiota differs by environment; leaves and branches mentioned, but individual specific plant intake not established.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12164811/",
+      "source_locator": "Discussion: geolocation and diet",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42787156",
+      "doi": "10.3389/fmicb.2026.1861012",
+      "discovery_url": "https://europepmc.org/article/MED/42787156",
+      "matched_taxa": [
+        {
+          "name": "Centrochelys sulcata",
+          "taxon_id": "gbif:2441533",
+          "gbif_extinct_flag": "false"
+        },
+        {
+          "name": "Chelonoidis carbonarius",
+          "taxon_id": "gbif:9533689",
+          "gbif_extinct_flag": "false"
+        },
+        {
+          "name": "Chelonoidis denticulatus",
+          "taxon_id": "gbif:5220281",
+          "gbif_extinct_flag": "false"
+        },
+        {
+          "name": "Gopherus agassizii",
+          "taxon_id": "gbif:2441814",
+          "gbif_extinct_flag": "false"
+        },
+        {
+          "name": "Gopherus berlandieri",
+          "taxon_id": "gbif:2441808",
+          "gbif_extinct_flag": "false"
+        },
+        {
+          "name": "Stigmochelys pardalis",
+          "taxon_id": "gbif:2441757",
+          "gbif_extinct_flag": "false"
+        },
+        {
+          "name": "Testudo horsfieldii",
+          "taxon_id": "gbif:2441514",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "fulltext",
+      "disposition": "managed_diet_context",
+      "summary": "Seven species in one sanctuary share a base feeding regimen; the study reports additional foods only for the two Chelonoidis species. Not seven independent experiments.",
+      "source_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1861012/full",
+      "source_locator": "Materials and methods: Site description; Table 1",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "30018853",
+      "doi": "10.7717/peerj.5137",
+      "discovery_url": "https://europepmc.org/article/MED/30018853",
+      "matched_taxa": [
+        {
+          "name": "Chelonoidis carbonarius",
+          "taxon_id": "gbif:9533689",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "abstract",
+      "disposition": "unrelated_to_diet_item",
+      "summary": "Respiration and gas exchange; no food identity evidence.",
+      "source_url": "https://europepmc.org/article/MED/30018853",
+      "source_locator": "Abstract",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "35984861",
+      "doi": "10.1371/journal.pone.0263743",
+      "discovery_url": "https://europepmc.org/article/MED/35984861",
+      "matched_taxa": [
+        {
+          "name": "Gopherus agassizii",
+          "taxon_id": "gbif:2441814",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "abstract",
+      "disposition": "habitat_context",
+      "summary": "Habitat preference and forage availability; not an identified ingested plant record.",
+      "source_url": "https://europepmc.org/article/MED/35984861",
+      "source_locator": "Abstract",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "41953772",
+      "doi": "10.1002/ece3.73444",
+      "discovery_url": "https://europepmc.org/article/MED/41953772",
+      "matched_taxa": [
+        {
+          "name": "Gopherus berlandieri",
+          "taxon_id": "gbif:2441808",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "fulltext",
+      "disposition": "coprophagy_not_prey",
+      "summary": "Controlled feces choice study; named taxa are donors of feces, not animals consumed as prey.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13054235/pdf/",
+      "source_locator": "Abstract; methods and results: coprophagy choice trial",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "AGR",
+      "source_record_id": "IND606326415",
+      "doi": "10.1007/s11258-019-00921-4",
+      "discovery_url": "https://europepmc.org/article/AGR/IND606326415",
+      "matched_taxa": [
+        {
+          "name": "Gopherus polyphemus",
+          "taxon_id": "gbif:2441812",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "publisher_abstract",
+      "disposition": "plant_preference",
+      "summary": "Cafeteria experiment and exclusion plots; named preferred and nonpreferred plants. Full text not inspected; no inference of toxicity or safety.",
+      "source_url": "https://link.springer.com/article/10.1007/s11258-019-00921-4",
+      "source_locator": "Abstract",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "26339550",
+      "doi": "10.7717/peerj.1172",
+      "discovery_url": "https://europepmc.org/article/MED/26339550",
+      "matched_taxa": [
+        {
+          "name": "Manouria emys",
+          "taxon_id": "gbif:2441830",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "fulltext",
+      "disposition": "experimental_food_handling",
+      "summary": "Terrestrial food grasp and transport of cattle heart filmed; underwater attempts failed. No nutrition or safety assessment.",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4558077/",
+      "source_locator": "Experimental setting; Discussion",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "36101430",
+      "doi": "10.3390/biology11071052",
+      "discovery_url": "https://europepmc.org/article/MED/36101430",
+      "matched_taxa": [
+        {
+          "name": "Testudo graeca",
+          "taxon_id": "gbif:2441461",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "abstract",
+      "disposition": "unrelated_to_diet_item",
+      "summary": "Treadmill locomotion energetics; herbivorous background statement is not a food record.",
+      "source_url": "https://europepmc.org/article/MED/36101430",
+      "source_locator": "Abstract",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "36284169",
+      "doi": "10.1038/s41598-022-22288-9",
+      "discovery_url": "https://europepmc.org/article/MED/36284169",
+      "matched_taxa": [
+        {
+          "name": "Testudo graeca",
+          "taxon_id": "gbif:2441461",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "abstract",
+      "disposition": "reversed_predator_prey",
+      "summary": "Tortoise is prey of golden eagles; must never be extracted as the consumer of rabbits or eagles.",
+      "source_url": "https://europepmc.org/article/MED/36284169",
+      "source_locator": "Abstract",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "38992617",
+      "doi": "10.1186/s12917-024-04157-x",
+      "discovery_url": "https://europepmc.org/article/MED/38992617",
+      "matched_taxa": [
+        {
+          "name": "Testudo graeca",
+          "taxon_id": "gbif:2441461",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "abstract",
+      "disposition": "anatomy_context",
+      "summary": "Oropharyngeal anatomy comparison with a specific Greek tortoise subspecies; not an identified food species.",
+      "source_url": "https://europepmc.org/article/MED/38992617",
+      "source_locator": "Abstract",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "35286335",
+      "doi": "10.1371/journal.pone.0264111",
+      "discovery_url": "https://europepmc.org/article/MED/35286335",
+      "matched_taxa": [
+        {
+          "name": "Astrochelys radiata",
+          "taxon_id": "gbif:2441666",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "abstract",
+      "disposition": "unrelated_to_diet_item",
+      "summary": "Hematology and clinical reference intervals, not food evidence.",
+      "source_url": "https://europepmc.org/article/MED/35286335",
+      "source_locator": "Abstract",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "39335254",
+      "doi": "10.3390/ani14182664",
+      "discovery_url": "https://europepmc.org/article/MED/39335254",
+      "matched_taxa": [
+        {
+          "name": "Centrochelys sulcata",
+          "taxon_id": "gbif:2441533",
+          "gbif_extinct_flag": "false"
+        },
+        {
+          "name": "Stigmochelys pardalis",
+          "taxon_id": "gbif:2441757",
+          "gbif_extinct_flag": "false"
+        },
+        {
+          "name": "Testudo graeca",
+          "taxon_id": "gbif:2441461",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "abstract",
+      "disposition": "unrelated_to_diet_item",
+      "summary": "Comparative carapace morphology; no diet item tested.",
+      "source_url": "https://europepmc.org/article/MED/39335254",
+      "source_locator": "Abstract",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "43175752",
+      "doi": "10.3390/ani16233712",
+      "discovery_url": "https://europepmc.org/article/MED/43175752",
+      "matched_taxa": [
+        {
+          "name": "Centrochelys sulcata",
+          "taxon_id": "gbif:2441533",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "abstract",
+      "disposition": "unrelated_to_diet_item",
+      "summary": "Repair of congenital shell defect; no diet item studied.",
+      "source_url": "https://europepmc.org/article/MED/43175752",
+      "source_locator": "Abstract",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "39148865",
+      "doi": "10.1093/conphys/coae055",
+      "discovery_url": "https://europepmc.org/article/MED/39148865",
+      "matched_taxa": [
+        {
+          "name": "Chelonoidis chathamensis",
+          "taxon_id": "gbif:8104604",
+          "gbif_extinct_flag": "false"
+        },
+        {
+          "name": "Chelonoidis hoodensis",
+          "taxon_id": "gbif:7859010",
+          "gbif_extinct_flag": "false"
+        },
+        {
+          "name": "Chelonoidis porteri",
+          "taxon_id": "gbif:8305340",
+          "gbif_extinct_flag": "false"
+        },
+        {
+          "name": "Chelonoidis donfaustoi",
+          "taxon_id": "gbif:8479820",
+          "gbif_extinct_flag": "unknown"
+        }
+      ],
+      "review_level": "abstract",
+      "disposition": "unrelated_to_diet_item",
+      "summary": "Hematology reference intervals; no food identity evidence. One listed species is literature comparison only.",
+      "source_url": "https://europepmc.org/article/MED/39148865",
+      "source_locator": "Abstract",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "39641092",
+      "doi": "10.3389/fvets.2024.1481367",
+      "discovery_url": "https://europepmc.org/article/MED/39641092",
+      "matched_taxa": [
+        {
+          "name": "Gopherus agassizii",
+          "taxon_id": "gbif:2441814",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "abstract",
+      "disposition": "environmental_hazard_context",
+      "summary": "Element concentrations in tortoise tissue associated with disease; exposure route or specific food causal link not established.",
+      "source_url": "https://europepmc.org/article/MED/39641092",
+      "source_locator": "Abstract",
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "35013453",
+      "doi": "10.1038/s41598-021-04273-w",
+      "discovery_url": "https://europepmc.org/article/MED/35013453",
+      "matched_taxa": [
+        {
+          "name": "Testudo graeca",
+          "taxon_id": "gbif:2441461",
+          "gbif_extinct_flag": "false"
+        }
+      ],
+      "review_level": "abstract",
+      "disposition": "unrelated_to_diet_item",
+      "summary": "Self-righting energetics; no food identity evidence.",
+      "source_url": "https://europepmc.org/article/MED/35013453",
+      "source_locator": "Abstract",
+      "public_eligible": false,
+      "feeding_verdict": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "MED:42787156:01",
+      "source_database": "MED",
+      "source_record_id": "42787156",
+      "doi": "10.3389/fmicb.2026.1861012",
+      "source_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1861012/full",
+      "source_locator": "Materials and methods: Site description; Table 1",
+      "consumers": [
+        {
+          "name": "Centrochelys sulcata",
+          "taxon_id": "gbif:2441533"
+        },
+        {
+          "name": "Chelonoidis carbonarius",
+          "taxon_id": "gbif:9533689"
+        },
+        {
+          "name": "Chelonoidis denticulatus",
+          "taxon_id": "gbif:5220281"
+        },
+        {
+          "name": "Gopherus agassizii",
+          "taxon_id": "gbif:2441814"
+        },
+        {
+          "name": "Gopherus berlandieri",
+          "taxon_id": "gbif:2441808"
+        },
+        {
+          "name": "Stigmochelys pardalis",
+          "taxon_id": "gbif:2441757"
+        },
+        {
+          "name": "Testudo horsfieldii",
+          "taxon_id": "gbif:2441514"
+        }
+      ],
+      "food_name_as_reported": "native grasses and weeds",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "shared_documented_provision",
+      "context": "One captive sanctuary; base diet of seven study species",
+      "summary": "Listed in shared feeding routine.",
+      "limitation": "Group-level husbandry record only; individual item consumption and food-specific outcomes were not measured. Taxon not inferred from common names.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42787156:02",
+      "source_database": "MED",
+      "source_record_id": "42787156",
+      "doi": "10.3389/fmicb.2026.1861012",
+      "source_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1861012/full",
+      "source_locator": "Materials and methods: Site description; Table 1",
+      "consumers": [
+        {
+          "name": "Centrochelys sulcata",
+          "taxon_id": "gbif:2441533"
+        },
+        {
+          "name": "Chelonoidis carbonarius",
+          "taxon_id": "gbif:9533689"
+        },
+        {
+          "name": "Chelonoidis denticulatus",
+          "taxon_id": "gbif:5220281"
+        },
+        {
+          "name": "Gopherus agassizii",
+          "taxon_id": "gbif:2441814"
+        },
+        {
+          "name": "Gopherus berlandieri",
+          "taxon_id": "gbif:2441808"
+        },
+        {
+          "name": "Stigmochelys pardalis",
+          "taxon_id": "gbif:2441757"
+        },
+        {
+          "name": "Testudo horsfieldii",
+          "taxon_id": "gbif:2441514"
+        }
+      ],
+      "food_name_as_reported": "collard greens",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "shared_documented_provision",
+      "context": "One captive sanctuary; base diet of seven study species",
+      "summary": "Listed in shared feeding routine.",
+      "limitation": "Group-level husbandry record only; individual item consumption and food-specific outcomes were not measured. Taxon not inferred from common names.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42787156:03",
+      "source_database": "MED",
+      "source_record_id": "42787156",
+      "doi": "10.3389/fmicb.2026.1861012",
+      "source_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1861012/full",
+      "source_locator": "Materials and methods: Site description; Table 1",
+      "consumers": [
+        {
+          "name": "Centrochelys sulcata",
+          "taxon_id": "gbif:2441533"
+        },
+        {
+          "name": "Chelonoidis carbonarius",
+          "taxon_id": "gbif:9533689"
+        },
+        {
+          "name": "Chelonoidis denticulatus",
+          "taxon_id": "gbif:5220281"
+        },
+        {
+          "name": "Gopherus agassizii",
+          "taxon_id": "gbif:2441814"
+        },
+        {
+          "name": "Gopherus berlandieri",
+          "taxon_id": "gbif:2441808"
+        },
+        {
+          "name": "Stigmochelys pardalis",
+          "taxon_id": "gbif:2441757"
+        },
+        {
+          "name": "Testudo horsfieldii",
+          "taxon_id": "gbif:2441514"
+        }
+      ],
+      "food_name_as_reported": "turnip greens",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "shared_documented_provision",
+      "context": "One captive sanctuary; base diet of seven study species",
+      "summary": "Listed in shared feeding routine.",
+      "limitation": "Group-level husbandry record only; individual item consumption and food-specific outcomes were not measured. Taxon not inferred from common names.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42787156:04",
+      "source_database": "MED",
+      "source_record_id": "42787156",
+      "doi": "10.3389/fmicb.2026.1861012",
+      "source_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1861012/full",
+      "source_locator": "Materials and methods: Site description; Table 1",
+      "consumers": [
+        {
+          "name": "Centrochelys sulcata",
+          "taxon_id": "gbif:2441533"
+        },
+        {
+          "name": "Chelonoidis carbonarius",
+          "taxon_id": "gbif:9533689"
+        },
+        {
+          "name": "Chelonoidis denticulatus",
+          "taxon_id": "gbif:5220281"
+        },
+        {
+          "name": "Gopherus agassizii",
+          "taxon_id": "gbif:2441814"
+        },
+        {
+          "name": "Gopherus berlandieri",
+          "taxon_id": "gbif:2441808"
+        },
+        {
+          "name": "Stigmochelys pardalis",
+          "taxon_id": "gbif:2441757"
+        },
+        {
+          "name": "Testudo horsfieldii",
+          "taxon_id": "gbif:2441514"
+        }
+      ],
+      "food_name_as_reported": "mustard greens",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "shared_documented_provision",
+      "context": "One captive sanctuary; base diet of seven study species",
+      "summary": "Listed in shared feeding routine.",
+      "limitation": "Group-level husbandry record only; individual item consumption and food-specific outcomes were not measured. Taxon not inferred from common names.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42787156:05",
+      "source_database": "MED",
+      "source_record_id": "42787156",
+      "doi": "10.3389/fmicb.2026.1861012",
+      "source_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1861012/full",
+      "source_locator": "Materials and methods: Site description; Table 1",
+      "consumers": [
+        {
+          "name": "Centrochelys sulcata",
+          "taxon_id": "gbif:2441533"
+        },
+        {
+          "name": "Chelonoidis carbonarius",
+          "taxon_id": "gbif:9533689"
+        },
+        {
+          "name": "Chelonoidis denticulatus",
+          "taxon_id": "gbif:5220281"
+        },
+        {
+          "name": "Gopherus agassizii",
+          "taxon_id": "gbif:2441814"
+        },
+        {
+          "name": "Gopherus berlandieri",
+          "taxon_id": "gbif:2441808"
+        },
+        {
+          "name": "Stigmochelys pardalis",
+          "taxon_id": "gbif:2441757"
+        },
+        {
+          "name": "Testudo horsfieldii",
+          "taxon_id": "gbif:2441514"
+        }
+      ],
+      "food_name_as_reported": "kale",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "shared_documented_provision",
+      "context": "One captive sanctuary; base diet of seven study species",
+      "summary": "Listed in shared feeding routine.",
+      "limitation": "Group-level husbandry record only; individual item consumption and food-specific outcomes were not measured. Taxon not inferred from common names.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42787156:06",
+      "source_database": "MED",
+      "source_record_id": "42787156",
+      "doi": "10.3389/fmicb.2026.1861012",
+      "source_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1861012/full",
+      "source_locator": "Materials and methods: Site description; Table 1",
+      "consumers": [
+        {
+          "name": "Centrochelys sulcata",
+          "taxon_id": "gbif:2441533"
+        },
+        {
+          "name": "Chelonoidis carbonarius",
+          "taxon_id": "gbif:9533689"
+        },
+        {
+          "name": "Chelonoidis denticulatus",
+          "taxon_id": "gbif:5220281"
+        },
+        {
+          "name": "Gopherus agassizii",
+          "taxon_id": "gbif:2441814"
+        },
+        {
+          "name": "Gopherus berlandieri",
+          "taxon_id": "gbif:2441808"
+        },
+        {
+          "name": "Stigmochelys pardalis",
+          "taxon_id": "gbif:2441757"
+        },
+        {
+          "name": "Testudo horsfieldii",
+          "taxon_id": "gbif:2441514"
+        }
+      ],
+      "food_name_as_reported": "red and green leaf lettuce",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "shared_documented_provision",
+      "context": "One captive sanctuary; base diet of seven study species",
+      "summary": "Listed in shared feeding routine.",
+      "limitation": "Group-level husbandry record only; individual item consumption and food-specific outcomes were not measured. Taxon not inferred from common names.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42787156:07",
+      "source_database": "MED",
+      "source_record_id": "42787156",
+      "doi": "10.3389/fmicb.2026.1861012",
+      "source_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1861012/full",
+      "source_locator": "Materials and methods: Site description; Table 1",
+      "consumers": [
+        {
+          "name": "Centrochelys sulcata",
+          "taxon_id": "gbif:2441533"
+        },
+        {
+          "name": "Chelonoidis carbonarius",
+          "taxon_id": "gbif:9533689"
+        },
+        {
+          "name": "Chelonoidis denticulatus",
+          "taxon_id": "gbif:5220281"
+        },
+        {
+          "name": "Gopherus agassizii",
+          "taxon_id": "gbif:2441814"
+        },
+        {
+          "name": "Gopherus berlandieri",
+          "taxon_id": "gbif:2441808"
+        },
+        {
+          "name": "Stigmochelys pardalis",
+          "taxon_id": "gbif:2441757"
+        },
+        {
+          "name": "Testudo horsfieldii",
+          "taxon_id": "gbif:2441514"
+        }
+      ],
+      "food_name_as_reported": "romaine",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "shared_documented_provision",
+      "context": "One captive sanctuary; base diet of seven study species",
+      "summary": "Listed in shared feeding routine.",
+      "limitation": "Group-level husbandry record only; individual item consumption and food-specific outcomes were not measured. Taxon not inferred from common names.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42787156:08",
+      "source_database": "MED",
+      "source_record_id": "42787156",
+      "doi": "10.3389/fmicb.2026.1861012",
+      "source_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1861012/full",
+      "source_locator": "Materials and methods: Site description; Table 1",
+      "consumers": [
+        {
+          "name": "Centrochelys sulcata",
+          "taxon_id": "gbif:2441533"
+        },
+        {
+          "name": "Chelonoidis carbonarius",
+          "taxon_id": "gbif:9533689"
+        },
+        {
+          "name": "Chelonoidis denticulatus",
+          "taxon_id": "gbif:5220281"
+        },
+        {
+          "name": "Gopherus agassizii",
+          "taxon_id": "gbif:2441814"
+        },
+        {
+          "name": "Gopherus berlandieri",
+          "taxon_id": "gbif:2441808"
+        },
+        {
+          "name": "Stigmochelys pardalis",
+          "taxon_id": "gbif:2441757"
+        },
+        {
+          "name": "Testudo horsfieldii",
+          "taxon_id": "gbif:2441514"
+        }
+      ],
+      "food_name_as_reported": "commercial tortoise pellets",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "shared_documented_provision",
+      "context": "One captive sanctuary; base diet of seven study species",
+      "summary": "Listed in shared feeding routine.",
+      "limitation": "Group-level husbandry record only; individual item consumption and food-specific outcomes were not measured. Taxon not inferred from common names.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42787156:09",
+      "source_database": "MED",
+      "source_record_id": "42787156",
+      "doi": "10.3389/fmicb.2026.1861012",
+      "source_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1861012/full",
+      "source_locator": "Materials and methods: Site description; Table 1",
+      "consumers": [
+        {
+          "name": "Chelonoidis carbonarius",
+          "taxon_id": "gbif:9533689"
+        },
+        {
+          "name": "Chelonoidis denticulatus",
+          "taxon_id": "gbif:5220281"
+        }
+      ],
+      "food_name_as_reported": "commercial omnivore gel diets",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "shared_documented_provision",
+      "context": "One captive sanctuary; two omnivorous species",
+      "summary": "Reported additional food for these two species only.",
+      "limitation": "No other species extrapolation; formulation and fruit species unspecified.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42787156:10",
+      "source_database": "MED",
+      "source_record_id": "42787156",
+      "doi": "10.3389/fmicb.2026.1861012",
+      "source_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1861012/full",
+      "source_locator": "Materials and methods: Site description; Table 1",
+      "consumers": [
+        {
+          "name": "Chelonoidis carbonarius",
+          "taxon_id": "gbif:9533689"
+        },
+        {
+          "name": "Chelonoidis denticulatus",
+          "taxon_id": "gbif:5220281"
+        }
+      ],
+      "food_name_as_reported": "non-citrus fruits",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "shared_documented_provision",
+      "context": "One captive sanctuary; two omnivorous species",
+      "summary": "Reported additional food for these two species only.",
+      "limitation": "No other species extrapolation; formulation and fruit species unspecified.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:33193160:01",
+      "source_database": "MED",
+      "source_record_id": "33193160",
+      "doi": "10.3389/fmicb.2020.569249",
+      "source_url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.569249/full",
+      "source_locator": "Materials and methods: Environment and Housing",
+      "consumers": [
+        {
+          "name": "Aldabrachelys gigantea",
+          "taxon_id": "gbif:7696021"
+        }
+      ],
+      "food_name_as_reported": "banana leaves",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "documented_provision",
+      "context": "Mahé botanical garden adult tortoises",
+      "summary": "Leaves prepared for visitors to feed the animals.",
+      "limitation": "Not an exact species ID or individual intake measurement; not a feeding recommendation.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:26339550:01",
+      "source_database": "MED",
+      "source_record_id": "26339550",
+      "doi": "10.7717/peerj.1172",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4558077/",
+      "source_locator": "Experimental setting; Discussion",
+      "consumers": [
+        {
+          "name": "Manouria emys",
+          "taxon_id": "gbif:2441830"
+        }
+      ],
+      "food_name_as_reported": "cattle heart",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "experimental_food_handling",
+      "context": "Captive terrestrial biomechanics experiment",
+      "summary": "Food uptake and oral transport recorded on land; submerged attempts unsuccessful.",
+      "limitation": "No general feeding recommendation; tissue and setting matter; cattle species not identified in paper.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "AGR:IND606326415:01",
+      "source_database": "AGR",
+      "source_record_id": "IND606326415",
+      "doi": "10.1007/s11258-019-00921-4",
+      "source_url": "https://link.springer.com/article/10.1007/s11258-019-00921-4",
+      "source_locator": "Abstract",
+      "consumers": [
+        {
+          "name": "Gopherus polyphemus",
+          "taxon_id": "gbif:2441812"
+        }
+      ],
+      "food_name_as_reported": "Heliotropium polyphyllum",
+      "food_rank_as_reported": "species",
+      "observation_type": "reported_preferred_plant",
+      "context": "Field exclusion plots and cafeteria trials",
+      "summary": "Publisher abstract identifies most preferred local plant.",
+      "limitation": "Abstract only, full text and quantitative intake not verified; preference is not safety or toxicity.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "AGR:IND606326415:02",
+      "source_database": "AGR",
+      "source_record_id": "IND606326415",
+      "doi": "10.1007/s11258-019-00921-4",
+      "source_url": "https://link.springer.com/article/10.1007/s11258-019-00921-4",
+      "source_locator": "Abstract",
+      "consumers": [
+        {
+          "name": "Gopherus polyphemus",
+          "taxon_id": "gbif:2441812"
+        }
+      ],
+      "food_name_as_reported": "Fimbristylis cymosa",
+      "food_rank_as_reported": "species",
+      "observation_type": "reported_nonpreferred_plant",
+      "context": "Field exclusion plots and cafeteria trials",
+      "summary": "Publisher abstract identifies nonpreferred plant.",
+      "limitation": "Abstract only, full text and quantitative intake not verified; preference is not safety or toxicity.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "AGR:IND606326415:03",
+      "source_database": "AGR",
+      "source_record_id": "IND606326415",
+      "doi": "10.1007/s11258-019-00921-4",
+      "source_url": "https://link.springer.com/article/10.1007/s11258-019-00921-4",
+      "source_locator": "Abstract",
+      "consumers": [
+        {
+          "name": "Gopherus polyphemus",
+          "taxon_id": "gbif:2441812"
+        }
+      ],
+      "food_name_as_reported": "Polypremum procumbens",
+      "food_rank_as_reported": "species",
+      "observation_type": "reported_nonpreferred_plant",
+      "context": "Field exclusion plots and cafeteria trials",
+      "summary": "Publisher abstract identifies nonpreferred plant.",
+      "limitation": "Abstract only, full text and quantitative intake not verified; preference is not safety or toxicity.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:41953772:01",
+      "source_database": "MED",
+      "source_record_id": "41953772",
+      "doi": "10.1002/ece3.73444",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13054235/pdf/",
+      "source_locator": "Abstract; methods and results: coprophagy choice trial",
+      "consumers": [
+        {
+          "name": "Gopherus berlandieri",
+          "taxon_id": "gbif:2441808"
+        }
+      ],
+      "food_name_as_reported": "feces of self, conspecifics and four mammal donor species",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "coprophagy_behavior",
+      "context": "Controlled choice experiments in 25 adult tortoises",
+      "summary": "Feces consumption observed in the experiment.",
+      "limitation": "Donor taxa are not prey. No recommendation to provide feces; pathogen risks not resolved.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:41953772:02",
+      "source_database": "MED",
+      "source_record_id": "41953772",
+      "doi": "10.1002/ece3.73444",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13054235/pdf/",
+      "source_locator": "Abstract; methods and results: coprophagy choice trial",
+      "consumers": [
+        {
+          "name": "Gopherus berlandieri",
+          "taxon_id": "gbif:2441808"
+        }
+      ],
+      "food_name_as_reported": "Mazuri low-starch tortoise pellets",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "documented_provision",
+      "context": "Controlled coprophagy choice trial; separate conventional food bowls",
+      "summary": "Reported conventional food offered and total food consumption measured.",
+      "limitation": "No separately verified individual ingredient consumption or nutritional adequacy; common names and composite retained.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:41953772:03",
+      "source_database": "MED",
+      "source_record_id": "41953772",
+      "doi": "10.1002/ece3.73444",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13054235/pdf/",
+      "source_locator": "Abstract; methods and results: coprophagy choice trial",
+      "consumers": [
+        {
+          "name": "Gopherus berlandieri",
+          "taxon_id": "gbif:2441808"
+        }
+      ],
+      "food_name_as_reported": "diced cucumber and watermelon mixture",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "documented_provision",
+      "context": "Controlled coprophagy choice trial; separate conventional food bowls",
+      "summary": "Reported conventional food offered and total food consumption measured.",
+      "limitation": "No separately verified individual ingredient consumption or nutritional adequacy; common names and composite retained.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    }
+  ]
+}

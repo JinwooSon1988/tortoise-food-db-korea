@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""Conservative GBIF Backbone food-name reconciliation; never grants feeding verdicts."""
+import argparse
+import hashlib
+import json
+import re
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+API = "https://api.gbif.org/v1/"
+PLANTS = {"Lactuca sativa", "Cucumis sativus", "Capsicum annuum", "Hydrilla verticillata",
+          "Lemna valdiviana", "Heliotropium polyphyllum", "Fimbristylis cymosa", "Polypremum procumbens"}
+SCOPES = {"research_only_source_review", "research_only_terrestrial_tortoise_review"}
+
+
+def get(path, params=None):
+    url = ("https://api.gbif.org/" + path if path.startswith("v2/") else API + path) + ("?" + urllib.parse.urlencode(params) if params else "")
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "GeobukbapResearch/1.0"})
+            with urllib.request.urlopen(req, timeout=18) as response:
+                return json.load(response)
+        except (OSError, ValueError, urllib.error.HTTPError):
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
+
+
+def key_ok(key):
+    return type(key) is int and key > 0
+
+
+def resolve_name(name, rank, fetch=get):
+    query = re.sub(r"\s+spp?\.$", "", name) if rank == "genus" else name
+    base = {"source_name": name, "source_rank": rank, "query": query,
+            "accepted_name": None, "accepted_gbif_key": None, "matched_gbif_key": None,
+            "source_url": None, "public_eligible": False, "feeding_verdict": None}
+    if rank not in {"species", "genus"}:
+        return {**base, "status": "non_taxonomic_or_common_name", "reason": "No taxon inferred"}
+    required = r"[A-Z][a-z]+" + (r" [a-z][a-z-]+" if rank == "species" else "")
+    if not re.fullmatch(required, query):
+        return {**base, "status": "unresolved", "reason": "Invalid source name or rank"}
+    kingdom = "Plantae" if query in PLANTS else "Animalia"
+    params = {"name": query, "kingdom": kingdom, "rank": rank.upper(), "strict": "true", "verbose": "true"}
+    raw = {"match_request": params}
+    def stop(reason):
+        return {**base, "status": "unresolved", "reason": reason, "raw": raw}
+    try:
+        m = raw["match"] = fetch("species/match", params)
+        if (m.get("matchType") != "EXACT" or m.get("confidence", 0) < 95
+                or m.get("rank") != rank.upper() or m.get("kingdom") != kingdom
+                or not key_ok(m.get("usageKey"))):
+            return stop("Match not exact, confident, rank-specific and kingdom-consistent")
+        key = m["usageKey"]
+        original = raw["matched_usage"] = fetch(f"species/{key}", None)
+        if (original.get("key") != key or original.get("canonicalName", "").casefold() != query.casefold()
+                or original.get("rank") != rank.upper() or original.get("kingdom") != kingdom):
+            return stop("Original name usage does not verify exact source name/rank/kingdom")
+        status = original.get("taxonomicStatus")
+        accepted_key = key if status == "ACCEPTED" else original.get("acceptedKey")
+        if status != "ACCEPTED" and status not in {"SYNONYM", "HOMOTYPIC_SYNONYM", "HETEROTYPIC_SYNONYM"}:
+            return stop("Name usage status not accepted or recognized synonym")
+        if not key_ok(accepted_key):
+            return stop("Accepted key absent")
+        if m.get("acceptedUsageKey") not in (None, accepted_key):
+            return stop("Match and usage disagree about accepted identity")
+        for a in m.get("alternatives", []):
+            if (a.get("matchType") == "EXACT" and a.get("confidence", 0) >= 95
+                    and a.get("rank") == rank.upper() and a.get("kingdom") == kingdom
+                    and a.get("acceptedUsageKey", a.get("usageKey")) != accepted_key):
+                return stop("Competing exact same-rank name match")
+        accepted = original if accepted_key == key else fetch(f"species/{accepted_key}", None)
+        raw["accepted_usage"] = accepted
+        if (accepted.get("key") != accepted_key or accepted.get("taxonomicStatus") != "ACCEPTED"
+                or accepted.get("rank") != rank.upper() or accepted.get("kingdom") != kingdom
+                or not accepted.get("canonicalName")):
+            return stop("Accepted name usage did not verify")
+        return {**base, "status": "exact_accepted" if key == accepted_key else "exact_synonym",
+                "matched_gbif_key": key, "accepted_gbif_key": accepted_key,
+                "accepted_name": accepted["canonicalName"], "source_url": f"https://www.gbif.org/species/{accepted_key}",
+                "reason": "GBIF source identity only; source rank preserved, historical usage still requires context", "raw": raw}
+    except (OSError, ValueError, TypeError, AttributeError, KeyError) as exc:
+        return {**base, "status": "request_error", "reason": type(exc).__name__, "raw": raw}
+
+
+COL_XR = "7ddf754f-d193-4cc9-b351-99906754a03b"
+
+def check_col_xr(row, fetch=get):
+    if row["source_rank"] not in {"species", "genus"}:
+        return {"status": "not_applicable"}
+    q, rank = row["query"], row["source_rank"].upper()
+    kingdom = "Plantae" if q in PLANTS else "Animalia"
+    params = {"scientificName": q, "taxonRank": rank, "kingdom": kingdom,
+              "checklistKey": COL_XR, "strict": "true", "verbose": "true"}
+    try:
+        raw = fetch("v2/species/match", params)
+        diag, usage = raw.get("diagnostics", {}), raw.get("usage", {})
+        accepted = raw.get("acceptedUsage") if raw.get("synonym") is True else usage
+        result = {"status": "needs_manual_review", "params": params, "raw": raw,
+                  "accepted_name": None, "accepted_col_xr_key": None}
+        if (diag.get("matchType") != "EXACT" or diag.get("confidence", 0) < 95
+                or usage.get("rank") != rank or usage.get("canonicalName", "").casefold() != q.casefold()
+                or not accepted or accepted.get("rank") != rank or accepted.get("status") != "ACCEPTED"
+                or not accepted.get("key") or not accepted.get("canonicalName")
+                or not any(x.get("rank") == "KINGDOM" and x.get("name") == kingdom for x in raw.get("classification", []))):
+            return result
+        competing = diag.get("alternatives", []) or raw.get("alternatives", [])
+        if competing:
+            # Retain alternatives for review instead of interpreting an undocumented response shape.
+            return result
+        result.update(accepted_name=accepted["canonicalName"], accepted_col_xr_key=str(accepted["key"]))
+        result["status"] = ("agrees_with_backbone" if row["accepted_name"] == accepted["canonicalName"]
+                            else "different_or_unresolved_backbone")
+        return result
+    except (OSError, ValueError, AttributeError, TypeError, KeyError) as exc:
+        return {"status": "request_error", "params": params, "reason": type(exc).__name__}
+
+
+def build(paths, output, fetch=get):
+    names = {}
+    inputs = {}
+    for p in paths:
+        data = p.read_bytes()
+        inputs[p.name] = hashlib.sha256(data).hexdigest()
+        batch = json.loads(data)
+        if batch.get("scope") not in SCOPES or batch.get("public_eligible") is not False:
+            raise ValueError("Unexpected source scope")
+        for o in batch["observations"]:
+            if o.get("public_eligible") is not False or o.get("feeding_verdict") is not None:
+                raise ValueError("Unexpected feeding verdict or public eligibility")
+            k = (o["food_name_as_reported"], o["food_rank_as_reported"])
+            names.setdefault(k, []).append({"batch": p.name, "observation_id": o["observation_id"]})
+    keys = sorted(names)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        resolved = list(pool.map(lambda k: resolve_name(*k, fetch=fetch), keys))
+        current = list(pool.map(lambda r: check_col_xr(r, fetch=fetch), resolved))
+    rows = [{**r, "col_xr": x, "observations": names[k]} for k, r, x in zip(keys, resolved, current)]
+    report = {"scope": "research_only_food_taxonomy_crosswalk", "feeding_verdict_use": False,
+              "public_eligible": False, "source": "GBIF legacy Backbone v1 and current COL XR v2 (separate, not independent sources)",
+              "inputs": inputs, "unique_source_labels": len(rows),
+              "observation_count": sum(len(r["observations"]) for r in rows),
+              "status_counts": dict(Counter(r["status"] for r in rows)),
+              "rank_counts": dict(Counter(r["source_rank"] for r in rows)),
+              "col_xr_status_counts": dict(Counter(r["col_xr"]["status"] for r in rows)),
+              "note": "Taxonomy is not ingestion, safety, nutrition, or endorsement. Common names, foods and unresolved identities remain unmapped; genus does not imply species.",
+              "rows": rows}
+    if output.exists():
+        raise ValueError("Unused output required")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return report
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser()
+    p.add_argument("--input", nargs="+", type=Path, required=True)
+    p.add_argument("--output", type=Path, required=True)
+    a = p.parse_args()
+    report = build(a.input, a.output)
+    print(json.dumps({k:v for k,v in report.items() if k != "rows"}, indent=2))
+    if report["status_counts"].get("request_error", 0) or report["col_xr_status_counts"].get("request_error", 0):
+        raise SystemExit(1)
