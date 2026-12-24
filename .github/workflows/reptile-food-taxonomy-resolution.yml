@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'scripts/resolve_reptile_food_taxonomy.py'
+      - 'scripts/build_reptile_review_worklist.py'
+      - 'research/evidence-queue/reptile_remaining_publication_worklist_*'
       - 'tests/test_terrestrial_tortoise_review.py'
       - 'research/evidence-queue/terrestrial_tortoise_source_review_*'
       - '.github/workflows/reptile-food-taxonomy-resolution.yml'

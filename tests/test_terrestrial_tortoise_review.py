@@ -68,8 +68,21 @@ class ResolverTests(unittest.TestCase):
             return {"usage":{"canonicalName":"Bufo crucifer","rank":"SPECIES","status":"SYNONYM","key":"old"},
                     "acceptedUsage":{"canonicalName":"Rhinella crucifer","rank":"SPECIES","status":"ACCEPTED","key":"new"},
                     "synonym": True, "diagnostics":{"matchType":"EXACT","confidence":100},
-                    "classification":[{"rank":"KINGDOM","name":"Animalia"}]}
+                    "classification":[{"rank":"KINGDOM","name":"Animalia"},{"rank":"SPECIES","name":"Rhinella crucifer","key":"new"}]}
         self.assertEqual(check_col_xr(row, fetch)["status"], "agrees_with_backbone")
+        def equivalent(path, params):
+            raw = fetch(path, params)
+            raw["acceptedUsage"].pop("status")
+            raw["diagnostics"]["alternatives"] = [{"diagnostics":{"matchType":"EXACT","confidence":100},
+                "usage":{"rank":"SPECIES","status":"SYNONYM","key":"alt"},
+                "acceptedUsage":{"key":"new"}}]
+            return raw
+        self.assertEqual(check_col_xr(row, equivalent)["status"], "agrees_with_backbone")
+        def competing(path, params):
+            raw = equivalent(path, params)
+            raw["diagnostics"]["alternatives"][0]["acceptedUsage"]["key"] = "different"
+            return raw
+        self.assertEqual(check_col_xr(row, competing)["status"], "needs_manual_review")
         row["accepted_name"] = "Other name"
         self.assertEqual(check_col_xr(row, fetch)["status"], "different_or_unresolved_backbone")
 
@@ -124,3 +137,32 @@ class TerrestrialBatchTests(unittest.TestCase):
         self.assertEqual(len(scat),1)
         self.assertEqual(scat[0]["food_rank_as_reported"],"common_or_composite")
         self.assertIn("not prey",scat[0]["limitation"])
+
+
+class RemainingWorklistTests(unittest.TestCase):
+    def test_exact_partition_and_publication_dedup(self):
+        from collections import Counter
+        path = ROOT / "research/evidence-queue/reptile_remaining_publication_worklist_20261224.json"
+        b = json.loads(path.read_text(encoding="utf-8"))
+        with QUEUE.open(newline="",encoding="utf-8") as f:
+            all_pairs = {(r["source_database"],r["source_record_id"],r["mentioned_taxon_id"]) for r in csv.DictReader(f)}
+        first=ROOT/"research/evidence-queue/reptile_priority_source_review_20261224.json"
+        a=json.loads(first.read_text())
+        d=json.loads(BATCH.read_text())
+        reviewed={(r["source_database"],r["source_record_id"],r["taxon_id"]) for r in a["reviews"]}
+        reviewed|={(r["source_database"],r["source_record_id"],t["taxon_id"]) for r in d["reviews"] for t in r["matched_taxa"]}
+        self.assertEqual(b["review_batch_sha256"],{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in (first,BATCH)})
+        self.assertEqual(b["source_queue_sha256"],hashlib.sha256(QUEUE.read_bytes()).hexdigest())
+        work=b["work_items"]
+        pending=[(r["source_database"],r["source_record_id"],p["taxon_id"]) for r in work for p in r["pending_pairs"]]
+        self.assertEqual(len(pending),len(set(pending)))
+        self.assertEqual(set(pending),all_pairs-reviewed)
+        self.assertEqual(len(work),len({(r["source_database"],r["source_record_id"]) for r in work}))
+        self.assertEqual(len(work),b["pending_publication_count"])
+        self.assertEqual(len(pending),b["pending_pair_count"])
+        self.assertEqual(len(reviewed),b["reviewed_pair_count"])
+        self.assertEqual(dict(Counter(r["access_bucket"] for r in work)),b["bucket_counts"])
+        self.assertEqual(sum(r["reviewed_source_other_pair"] for r in work),b["previously_reviewed_source_count"])
+        self.assertEqual(sum(bool(r["pmcid"]) for r in work),b["pmcid_locator_count"])
+        self.assertFalse(b["feeding_verdict_use"])
+        self.assertTrue(all(r["public_eligible"] is False and r["feeding_verdict"] is None for r in work))

@@ -90,6 +90,44 @@ def resolve_name(name, rank, fetch=get):
 
 COL_XR = "7ddf754f-d193-4cc9-b351-99906754a03b"
 
+def assess_col_xr(row, raw, params):
+    """Use only exact, rank-specific hits. Alternatives resolving to same key are not conflicts."""
+    q, rank = row["query"], row["source_rank"].upper()
+    kingdom = params["kingdom"]
+    diag, usage = raw.get("diagnostics", {}), raw.get("usage", {})
+    synonym = raw.get("synonym") is True
+    accepted = raw.get("acceptedUsage") if synonym else usage
+    result = {"status": "needs_manual_review", "params": params, "raw": raw,
+              "accepted_name": None, "accepted_col_xr_key": None}
+    synonym_status = {"SYNONYM", "HOMOTYPIC_SYNONYM", "HETEROTYPIC_SYNONYM"}
+    classification = raw.get("classification", [])
+    if (diag.get("matchType") != "EXACT" or diag.get("confidence", 0) < 95
+            or usage.get("rank") != rank or usage.get("canonicalName", "").casefold() != q.casefold()
+            or not accepted or accepted.get("rank") != rank
+            or (synonym and (usage.get("status") not in synonym_status or accepted.get("status") not in (None, "ACCEPTED")))
+            or (not synonym and usage.get("status") != "ACCEPTED")
+            or not accepted.get("key") or not accepted.get("canonicalName")
+            or not any(x.get("rank") == "KINGDOM" and x.get("name") == kingdom for x in classification)
+            or not classification
+            or classification[-1].get("key") != accepted["key"]
+            or classification[-1].get("name") != accepted["canonicalName"]
+            or classification[-1].get("rank") != rank):
+        return result
+    # v2 acceptedUsage may omit status. Terminal accepted classification is required above,
+    # and any high-confidence exact alternative at same rank must resolve to that same key.
+    for alt in diag.get("alternatives", []) or raw.get("alternatives", []):
+        ad, au = alt.get("diagnostics", {}), alt.get("usage", {})
+        if ad.get("matchType") != "EXACT" or ad.get("confidence", 0) < 95 or au.get("rank") != rank:
+            continue
+        aa = alt.get("acceptedUsage") if au.get("status") in synonym_status else au if au.get("status") == "ACCEPTED" else {}
+        if not aa or aa.get("key") != accepted["key"]:
+            return result
+    result.update(accepted_name=accepted["canonicalName"], accepted_col_xr_key=str(accepted["key"]))
+    result["status"] = ("agrees_with_backbone" if row["accepted_name"] == accepted["canonicalName"]
+                        else "different_or_unresolved_backbone")
+    return result
+
+
 def check_col_xr(row, fetch=get):
     if row["source_rank"] not in {"species", "genus"}:
         return {"status": "not_applicable"}
@@ -98,25 +136,7 @@ def check_col_xr(row, fetch=get):
     params = {"scientificName": q, "taxonRank": rank, "kingdom": kingdom,
               "checklistKey": COL_XR, "strict": "true", "verbose": "true"}
     try:
-        raw = fetch("v2/species/match", params)
-        diag, usage = raw.get("diagnostics", {}), raw.get("usage", {})
-        accepted = raw.get("acceptedUsage") if raw.get("synonym") is True else usage
-        result = {"status": "needs_manual_review", "params": params, "raw": raw,
-                  "accepted_name": None, "accepted_col_xr_key": None}
-        if (diag.get("matchType") != "EXACT" or diag.get("confidence", 0) < 95
-                or usage.get("rank") != rank or usage.get("canonicalName", "").casefold() != q.casefold()
-                or not accepted or accepted.get("rank") != rank or accepted.get("status") != "ACCEPTED"
-                or not accepted.get("key") or not accepted.get("canonicalName")
-                or not any(x.get("rank") == "KINGDOM" and x.get("name") == kingdom for x in raw.get("classification", []))):
-            return result
-        competing = diag.get("alternatives", []) or raw.get("alternatives", [])
-        if competing:
-            # Retain alternatives for review instead of interpreting an undocumented response shape.
-            return result
-        result.update(accepted_name=accepted["canonicalName"], accepted_col_xr_key=str(accepted["key"]))
-        result["status"] = ("agrees_with_backbone" if row["accepted_name"] == accepted["canonicalName"]
-                            else "different_or_unresolved_backbone")
-        return result
+        return assess_col_xr(row, fetch("v2/species/match", params), params)
     except (OSError, ValueError, AttributeError, TypeError, KeyError) as exc:
         return {"status": "request_error", "params": params, "reason": type(exc).__name__}
 
