@@ -40,6 +40,12 @@ class ExactNameTests(unittest.TestCase):
 
 class PublishedResearchQueueTests(unittest.TestCase):
     def test_partial_queue_integrity(self):
+        self.check_queue("partial", ["Squamata"])
+
+    def test_full_queue_integrity(self):
+        self.check_queue("full", [])
+
+    def check_queue(self, batch, missing):
         import csv
         import hashlib
         import json
@@ -47,7 +53,7 @@ class PublishedResearchQueueTests(unittest.TestCase):
         from collections import Counter
         from scripts.match_reptile_literature_taxa import FIELDS
         root = Path(__file__).resolve().parents[1]
-        path = root / "research/evidence-queue/reptile_exact_mentions_20261224_partial.csv"
+        path = root / f"research/evidence-queue/reptile_exact_mentions_20261224_{batch}.csv"
         report = json.loads(path.with_suffix(".json").read_text(encoding="utf-8"))
         self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), report["csv_sha256"])
         with path.open(encoding="utf-8", newline="") as stream:
@@ -55,8 +61,8 @@ class PublishedResearchQueueTests(unittest.TestCase):
             self.assertEqual(tuple(reader.fieldnames), FIELDS)
             rows = list(reader)
         self.assertFalse(report["feeding_verdict_use"])
-        self.assertEqual(report["missing_groups"], ["Squamata"])
-        self.assertEqual(set(report["taxonomy_groups"]), {"Crocodylia", "Sphenodontia", "Testudines"})
+        self.assertEqual(report["missing_groups"], missing)
+        self.assertEqual(set(report["taxonomy_groups"]), {"Crocodylia", "Sphenodontia", "Squamata", "Testudines"} - set(missing))
         self.assertEqual(len(rows), report["mention_pairs"])
         self.assertEqual(len({(r["mentioned_taxon_id"], r["source_database"], r["source_record_id"]) for r in rows}), len(rows))
         self.assertEqual(len({r["mentioned_taxon_id"] for r in rows}), report["distinct_matched_taxa"])
