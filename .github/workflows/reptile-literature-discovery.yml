@@ -3,24 +3,50 @@ on:
   pull_request:
     paths:
       - 'scripts/collect_reptile_literature_epmc.py'
+      - 'scripts/collect_tortoise_literature_epmc.py'
+      - 'scripts/audit_reptile_literature_metadata.py'
+      - 'tests/test_reptile_literature_discovery.py'
+      - 'tests/test_tortoise_literature_epmc.py'
+      - 'data/reptile_literature_query_matrix_v1.json'
       - '.github/workflows/reptile-literature-discovery.yml'
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: reptile-literature-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   discover:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m py_compile scripts/collect_reptile_literature_epmc.py scripts/collect_tortoise_literature_epmc.py
+      - run: python -m py_compile scripts/collect_reptile_literature_epmc.py scripts/collect_tortoise_literature_epmc.py scripts/audit_reptile_literature_metadata.py
       - run: python -m unittest discover -s tests -p 'test_tortoise_literature_epmc.py'
-      - run: python scripts/collect_reptile_literature_epmc.py --output research-output/reptile-leads.jsonl --report research-output/reptile-report.json
-      - uses: actions/upload-artifact@v4
+      - run: python -m unittest discover -s tests -p 'test_reptile_literature_discovery.py'
+      - run: python -m unittest discover -s tests -p 'test_reptile_literature_metadata.py'
+      - name: Restore successful queries from earlier attempts of this exact run
+        uses: actions/cache/restore@v4
         with:
-          name: reptile-literature-research-only
+          path: research-output/checkpoints/
+          key: reptile-literature-${{ github.run_id }}-${{ hashFiles('data/reptile_literature_query_matrix_v1.json', 'scripts/collect_reptile_literature_epmc.py', 'scripts/collect_tortoise_literature_epmc.py') }}-${{ github.run_attempt }}
+          restore-keys: |
+            reptile-literature-${{ github.run_id }}-${{ hashFiles('data/reptile_literature_query_matrix_v1.json', 'scripts/collect_reptile_literature_epmc.py', 'scripts/collect_tortoise_literature_epmc.py') }}-
+      - name: Fetch bounded queries independently and audit normalized leads
+        run: python scripts/collect_reptile_literature_epmc.py --output research-output/reptile-leads.jsonl --report research-output/reptile-report.json --checkpoints research-output/checkpoints
+      - name: Preserve completed search checkpoints even after a failed query
+        if: always() && !cancelled()
+        uses: actions/cache/save@v4
+        with:
+          path: research-output/checkpoints/
+          key: reptile-literature-${{ github.run_id }}-${{ hashFiles('data/reptile_literature_query_matrix_v1.json', 'scripts/collect_reptile_literature_epmc.py', 'scripts/collect_tortoise_literature_epmc.py') }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always() && !cancelled()
+        with:
+          name: reptile-literature-research-only-attempt-${{ github.run_attempt }}
           path: research-output/
+          if-no-files-found: warn
           retention-days: 90

@@ -32,20 +32,22 @@ QUERIES = (
 )
 
 
-def request_json_with_retry(req, opener=urlopen, sleeper=time.sleep):
+def request_json_with_retry(req, opener=urlopen, sleeper=time.sleep, attempts=8, timeout=25):
     """Retry temporary upstream failures; fail closed with the original exception."""
-    for attempt in range(8):
+    if not 1 <= attempts <= 8 or not 1 <= timeout <= 60:
+        raise ValueError("invalid retry budget")
+    for attempt in range(attempts):
         try:
             with SEARCH_HTTP_SLOTS:
-                with opener(req, timeout=25) as response:
+                with opener(req, timeout=timeout) as response:
                     return json.load(response)
         except HTTPError as error:
             if error.code not in (429, 500, 502, 503, 504):
                 raise
-            if attempt == 7:
+            if attempt == attempts - 1:
                 raise
         except (URLError, TimeoutError):
-            if attempt == 7:
+            if attempt == attempts - 1:
                 raise
         sleeper(min(16.0, 0.5 * (2 ** attempt)))
 
@@ -63,7 +65,7 @@ def fetch(query, page_size, opener=urlopen):
 
 
 
-def fetch_pages(query, page_size, max_pages=3, opener=urlopen):
+def fetch_pages(query, page_size, max_pages=3, opener=urlopen, requester=request_json_with_retry):
     """Fetch bounded Europe PMC cursor pages, preserving all returned records."""
     if not 1 <= max_pages <= 10:
         raise ValueError("max_pages must be 1..10")
@@ -79,7 +81,7 @@ def fetch_pages(query, page_size, max_pages=3, opener=urlopen):
                                       "cursorMark": cursor})
         req = Request(url, headers={"Accept": "application/json",
                                      "User-Agent": "GeobukbapResearch/1.0"})
-        payload = request_json_with_retry(req, opener=opener)
+        payload = requester(req, opener=opener)
         batch = payload.get("resultList", {}).get("result")
         if not isinstance(batch, list):
             raise ValueError("invalid Europe PMC search response")
