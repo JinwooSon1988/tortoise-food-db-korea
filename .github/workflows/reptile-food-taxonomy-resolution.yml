@@ -1,0 +1,43 @@
+name: Reptile food taxonomy resolution
+on:
+  pull_request:
+    paths:
+      - 'scripts/resolve_reptile_food_taxonomy.py'
+      - 'scripts/build_reptile_review_worklist.py'
+      - 'research/evidence-queue/reptile_remaining_publication_worklist_*'
+      - 'tests/test_terrestrial_tortoise_review.py'
+      - 'research/evidence-queue/terrestrial_tortoise_source_review_*'
+      - '.github/workflows/reptile-food-taxonomy-resolution.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p 'test_terrestrial_tortoise_review.py' -v
+  resolve:
+    needs: qa
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python scripts/resolve_reptile_food_taxonomy.py \
+            --input research/evidence-queue/reptile_priority_source_review_20261224.json \
+                    research/evidence-queue/terrestrial_tortoise_source_review_20261224.json \
+            --output artifacts/food-taxonomy-crosswalk.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reptile-food-taxonomy-crosswalk
+          path: artifacts/food-taxonomy-crosswalk.json
+          if-no-files-found: error
