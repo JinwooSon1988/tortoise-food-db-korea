@@ -1,0 +1,1767 @@
+{
+  "schema_version": 1,
+  "scope": "research_only_publication_review_batch",
+  "review_date": "2026-12-25",
+  "source_worklist": "research/evidence-queue/reptile_remaining_publication_worklist_20261224.json",
+  "source_queue_sha256": "70d4f72367295585ed52a03ab172b4cdbd7b0f92bf96fcb482d3bba7bccf2570",
+  "literature_artifact_sha256": "246b4f5eac8bde416f3c084134974be6b496fe6d41478de1ae30b1339a343b46",
+  "selection_note": "Reopen four previously inspected sources at new pairs; prioritize 25 topic-PMC source records for feeding trials, diet ecology, and husbandry. This is an explicit, relevance-selected batch, not an exhaustive review of remaining topic records. Abstract rows remain preliminary.",
+  "scope_limits": [
+    "No public promotion or feeding verdict. Review of relevant full-text sections is not exhaustive review of supplements.",
+    "Scientific names are source-reported; GBIF extinction flags are discovery metadata only, not living status verification.",
+    "Common/composite and higher ranks are not species. DNA detection, observed ingestion, provision, adverse exposure and formulated diets remain separate.",
+    "A study on an animal as prey or comparator is not evidence of that animal's own diet.",
+    "No independent second-review or new food taxonomy resolution implied."
+  ],
+  "selected_pair_count": 37,
+  "unique_publication_count": 29,
+  "observation_count": 41,
+  "source_count_with_observations": 13,
+  "feeding_verdict_use": false,
+  "public_eligible": false,
+  "reviews": [
+    {
+      "source_database": "MED",
+      "source_record_id": "30018853",
+      "doi": "10.7717/peerj.5137",
+      "reviewed_doi": "10.7717/peerj.5137",
+      "publication_url": "https://europepmc.org/article/MED/30018853",
+      "source_url": "https://europepmc.org/article/MED/30018853",
+      "review_level": "abstract",
+      "disposition": "respiratory_context",
+      "source_locator": "Abstract",
+      "summary": "Ventilation and gas exchange comparison; Trachemys is a study subject, not a food observation.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2443002",
+          "scientific_name": "Trachemys scripta",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "38020675",
+      "doi": "10.1002/ece3.10683",
+      "reviewed_doi": "10.1002/ece3.10683",
+      "publication_url": "https://europepmc.org/article/MED/38020675",
+      "source_url": "https://doi.org/10.1002/ece3.10683",
+      "review_level": "fulltext",
+      "disposition": "diet_group_only",
+      "source_locator": "Methods 2.7, Results 3.5, Figure 7",
+      "summary": "Mojave rattlesnake is a feeding-study subject. Mammal/lizard remains are reported, but do not map habitat-survey taxa or pooled parental/hybrid results to a specific food species.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2444480",
+          "scientific_name": "Crotalus scutulatus",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "38992617",
+      "doi": "10.1186/s12917-024-04157-x",
+      "reviewed_doi": "10.1186/s12917-024-04157-x",
+      "publication_url": "https://europepmc.org/article/MED/38992617",
+      "source_url": "https://europepmc.org/article/MED/38992617",
+      "review_level": "abstract",
+      "disposition": "anatomy_context",
+      "source_locator": "Abstract",
+      "summary": "Red-eared slider subspecies is an anatomical comparator described as opportunistically omnivorous; no identified food item in abstract.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2443002",
+          "scientific_name": "Trachemys scripta",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "anatomical_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "PPR",
+      "source_record_id": "PPR1196264",
+      "doi": "10.22541/au.172804869.94469322/v1",
+      "reviewed_doi": "10.1002/wlb3.01412",
+      "publication_url": "https://europepmc.org/article/PPR/PPR1196264",
+      "source_url": "https://doi.org/10.1002/wlb3.01412",
+      "review_level": "published_fulltext",
+      "disposition": "reverse_prey_role",
+      "source_locator": "Published Results: stomach metabarcoding",
+      "summary": "Both matched snakes are DNA prey signals of Coronella austriaca, not consumer records; low read count for Vipera. Prior observation batch already covers the consumer; do not duplicate.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5960862",
+          "scientific_name": "Vipera berus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "prey_dna_signal_not_consumer",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:6161347",
+          "scientific_name": "Natrix natrix",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "prey_dna_signal_not_consumer",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "21451584",
+      "doi": "10.1038/ismej.2011.33",
+      "reviewed_doi": "10.1038/ismej.2011.33",
+      "publication_url": "https://europepmc.org/article/MED/21451584",
+      "source_url": "https://europepmc.org/article/MED/21451584",
+      "review_level": "abstract",
+      "disposition": "diet_group_only",
+      "source_locator": "Abstract",
+      "summary": "Marine iguana is the host in bacterial microbiome comparison. Algae described broadly; no primary algal species determination.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5224602",
+          "scientific_name": "Amblyrhynchus cristatus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "25426417",
+      "doi": "10.1016/j.ijppaw.2014.07.001",
+      "reviewed_doi": "10.1016/j.ijppaw.2014.07.001",
+      "publication_url": "https://europepmc.org/article/MED/25426417",
+      "source_url": "https://europepmc.org/article/MED/25426417",
+      "review_level": "abstract",
+      "disposition": "diet_group_only",
+      "source_locator": "Abstract",
+      "summary": "Stomach nematodes associated with prey contents; predicted fish, crab and turtle intermediate hosts are not taxon-specific verified foods. Original prey table pending.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2441370",
+          "scientific_name": "Alligator mississippiensis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "30310357",
+      "doi": "10.3897/zookeys.787.26946",
+      "reviewed_doi": "10.3897/zookeys.787.26946",
+      "publication_url": "https://europepmc.org/article/MED/30310357",
+      "source_url": "https://europepmc.org/article/MED/30310357",
+      "review_level": "abstract",
+      "disposition": "assemblage_context",
+      "source_locator": "Abstract",
+      "summary": "Boa constrictor is a frequently sampled snake; assemblage-level amphibian/small mammal diet statement cannot be assigned to this species. Species-level accounts pending.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2464899",
+          "scientific_name": "Boa constrictor",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "32390955",
+      "doi": "10.3389/fmicb.2020.00550",
+      "reviewed_doi": "10.3389/fmicb.2020.00550",
+      "publication_url": "https://europepmc.org/article/MED/32390955",
+      "source_url": "https://doi.org/10.3389/fmicb.2020.00550",
+      "review_level": "fulltext",
+      "disposition": "managed_diet_provision",
+      "source_locator": "Results: Food Composition of Wild and Captive Populations, Table 1",
+      "summary": "Earthworms are reported as captive breeding food; wild descriptions concern food availability and broad food composition. No species identified or individual ingestion shown.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2448242",
+          "scientific_name": "Shinisaurus crocodilurus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "32392254",
+      "doi": "10.1371/journal.pone.0232496",
+      "reviewed_doi": "10.1371/journal.pone.0232496",
+      "publication_url": "https://europepmc.org/article/MED/32392254",
+      "source_url": "https://doi.org/10.1371/journal.pone.0232496",
+      "review_level": "fulltext",
+      "disposition": "controlled_ingestion",
+      "source_locator": "Abstract and Methods: Animals and husbandry, feeding trial",
+      "summary": "Adult male leopard geckos consumed black soldier fly larvae in a digestibility trial. Calcium apparent digestibility ~43%; supplementation groups differed in vitamin A measures. Refusals and nutritional uncertainty limit inference.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5221283",
+          "scientific_name": "Eublepharis macularius",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "32572111",
+      "doi": "10.1038/s41598-020-67194-0",
+      "reviewed_doi": "10.1038/s41598-020-67194-0",
+      "publication_url": "https://europepmc.org/article/MED/32572111",
+      "source_url": "https://europepmc.org/article/MED/32572111",
+      "review_level": "abstract",
+      "disposition": "pending_food_identity",
+      "source_locator": "Abstract",
+      "summary": "Juvenile/adult mourning geckos tested across temperature and prey density; abstract does not identify prey used.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:9164170",
+          "scientific_name": "Lepidodactylus lugubris",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "33674397",
+      "doi": "10.1242/jeb.241414",
+      "reviewed_doi": "10.1242/jeb.241414",
+      "publication_url": "https://europepmc.org/article/MED/33674397",
+      "source_url": "https://doi.org/10.1242/jeb.241414",
+      "review_level": "fulltext",
+      "disposition": "controlled_ingestion",
+      "source_locator": "Methods: dehydration protocol; Results and Figure 2",
+      "summary": "Only N. clarkii and N. fasciata took part in separate fish feeding/dehydration tests, using Danio rerio; N. taxispilota was included in drinking experiments, not these feeding trials.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5223349",
+          "scientific_name": "Nerodia fasciata",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:5223325",
+          "scientific_name": "Nerodia taxispilota",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "drinking_trial_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:5223375",
+          "scientific_name": "Nerodia clarkii",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "36277837",
+      "doi": "10.1098/rsos.221012",
+      "reviewed_doi": "10.1098/rsos.221012",
+      "publication_url": "https://europepmc.org/article/MED/36277837",
+      "source_url": "https://europepmc.org/article/MED/36277837",
+      "review_level": "abstract",
+      "disposition": "background_predator_prey_and_venom_injection",
+      "source_locator": "Abstract",
+      "summary": "Elgaria and Sceloporus reported as black widow predators; Uta is a reported spider prey and susceptibility comparator. Experiment injected spider venom, not feeding; do not treat resistance as feeding safety.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2468262",
+          "scientific_name": "Elgaria multicarinata",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "reported_predator_and_injection_subject",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2451029",
+          "scientific_name": "Uta stansburiana",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "reported_spider_prey_and_injection_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2451234",
+          "scientific_name": "Sceloporus occidentalis",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "reported_predator_and_injection_subject",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "37106976",
+      "doi": "10.3390/ani13081413",
+      "reviewed_doi": "10.3390/ani13081413",
+      "publication_url": "https://europepmc.org/article/MED/37106976",
+      "source_url": "https://doi.org/10.3390/ani13081413",
+      "review_level": "fulltext",
+      "disposition": "diet_group_only",
+      "source_locator": "Results 3.2\u20133.3, Tables 2\u20133",
+      "summary": "117 fecal samples; major prey groups beetles, spiders and insect larvae. Environmental abundance is separate; broad groups cannot be converted to species.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2445034",
+          "scientific_name": "Tarentola mauritanica",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "37170125",
+      "doi": "10.1186/s40850-021-00078-6",
+      "reviewed_doi": "10.1186/s40850-021-00078-6",
+      "publication_url": "https://europepmc.org/article/MED/37170125",
+      "source_url": "https://europepmc.org/article/MED/37170125",
+      "review_level": "abstract",
+      "disposition": "indirect_parasite_transmission",
+      "source_locator": "Abstract",
+      "summary": "Study of parasite transmission between amphipods and turtle; seasonal ingestion inferred by authors. Do not equate parasite intermediate host association to confirmed prey identity without direct diet data.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2442139",
+          "scientific_name": "Hydromedusa tectifera",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "37214640",
+      "doi": "10.3389/fnbeh.2023.1134131",
+      "reviewed_doi": "10.3389/fnbeh.2023.1134131",
+      "publication_url": "https://europepmc.org/article/MED/37214640",
+      "source_url": "https://doi.org/10.3389/fnbeh.2023.1134131",
+      "review_level": "fulltext",
+      "disposition": "controlled_ingestion",
+      "source_locator": "Methods 2.1, Results 3.2\u20133.3",
+      "summary": "Species-specific recorded feedings: L. rigida crayfish; L. pygaea sirens and mosquitofish. Prey size affects swallowing success; experimental conditions not safety endorsement.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:9434256",
+          "scientific_name": "Liodytes pygaea",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:5222691",
+          "scientific_name": "Liodytes rigida",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "37614919",
+      "doi": "10.1093/cz/zoac056",
+      "reviewed_doi": "10.1093/cz/zoac056",
+      "publication_url": "https://europepmc.org/article/MED/37614919",
+      "source_url": "https://europepmc.org/article/MED/37614919",
+      "review_level": "abstract",
+      "disposition": "diet_group_only",
+      "source_locator": "Abstract",
+      "summary": "Fecal-content study documents drought-related change in invertebrate diet diversity; taxon-specific diet table not verified.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2451019",
+          "scientific_name": "Trogonophis wiegmanni",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "37675545",
+      "doi": "10.1242/jeb.245963",
+      "reviewed_doi": "10.1242/jeb.245963",
+      "publication_url": "https://europepmc.org/article/MED/37675545",
+      "source_url": "https://doi.org/10.1242/jeb.245963",
+      "review_level": "fulltext",
+      "disposition": "controlled_ingestion",
+      "source_locator": "Materials and methods: animals and isotope experiments",
+      "summary": "Gecko consumed isotope-labelled Acheta domesticus. Mealworms in methods refer to mammalian shrew comparator, not gecko.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5221528",
+          "scientific_name": "Hemidactylus turcicus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "37693281",
+      "doi": "10.3389/fnbeh.2023.1173065",
+      "reviewed_doi": "10.3389/fnbeh.2023.1173065",
+      "publication_url": "https://europepmc.org/article/MED/37693281",
+      "source_url": "https://doi.org/10.3389/fnbeh.2023.1173065",
+      "review_level": "fulltext",
+      "disposition": "controlled_ingestion",
+      "source_locator": "Methods and Results",
+      "summary": "Five juvenile banded geckos tested using live crickets and mealworms; common labels retained as written, not inferred species.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2447244",
+          "scientific_name": "Coleonyx variegatus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "37904841",
+      "doi": "10.7717/peerj.16321",
+      "reviewed_doi": "10.7717/peerj.16321",
+      "publication_url": "https://europepmc.org/article/MED/37904841",
+      "source_url": "https://doi.org/10.7717/peerj.16321",
+      "review_level": "fulltext",
+      "disposition": "controlled_formulated_diet",
+      "source_locator": "Methods: Husbandry; Results: Mortalities, Morphometrics, Health",
+      "summary": "Farm trial compared formulated soybean-meal and animal-protein diets; weight gain comparable, belly width differed, missing animals differed (death or lost tags), tissue pathology assessed. No verdict on raw soybeans.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2441370",
+          "scientific_name": "Alligator mississippiensis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "38066945",
+      "doi": "10.3390/ani13233595",
+      "reviewed_doi": "10.3390/ani13233595",
+      "publication_url": "https://europepmc.org/article/MED/38066945",
+      "source_url": "https://doi.org/10.3390/ani13233595",
+      "review_level": "fulltext",
+      "disposition": "managed_diet_provision",
+      "source_locator": "Methods 2.7\u20132.8; Results: acceptance",
+      "summary": "Four identified insect types provided as enrichment; house cricket swallowing directly timed. Behavior results cannot establish complete long-term dietary suitability.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5221283",
+          "scientific_name": "Eublepharis macularius",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "39286599",
+      "doi": "10.3389/fvets.2024.1276436",
+      "reviewed_doi": "10.3389/fvets.2024.1276436",
+      "publication_url": "https://europepmc.org/article/MED/39286599",
+      "source_url": "https://doi.org/10.3389/fvets.2024.1276436",
+      "review_level": "fulltext",
+      "disposition": "managed_diet_provision",
+      "source_locator": "Methods: animal housing and husbandry",
+      "summary": "Three-toed box turtle subspecies received communal pellets, mixed greens, red wriggler worms and calcium; individual food uptake not established.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2443173",
+          "scientific_name": "Terrapene carolina",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "40225900",
+      "doi": "10.1002/ece3.71068",
+      "reviewed_doi": "10.1002/ece3.71068",
+      "publication_url": "https://europepmc.org/article/MED/40225900",
+      "source_url": "https://europepmc.org/article/MED/40225900",
+      "review_level": "abstract",
+      "disposition": "microbiome_context",
+      "source_locator": "Abstract",
+      "summary": "Tuatara gut bacterial seasonal variation; diet availability is background, not a measured food identity.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5227650",
+          "scientific_name": "Sphenodon punctatus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "40469724",
+      "doi": "10.3389/fmicb.2025.1559646",
+      "reviewed_doi": "10.3389/fmicb.2025.1559646",
+      "publication_url": "https://europepmc.org/article/MED/40469724",
+      "source_url": "https://doi.org/10.3389/fmicb.2025.1559646",
+      "review_level": "fulltext",
+      "disposition": "microbiome_context",
+      "source_locator": "Methods 2.1 and study design",
+      "summary": "Wild-caught Gonyosoma and Rhabdophis subjects; no food during transport and no prey detected before sampling. 16S bacterial profiles and prior dietary classifications are not prey identification.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2452268",
+          "scientific_name": "Rhabdophis tigrinus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:11126725",
+          "scientific_name": "Gonyosoma coeruleum",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "40809832",
+      "doi": "10.1002/ece3.71823",
+      "reviewed_doi": "10.1002/ece3.71823",
+      "publication_url": "https://europepmc.org/article/MED/40809832",
+      "source_url": "https://doi.org/10.1002/ece3.71823",
+      "review_level": "fulltext",
+      "disposition": "dna_detection_only",
+      "source_locator": "Methods 2.5\u20132.6; Results 3.1, Table 3",
+      "summary": "Fecal metabarcoding from 15 subadult pond turtles. Table 3 identifies insect and amphibian DNA; plant DNA present but taxa not individually listed in inspected table. Results state no reliable mollusc identifications despite abstract mentioning gastropods. Preserve reported rank and DNA-only limitation.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:8909809",
+          "scientific_name": "Emys orbicularis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "41940386",
+      "doi": "10.7717/peerj.21014",
+      "reviewed_doi": "10.7717/peerj.21014",
+      "publication_url": "https://europepmc.org/article/MED/41940386",
+      "source_url": "https://europepmc.org/article/MED/41940386",
+      "review_level": "abstract",
+      "disposition": "diet_change_context",
+      "source_locator": "Abstract",
+      "summary": "Combined housing and dietary transition increased fecal oxyurid load; isolated diet change did not. Named diet components not available in abstract.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2447367",
+          "scientific_name": "Gekko gecko",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42256873",
+      "doi": "10.1002/ece3.73706",
+      "reviewed_doi": "10.1002/ece3.73706",
+      "publication_url": "https://europepmc.org/article/MED/42256873",
+      "source_url": "https://europepmc.org/article/MED/42256873",
+      "review_level": "abstract",
+      "disposition": "documented_provision",
+      "source_locator": "Abstract",
+      "summary": "Chinese alligator standardized catfish\u2013carp diet associated with lower nematode diversity/abundance than diverse prey regimens. Common labels only; study measures parasitism, not diet-specific safety.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2441368",
+          "scientific_name": "Alligator sinensis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42510587",
+      "doi": "10.3390/antiox15070856",
+      "reviewed_doi": "10.3390/antiox15070856",
+      "publication_url": "https://europepmc.org/article/MED/42510587",
+      "source_url": "https://europepmc.org/article/MED/42510587",
+      "review_level": "abstract",
+      "disposition": "conditional_adverse_ingestion",
+      "source_locator": "Abstract",
+      "summary": "Eight-week formulated diet trial: partial fermented rapeseed meal replacement of fishmeal improved growth but accompanied by gut mucosal oxidative injury and inflammation; DHM mitigated injury. Not evidence for raw plant toxicity or unrestricted feeding.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5220435",
+          "scientific_name": "Pelodiscus sinensis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42662227",
+      "doi": "10.1002/ece3.74221",
+      "reviewed_doi": "10.1002/ece3.74221",
+      "publication_url": "https://europepmc.org/article/MED/42662227",
+      "source_url": "https://doi.org/10.1002/ece3.74221",
+      "review_level": "fulltext",
+      "disposition": "gut_content_group_only",
+      "source_locator": "Methods 2.3; Results 3; Table 1",
+      "summary": "41 non-empty stomachs, pooled by opportunistic sampling. Juveniles predominantly snails; fish increasingly dominant in larger turtles. Species-level supplementary Table S1 not inspected; preserve broad prey categories.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:8179364",
+          "scientific_name": "Pelodiscus maackii",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42981279",
+      "doi": "10.1371/journal.pone.0360735",
+      "reviewed_doi": "10.1371/journal.pone.0360735",
+      "publication_url": "https://europepmc.org/article/MED/42981279",
+      "source_url": "https://europepmc.org/article/MED/42981279",
+      "review_level": "abstract",
+      "disposition": "microbiome_context",
+      "source_locator": "Abstract",
+      "summary": "Two captive python species monitored before/after enrichment (diet and environmental changes). No named feed in abstract; independent dietary causal effect not established.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:4820533",
+          "scientific_name": "Python bivittatus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:9260388",
+          "scientific_name": "Malayopython reticulatus",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "MED:32390955:01",
+      "source_database": "MED",
+      "source_record_id": "32390955",
+      "doi": "10.3389/fmicb.2020.00550",
+      "source_url": "https://doi.org/10.3389/fmicb.2020.00550",
+      "source_locator": "Results: Food Composition of Wild and Captive Populations, Table 1",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Shinisaurus crocodilurus",
+          "taxon_id": "gbif:2448242"
+        }
+      ],
+      "food_name_as_reported": "earthworm",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "documented_provision",
+      "context": "Captive breeding diet reported, sole food type in Table 1.",
+      "limitation": "No species identity or item-specific intake/outcome established.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:32392254:01",
+      "source_database": "MED",
+      "source_record_id": "32392254",
+      "doi": "10.1371/journal.pone.0232496",
+      "source_url": "https://doi.org/10.1371/journal.pone.0232496",
+      "source_locator": "Abstract and Methods: Animals and husbandry, feeding trial",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Eublepharis macularius",
+          "taxon_id": "gbif:5221283"
+        }
+      ],
+      "food_name_as_reported": "Hermetia illucens",
+      "food_rank_as_reported": "species",
+      "observation_type": "controlled_ingestion",
+      "context": "Larvae: whole or pierced; vitamin A gut-loading arms, adult males. Apparent calcium digestibility about 43%.",
+      "limitation": "Four initial subjects refused larvae and were replaced; nutritional completeness and general safety not established.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:32392254:02",
+      "source_database": "MED",
+      "source_record_id": "32392254",
+      "doi": "10.1371/journal.pone.0232496",
+      "source_url": "https://doi.org/10.1371/journal.pone.0232496",
+      "source_locator": "Abstract and Methods: Animals and husbandry, feeding trial",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Eublepharis macularius",
+          "taxon_id": "gbif:5221283"
+        }
+      ],
+      "food_name_as_reported": "crickets",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "documented_provision",
+      "context": "Acclimation diet with fasting-treated cricket nymphs and soldier fly larvae.",
+      "limitation": "No scientific name supplied in inspected section; not the primary digestibility intervention.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:33674397:01",
+      "source_database": "MED",
+      "source_record_id": "33674397",
+      "doi": "10.1242/jeb.241414",
+      "source_url": "https://doi.org/10.1242/jeb.241414",
+      "source_locator": "Methods: dehydration protocol; Results and Figure 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Nerodia clarkii",
+          "taxon_id": "gbif:5223375"
+        }
+      ],
+      "food_name_as_reported": "Danio rerio",
+      "food_rank_as_reported": "species",
+      "observation_type": "controlled_ingestion",
+      "context": "Live fish used in separate dehydration/rehydration trials (5 snakes of each species).",
+      "limitation": "Do not extrapolate to N. taxispilota or treat food-derived water as hydration replacement.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:33674397:02",
+      "source_database": "MED",
+      "source_record_id": "33674397",
+      "doi": "10.1242/jeb.241414",
+      "source_url": "https://doi.org/10.1242/jeb.241414",
+      "source_locator": "Methods: dehydration protocol; Results and Figure 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Nerodia fasciata",
+          "taxon_id": "gbif:5223349"
+        }
+      ],
+      "food_name_as_reported": "Danio rerio",
+      "food_rank_as_reported": "species",
+      "observation_type": "controlled_ingestion",
+      "context": "Live fish used in separate dehydration/rehydration trials (5 snakes of each species).",
+      "limitation": "Do not extrapolate to N. taxispilota or treat food-derived water as hydration replacement.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:37214640:01",
+      "source_database": "MED",
+      "source_record_id": "37214640",
+      "doi": "10.3389/fnbeh.2023.1134131",
+      "source_url": "https://doi.org/10.3389/fnbeh.2023.1134131",
+      "source_locator": "Methods 2.1, Results 3.2\u20133.3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Liodytes rigida",
+          "taxon_id": "gbif:5222691"
+        }
+      ],
+      "food_name_as_reported": "Orconectes rusticus",
+      "food_rank_as_reported": "species",
+      "observation_type": "controlled_ingestion",
+      "context": "Hard- and soft-shelled crayfish in laboratory; 129 successful feedings described.",
+      "limitation": "Source-era name not independently resolved; prey size and molt conditions matter.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:37214640:02",
+      "source_database": "MED",
+      "source_record_id": "37214640",
+      "doi": "10.3389/fnbeh.2023.1134131",
+      "source_url": "https://doi.org/10.3389/fnbeh.2023.1134131",
+      "source_locator": "Methods 2.1, Results 3.2\u20133.3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Liodytes pygaea",
+          "taxon_id": "gbif:9434256"
+        }
+      ],
+      "food_name_as_reported": "Siren intermedia",
+      "food_rank_as_reported": "species",
+      "observation_type": "controlled_ingestion",
+      "context": "Juvenile sirens; nine consumed by four snakes.",
+      "limitation": "Experimental prey, not safety recommendation; large prey could not always be swallowed.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:37214640:03",
+      "source_database": "MED",
+      "source_record_id": "37214640",
+      "doi": "10.3389/fnbeh.2023.1134131",
+      "source_url": "https://doi.org/10.3389/fnbeh.2023.1134131",
+      "source_locator": "Methods 2.1, Results 3.2\u20133.3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Liodytes pygaea",
+          "taxon_id": "gbif:9434256"
+        }
+      ],
+      "food_name_as_reported": "Gambusia spp.",
+      "food_rank_as_reported": "genus",
+      "observation_type": "controlled_ingestion",
+      "context": "Mosquitofish; 18 fish eaten in laboratory trials.",
+      "limitation": "Unspecified species; do not assign species or generalized nutrition.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:37675545:01",
+      "source_database": "MED",
+      "source_record_id": "37675545",
+      "doi": "10.1242/jeb.245963",
+      "source_url": "https://doi.org/10.1242/jeb.245963",
+      "source_locator": "Materials and methods: animals and isotope experiments",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Hemidactylus turcicus",
+          "taxon_id": "gbif:5221528"
+        }
+      ],
+      "food_name_as_reported": "Acheta domesticus",
+      "food_rank_as_reported": "species",
+      "observation_type": "controlled_ingestion",
+      "context": "Crickets in acclimation and labelled fatty-acid metabolic trials.",
+      "limitation": "Treated feeder insects; mealworms were for shrews, not geckos in these methods.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:37693281:01",
+      "source_database": "MED",
+      "source_record_id": "37693281",
+      "doi": "10.3389/fnbeh.2023.1173065",
+      "source_url": "https://doi.org/10.3389/fnbeh.2023.1173065",
+      "source_locator": "Methods and Results",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Coleonyx variegatus",
+          "taxon_id": "gbif:2447244"
+        }
+      ],
+      "food_name_as_reported": "crickets",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "controlled_ingestion",
+      "context": "Juveniles consumed live prey in high-speed feeding trials.",
+      "limitation": "No species-level identity; capture performance is not long-term nutritional assessment.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:37693281:02",
+      "source_database": "MED",
+      "source_record_id": "37693281",
+      "doi": "10.3389/fnbeh.2023.1173065",
+      "source_url": "https://doi.org/10.3389/fnbeh.2023.1173065",
+      "source_locator": "Methods and Results",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Coleonyx variegatus",
+          "taxon_id": "gbif:2447244"
+        }
+      ],
+      "food_name_as_reported": "mealworms",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "controlled_ingestion",
+      "context": "Juveniles consumed live prey in high-speed feeding trials.",
+      "limitation": "No species-level identity; capture performance is not long-term nutritional assessment.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:37904841:01",
+      "source_database": "MED",
+      "source_record_id": "37904841",
+      "doi": "10.7717/peerj.16321",
+      "source_url": "https://doi.org/10.7717/peerj.16321",
+      "source_locator": "Methods: Husbandry; Results: Mortalities, Morphometrics, Health",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Alligator mississippiensis",
+          "taxon_id": "gbif:2441370"
+        }
+      ],
+      "food_name_as_reported": "soybean meal based protein diet",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "controlled_formulated_diet",
+      "context": "Eight-month commercial formulated-diet comparison; similar weight gain but belly-width and missing-animal differences.",
+      "limitation": "Formulation-level evidence only; missing animals could be dead or have lost tags; pen effect not fully controlled.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:37904841:02",
+      "source_database": "MED",
+      "source_record_id": "37904841",
+      "doi": "10.7717/peerj.16321",
+      "source_url": "https://doi.org/10.7717/peerj.16321",
+      "source_locator": "Methods: Husbandry; Results: Mortalities, Morphometrics, Health",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Alligator mississippiensis",
+          "taxon_id": "gbif:2441370"
+        }
+      ],
+      "food_name_as_reported": "animal based protein diet",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "controlled_formulated_diet",
+      "context": "Eight-month commercial formulated-diet comparison; similar weight gain but belly-width and missing-animal differences.",
+      "limitation": "Formulation-level evidence only; missing animals could be dead or have lost tags; pen effect not fully controlled.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:38066945:01",
+      "source_database": "MED",
+      "source_record_id": "38066945",
+      "doi": "10.3390/ani13233595",
+      "source_url": "https://doi.org/10.3390/ani13233595",
+      "source_locator": "Methods 2.7\u20132.8; Results: acceptance",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Eublepharis macularius",
+          "taxon_id": "gbif:5221283"
+        }
+      ],
+      "food_name_as_reported": "Acheta domesticus",
+      "food_rank_as_reported": "species",
+      "observation_type": "observed_ingestion",
+      "context": "Forceps-feeding trial timed through swallowing.",
+      "limitation": "Behavioral study, not nutritional completeness.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:38066945:02",
+      "source_database": "MED",
+      "source_record_id": "38066945",
+      "doi": "10.3390/ani13233595",
+      "source_url": "https://doi.org/10.3390/ani13233595",
+      "source_locator": "Methods 2.7\u20132.8; Results: acceptance",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Eublepharis macularius",
+          "taxon_id": "gbif:5221283"
+        }
+      ],
+      "food_name_as_reported": "Gryllus assimilis",
+      "food_rank_as_reported": "species",
+      "observation_type": "documented_provision",
+      "context": "Named feeder insects offered during enrichment.",
+      "limitation": "Offer and behavioral response do not establish item-level intake in all subjects.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:38066945:03",
+      "source_database": "MED",
+      "source_record_id": "38066945",
+      "doi": "10.3390/ani13233595",
+      "source_url": "https://doi.org/10.3390/ani13233595",
+      "source_locator": "Methods 2.7\u20132.8; Results: acceptance",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Eublepharis macularius",
+          "taxon_id": "gbif:5221283"
+        }
+      ],
+      "food_name_as_reported": "Schistocerca gregaria",
+      "food_rank_as_reported": "species",
+      "observation_type": "documented_provision",
+      "context": "Named feeder insects offered during enrichment.",
+      "limitation": "Offer and behavioral response do not establish item-level intake in all subjects.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:38066945:04",
+      "source_database": "MED",
+      "source_record_id": "38066945",
+      "doi": "10.3390/ani13233595",
+      "source_url": "https://doi.org/10.3390/ani13233595",
+      "source_locator": "Methods 2.7\u20132.8; Results: acceptance",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Eublepharis macularius",
+          "taxon_id": "gbif:5221283"
+        }
+      ],
+      "food_name_as_reported": "Musca domestica",
+      "food_rank_as_reported": "species",
+      "observation_type": "documented_provision",
+      "context": "Named feeder insects offered during enrichment.",
+      "limitation": "Offer and behavioral response do not establish item-level intake in all subjects.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:39286599:01",
+      "source_database": "MED",
+      "source_record_id": "39286599",
+      "doi": "10.3389/fvets.2024.1276436",
+      "source_url": "https://doi.org/10.3389/fvets.2024.1276436",
+      "source_locator": "Methods: animal housing and husbandry",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Terrapene carolina",
+          "taxon_id": "gbif:2443173"
+        }
+      ],
+      "food_name_as_reported": "Mazuri Tortoise Diet",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "documented_provision",
+      "context": "Communal diet of T. carolina triunguis in temperature study.",
+      "limitation": "Subspecies-specific group provision only; no species assignment for greens or worms.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:39286599:02",
+      "source_database": "MED",
+      "source_record_id": "39286599",
+      "doi": "10.3389/fvets.2024.1276436",
+      "source_url": "https://doi.org/10.3389/fvets.2024.1276436",
+      "source_locator": "Methods: animal housing and husbandry",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Terrapene carolina",
+          "taxon_id": "gbif:2443173"
+        }
+      ],
+      "food_name_as_reported": "mixed greens",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "documented_provision",
+      "context": "Communal diet of T. carolina triunguis in temperature study.",
+      "limitation": "Subspecies-specific group provision only; no species assignment for greens or worms.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:39286599:03",
+      "source_database": "MED",
+      "source_record_id": "39286599",
+      "doi": "10.3389/fvets.2024.1276436",
+      "source_url": "https://doi.org/10.3389/fvets.2024.1276436",
+      "source_locator": "Methods: animal housing and husbandry",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Terrapene carolina",
+          "taxon_id": "gbif:2443173"
+        }
+      ],
+      "food_name_as_reported": "red wriggler worms",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "documented_provision",
+      "context": "Communal diet of T. carolina triunguis in temperature study.",
+      "limitation": "Subspecies-specific group provision only; no species assignment for greens or worms.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:40809832:01",
+      "source_database": "MED",
+      "source_record_id": "40809832",
+      "doi": "10.1002/ece3.71823",
+      "source_url": "https://doi.org/10.1002/ece3.71823",
+      "source_locator": "Methods 2.5\u20132.6; Results 3.1, Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Emys orbicularis",
+          "taxon_id": "gbif:8909809"
+        }
+      ],
+      "food_name_as_reported": "Hyphydrus ovatus",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Reported taxon sequences in fecal Table 3 after reintroduction.",
+      "limitation": "Sequence detection only, some read counts low; possible secondary/environmental signal; no direct intake, dose or safety.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:40809832:02",
+      "source_database": "MED",
+      "source_record_id": "40809832",
+      "doi": "10.1002/ece3.71823",
+      "source_url": "https://doi.org/10.1002/ece3.71823",
+      "source_locator": "Methods 2.5\u20132.6; Results 3.1, Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Emys orbicularis",
+          "taxon_id": "gbif:8909809"
+        }
+      ],
+      "food_name_as_reported": "Enochrus testaceus",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Reported taxon sequences in fecal Table 3 after reintroduction.",
+      "limitation": "Sequence detection only, some read counts low; possible secondary/environmental signal; no direct intake, dose or safety.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:40809832:03",
+      "source_database": "MED",
+      "source_record_id": "40809832",
+      "doi": "10.1002/ece3.71823",
+      "source_url": "https://doi.org/10.1002/ece3.71823",
+      "source_locator": "Methods 2.5\u20132.6; Results 3.1, Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Emys orbicularis",
+          "taxon_id": "gbif:8909809"
+        }
+      ],
+      "food_name_as_reported": "Ilyocoris cimicoides",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Reported taxon sequences in fecal Table 3 after reintroduction.",
+      "limitation": "Sequence detection only, some read counts low; possible secondary/environmental signal; no direct intake, dose or safety.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:40809832:04",
+      "source_database": "MED",
+      "source_record_id": "40809832",
+      "doi": "10.1002/ece3.71823",
+      "source_url": "https://doi.org/10.1002/ece3.71823",
+      "source_locator": "Methods 2.5\u20132.6; Results 3.1, Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Emys orbicularis",
+          "taxon_id": "gbif:8909809"
+        }
+      ],
+      "food_name_as_reported": "Ranatra linearis",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Reported taxon sequences in fecal Table 3 after reintroduction.",
+      "limitation": "Sequence detection only, some read counts low; possible secondary/environmental signal; no direct intake, dose or safety.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:40809832:05",
+      "source_database": "MED",
+      "source_record_id": "40809832",
+      "doi": "10.1002/ece3.71823",
+      "source_url": "https://doi.org/10.1002/ece3.71823",
+      "source_locator": "Methods 2.5\u20132.6; Results 3.1, Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Emys orbicularis",
+          "taxon_id": "gbif:8909809"
+        }
+      ],
+      "food_name_as_reported": "Coenagrion pulchellum",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Reported taxon sequences in fecal Table 3 after reintroduction.",
+      "limitation": "Sequence detection only, some read counts low; possible secondary/environmental signal; no direct intake, dose or safety.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:40809832:06",
+      "source_database": "MED",
+      "source_record_id": "40809832",
+      "doi": "10.1002/ece3.71823",
+      "source_url": "https://doi.org/10.1002/ece3.71823",
+      "source_locator": "Methods 2.5\u20132.6; Results 3.1, Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Emys orbicularis",
+          "taxon_id": "gbif:8909809"
+        }
+      ],
+      "food_name_as_reported": "Ischnura elegans",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Reported taxon sequences in fecal Table 3 after reintroduction.",
+      "limitation": "Sequence detection only, some read counts low; possible secondary/environmental signal; no direct intake, dose or safety.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:40809832:07",
+      "source_database": "MED",
+      "source_record_id": "40809832",
+      "doi": "10.1002/ece3.71823",
+      "source_url": "https://doi.org/10.1002/ece3.71823",
+      "source_locator": "Methods 2.5\u20132.6; Results 3.1, Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Emys orbicularis",
+          "taxon_id": "gbif:8909809"
+        }
+      ],
+      "food_name_as_reported": "Sympecma fusca",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Reported taxon sequences in fecal Table 3 after reintroduction.",
+      "limitation": "Sequence detection only, some read counts low; possible secondary/environmental signal; no direct intake, dose or safety.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:40809832:08",
+      "source_database": "MED",
+      "source_record_id": "40809832",
+      "doi": "10.1002/ece3.71823",
+      "source_url": "https://doi.org/10.1002/ece3.71823",
+      "source_locator": "Methods 2.5\u20132.6; Results 3.1, Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Emys orbicularis",
+          "taxon_id": "gbif:8909809"
+        }
+      ],
+      "food_name_as_reported": "Sympetrum striolatum",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Reported taxon sequences in fecal Table 3 after reintroduction.",
+      "limitation": "Sequence detection only, some read counts low; possible secondary/environmental signal; no direct intake, dose or safety.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:40809832:09",
+      "source_database": "MED",
+      "source_record_id": "40809832",
+      "doi": "10.1002/ece3.71823",
+      "source_url": "https://doi.org/10.1002/ece3.71823",
+      "source_locator": "Methods 2.5\u20132.6; Results 3.1, Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Emys orbicularis",
+          "taxon_id": "gbif:8909809"
+        }
+      ],
+      "food_name_as_reported": "Anthrenus sp. KY KLB-2011",
+      "food_rank_as_reported": "genus",
+      "observation_type": "dna_detection_only",
+      "context": "Reported fecal DNA identities; retain unresolved Anthrenus label as in Table 3.",
+      "limitation": "No species inferred from genus or provisional sequence label; possible secondary/environmental signal.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:40809832:10",
+      "source_database": "MED",
+      "source_record_id": "40809832",
+      "doi": "10.1002/ece3.71823",
+      "source_url": "https://doi.org/10.1002/ece3.71823",
+      "source_locator": "Methods 2.5\u20132.6; Results 3.1, Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Emys orbicularis",
+          "taxon_id": "gbif:8909809"
+        }
+      ],
+      "food_name_as_reported": "Anax",
+      "food_rank_as_reported": "genus",
+      "observation_type": "dna_detection_only",
+      "context": "Reported fecal DNA identities; retain unresolved Anthrenus label as in Table 3.",
+      "limitation": "No species inferred from genus or provisional sequence label; possible secondary/environmental signal.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:40809832:11",
+      "source_database": "MED",
+      "source_record_id": "40809832",
+      "doi": "10.1002/ece3.71823",
+      "source_url": "https://doi.org/10.1002/ece3.71823",
+      "source_locator": "Methods 2.5\u20132.6; Results 3.1, Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Emys orbicularis",
+          "taxon_id": "gbif:8909809"
+        }
+      ],
+      "food_name_as_reported": "Pelophylax",
+      "food_rank_as_reported": "genus",
+      "observation_type": "dna_detection_only",
+      "context": "Reported fecal DNA identities; retain unresolved Anthrenus label as in Table 3.",
+      "limitation": "No species inferred from genus or provisional sequence label; possible secondary/environmental signal.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:40809832:12",
+      "source_database": "MED",
+      "source_record_id": "40809832",
+      "doi": "10.1002/ece3.71823",
+      "source_url": "https://doi.org/10.1002/ece3.71823",
+      "source_locator": "Methods 2.5\u20132.6; Results 3.1, Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Emys orbicularis",
+          "taxon_id": "gbif:8909809"
+        }
+      ],
+      "food_name_as_reported": "Unidentified Aeshnidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "dna_detection_only",
+      "context": "Reported unresolved family-level fecal reads, Table 3.",
+      "limitation": "Do not map to a species. No direct ingestion or safety inference.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42256873:01",
+      "source_database": "MED",
+      "source_record_id": "42256873",
+      "doi": "10.1002/ece3.73706",
+      "source_url": "https://europepmc.org/article/MED/42256873",
+      "source_locator": "Abstract",
+      "review_level": "abstract",
+      "consumers": [
+        {
+          "name": "Alligator sinensis",
+          "taxon_id": "gbif:2441368"
+        }
+      ],
+      "food_name_as_reported": "catfish",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "documented_provision",
+      "context": "Standardized combined catfish-carp feeding regimen, abstract.",
+      "limitation": "No species, proportions, individual intake, or food-specific causal safety claim.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42256873:02",
+      "source_database": "MED",
+      "source_record_id": "42256873",
+      "doi": "10.1002/ece3.73706",
+      "source_url": "https://europepmc.org/article/MED/42256873",
+      "source_locator": "Abstract",
+      "review_level": "abstract",
+      "consumers": [
+        {
+          "name": "Alligator sinensis",
+          "taxon_id": "gbif:2441368"
+        }
+      ],
+      "food_name_as_reported": "carp",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "documented_provision",
+      "context": "Standardized combined catfish-carp feeding regimen, abstract.",
+      "limitation": "No species, proportions, individual intake, or food-specific causal safety claim.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42510587:01",
+      "source_database": "MED",
+      "source_record_id": "42510587",
+      "doi": "10.3390/antiox15070856",
+      "source_url": "https://europepmc.org/article/MED/42510587",
+      "source_locator": "Abstract",
+      "review_level": "abstract",
+      "consumers": [
+        {
+          "name": "Pelodiscus sinensis",
+          "taxon_id": "gbif:5220435"
+        }
+      ],
+      "food_name_as_reported": "fermented rapeseed meal",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "conditional_adverse_ingestion",
+      "context": "Partial fishmeal substitution in formulated diet; intestinal injury indicators despite growth improvement.",
+      "limitation": "Conditional formulation effect, not raw rapeseed or all Brassica safety; mixture and dosage matter.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42510587:02",
+      "source_database": "MED",
+      "source_record_id": "42510587",
+      "doi": "10.3390/antiox15070856",
+      "source_url": "https://europepmc.org/article/MED/42510587",
+      "source_locator": "Abstract",
+      "review_level": "abstract",
+      "consumers": [
+        {
+          "name": "Pelodiscus sinensis",
+          "taxon_id": "gbif:5220435"
+        }
+      ],
+      "food_name_as_reported": "fishmeal",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "documented_provision",
+      "context": "Fishmeal-based control and partial substitution diets.",
+      "limitation": "Processed composite, no fish species identity or standalone safety conclusion.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42662227:01",
+      "source_database": "MED",
+      "source_record_id": "42662227",
+      "doi": "10.1002/ece3.74221",
+      "source_url": "https://doi.org/10.1002/ece3.74221",
+      "source_locator": "Methods 2.3; Results 3; Table 1",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Pelodiscus maackii",
+          "taxon_id": "gbif:8179364"
+        }
+      ],
+      "food_name_as_reported": "freshwater snails",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "gut_content",
+      "context": "Stomach-content categories reported across life stages in Table 1; snail-dominant juvenile diet and fish-dominant older stages.",
+      "limitation": "Pooled opportunistic samples; source broad categories not species; no individual safety rating.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42662227:02",
+      "source_database": "MED",
+      "source_record_id": "42662227",
+      "doi": "10.1002/ece3.74221",
+      "source_url": "https://doi.org/10.1002/ece3.74221",
+      "source_locator": "Methods 2.3; Results 3; Table 1",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Pelodiscus maackii",
+          "taxon_id": "gbif:8179364"
+        }
+      ],
+      "food_name_as_reported": "aquatic decapods",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "gut_content",
+      "context": "Stomach-content categories reported across life stages in Table 1; snail-dominant juvenile diet and fish-dominant older stages.",
+      "limitation": "Pooled opportunistic samples; source broad categories not species; no individual safety rating.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42662227:03",
+      "source_database": "MED",
+      "source_record_id": "42662227",
+      "doi": "10.1002/ece3.74221",
+      "source_url": "https://doi.org/10.1002/ece3.74221",
+      "source_locator": "Methods 2.3; Results 3; Table 1",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Pelodiscus maackii",
+          "taxon_id": "gbif:8179364"
+        }
+      ],
+      "food_name_as_reported": "aquatic insect larvae",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "gut_content",
+      "context": "Stomach-content categories reported across life stages in Table 1; snail-dominant juvenile diet and fish-dominant older stages.",
+      "limitation": "Pooled opportunistic samples; source broad categories not species; no individual safety rating.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42662227:04",
+      "source_database": "MED",
+      "source_record_id": "42662227",
+      "doi": "10.1002/ece3.74221",
+      "source_url": "https://doi.org/10.1002/ece3.74221",
+      "source_locator": "Methods 2.3; Results 3; Table 1",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Pelodiscus maackii",
+          "taxon_id": "gbif:8179364"
+        }
+      ],
+      "food_name_as_reported": "fish",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "gut_content",
+      "context": "Stomach-content categories reported across life stages in Table 1; snail-dominant juvenile diet and fish-dominant older stages.",
+      "limitation": "Pooled opportunistic samples; source broad categories not species; no individual safety rating.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    },
+    {
+      "observation_id": "MED:42662227:05",
+      "source_database": "MED",
+      "source_record_id": "42662227",
+      "doi": "10.1002/ece3.74221",
+      "source_url": "https://doi.org/10.1002/ece3.74221",
+      "source_locator": "Methods 2.3; Results 3; Table 1",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Pelodiscus maackii",
+          "taxon_id": "gbif:8179364"
+        }
+      ],
+      "food_name_as_reported": "terrestrial invertebrates",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "gut_content",
+      "context": "Stomach-content categories reported across life stages in Table 1; snail-dominant juvenile diet and fish-dominant older stages.",
+      "limitation": "Pooled opportunistic samples; source broad categories not species; no individual safety rating.",
+      "food_taxon_id": null,
+      "feeding_verdict": null,
+      "public_eligible": false
+    }
+  ],
+  "source_worklist_sha256": "de6e7da543159c996f3e4f7ca9f599635481cee27583a8c69aa1f1089af79304"
+}
