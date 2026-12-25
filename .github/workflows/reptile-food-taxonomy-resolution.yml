@@ -4,6 +4,11 @@ on:
     paths:
       - 'scripts/resolve_reptile_food_taxonomy.py'
       - 'scripts/build_reptile_review_worklist.py'
+      - 'scripts/advance_reptile_review_worklist.py'
+      - 'scripts/compact_reptile_taxonomy_crosswalk.py'
+      - 'tests/test_reptile_publication_review_batch.py'
+      - 'research/evidence-queue/reptile_publication_review_*'
+      - 'research/evidence-queue/reptile_food_taxonomy_snapshot_*'
       - 'research/evidence-queue/reptile_remaining_publication_worklist_*'
       - 'tests/test_terrestrial_tortoise_review.py'
       - 'research/evidence-queue/terrestrial_tortoise_source_review_*'
@@ -21,6 +26,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -p 'test_terrestrial_tortoise_review.py' -v
+      - run: python -m unittest discover -s tests -p 'test_reptile_publication_review_batch.py' -v
   resolve:
     needs: qa
     runs-on: ubuntu-latest
@@ -34,6 +40,7 @@ jobs:
           python scripts/resolve_reptile_food_taxonomy.py \
             --input research/evidence-queue/reptile_priority_source_review_20261224.json \
                     research/evidence-queue/terrestrial_tortoise_source_review_20261224.json \
+                    research/evidence-queue/reptile_publication_review_20261225.json \
             --output artifacts/food-taxonomy-crosswalk.json
       - uses: actions/upload-artifact@v4
         if: always()
