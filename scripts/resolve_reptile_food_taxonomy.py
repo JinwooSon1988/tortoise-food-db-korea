@@ -15,7 +15,8 @@ from pathlib import Path
 API = "https://api.gbif.org/v1/"
 PLANTS = {"Lactuca sativa", "Cucumis sativus", "Capsicum annuum", "Hydrilla verticillata",
           "Lemna valdiviana", "Heliotropium polyphyllum", "Fimbristylis cymosa", "Polypremum procumbens"}
-SCOPES = {"research_only_source_review", "research_only_terrestrial_tortoise_review"}
+SCOPES = {"research_only_source_review", "research_only_terrestrial_tortoise_review",
+          "research_only_publication_review_batch"}
 
 
 def get(path, params=None):
@@ -40,6 +41,8 @@ def resolve_name(name, rank, fetch=get):
     base = {"source_name": name, "source_rank": rank, "query": query,
             "accepted_name": None, "accepted_gbif_key": None, "matched_gbif_key": None,
             "source_url": None, "public_eligible": False, "feeding_verdict": None}
+    if rank in {"family", "order", "class", "phylum", "kingdom"}:
+        return {**base, "status": "higher_rank_not_resolved", "reason": "Source rank retained; resolver does not promote higher-rank labels"}
     if rank not in {"species", "genus"}:
         return {**base, "status": "non_taxonomic_or_common_name", "reason": "No taxon inferred"}
     required = r"[A-Z][a-z]+" + (r" [a-z][a-z-]+" if rank == "species" else "")
@@ -144,15 +147,20 @@ def check_col_xr(row, fetch=get):
 def build(paths, output, fetch=get):
     names = {}
     inputs = {}
+    observation_ids = set()
     for p in paths:
         data = p.read_bytes()
         inputs[p.name] = hashlib.sha256(data).hexdigest()
         batch = json.loads(data)
-        if batch.get("scope") not in SCOPES or batch.get("public_eligible") is not False:
+        if (batch.get("scope") not in SCOPES or batch.get("public_eligible") is not False
+                or batch.get("feeding_verdict_use") is not False):
             raise ValueError("Unexpected source scope")
         for o in batch["observations"]:
             if o.get("public_eligible") is not False or o.get("feeding_verdict") is not None:
                 raise ValueError("Unexpected feeding verdict or public eligibility")
+            if o["observation_id"] in observation_ids:
+                raise ValueError("Duplicate observation ID across review inputs")
+            observation_ids.add(o["observation_id"])
             k = (o["food_name_as_reported"], o["food_rank_as_reported"])
             names.setdefault(k, []).append({"batch": p.name, "observation_id": o["observation_id"]})
     keys = sorted(names)

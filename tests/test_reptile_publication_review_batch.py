@@ -73,6 +73,21 @@ class PublicationBatchTest(unittest.TestCase):
                 p=Path(d)/BATCH.name;p.write_text(json.dumps(b))
                 with self.assertRaises(ValueError):advance(PRIOR,p)
 
+    def test_new_batch_resolver_contract(self):
+        from scripts.resolve_reptile_food_taxonomy import build
+        def no_match(*args):
+            return {}
+        with tempfile.TemporaryDirectory() as d:
+            output=Path(d)/"crosswalk.json"
+            paths=[ROOT/"reptile_priority_source_review_20261224.json",ROOT/"terrestrial_tortoise_source_review_20261224.json",BATCH]
+            result=build(paths,output,fetch=no_match)
+            self.assertEqual(result["observation_count"],97)
+            family=[r for r in result["rows"] if r["source_rank"]=="family"]
+            self.assertEqual(len(family),1)
+            self.assertEqual(family[0]["status"],"higher_rank_not_resolved")
+            self.assertIsNone(family[0]["accepted_gbif_key"])
+            with self.assertRaises(ValueError):build(paths+[BATCH],Path(d)/"duplicate.json",fetch=no_match)
+
     def test_persisted_taxonomy_snapshot(self):
         data=read(SNAPSHOT)
         self.assertEqual(data["raw_artifact"]["artifact_id"],17751363864)
