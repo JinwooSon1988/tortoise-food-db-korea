@@ -16,7 +16,8 @@ def url(path):
     return BASE + path
 # A catalog entry (no feeding grade) for the search and detail checks.
 CAT = json.loads((ROOT / "data/plant-catalog/search.json").read_text(encoding="utf-8"))["rows"]
-SAMPLE = next(r for r in CAT if r[5]) if any(r[5] for r in CAT) else CAT[0]
+SAMPLE = next(r for r in CAT if r[0] == "gbif:2984559")
+assert SAMPLE[1] == "Castilla ulei" and SAMPLE[5] == 1
 
 with sync_playwright() as pw:
     browser = pw.chromium.launch(headless=True)
@@ -37,7 +38,7 @@ with sync_playwright() as pw:
         assert not errors, f"JS errors at {width}px: {errors}"
         page.goto(url("all-plants/index.html"), wait_until="load")
         grade_buttons = page.locator(".gradelegend button")
-        assert grade_buttons.count() == 6, "expected A/B/C/D/hold/unassessed filters"
+        assert grade_buttons.evaluate_all("(els) => els.map(el => el.dataset.grade)") == ["A", "B", "C", "D", "feeding_pending", "보류", "미확정"], "expected seven distinct feeding filters"
         if width <= 639:
             layout = page.locator(".gradelegend").evaluate("(el) => getComputedStyle(el).display")
             assert layout == "grid", f"mobile grade legend should use grid, got {layout}"
@@ -50,18 +51,33 @@ with sync_playwright() as pw:
                 box = grade_buttons.nth(i).bounding_box()
                 assert box and box["x"] >= -1 and box["x"] + box["width"] <= width + 1, f"grade {i} clipped on mobile"
         assert not errors, f"JS errors at {width}px: {errors}"
+        page.locator("#verdict option[value=feeding_pending]").wait_for(state="attached", timeout=30000)
+        page.locator(".gradelegend button[data-grade=feeding_pending]").click()
+        assert page.locator("#verdict").input_value() == "feeding_pending"
         page.locator("#q").fill(SAMPLE[1])
         link = page.locator('a[href^="../taxon/?id=' + SAMPLE[0].replace(":", "%3A") + '"]:visible').first
         link.wait_for(timeout=10000)
         link.click()
         page.wait_for_url("**/taxon/**")
-        page.locator("h1").wait_for(timeout=10000)
-        assert SAMPLE[1] in page.locator(".sub").inner_text(), "taxon detail shows another plant"
-        assert "급여 안전성 미확정" in page.locator(".status").inner_text()
-        assert page.locator(".verdictbadge").count() == 0, "catalog entry must not show a grade badge"
+        page.locator(".decision .verdictlabel").wait_for(timeout=10000)
+        assert SAMPLE[1] in page.locator(".sub .sci").inner_text(), "taxon detail shows another plant"
+        assert page.locator(".decision .verdictlabel").inner_text().strip() == "급여 안전성 미확정"
+        assert page.locator(".decision .verdictbadge").inner_text().strip() == "—", "unassessed catalog entry must not show an A–D grade"
+        assert "분변" in page.locator(".decision .decisionwhy").inner_text()
+        assert "13개" in page.locator(".decision .decisionwhy").inner_text()
+        assert page.locator('#evidence a[href="https://doi.org/10.1007/s00442-009-1396-8"]').count() >= 1
         page.goto(url("taxon/?id=" + SAMPLE[0] + "&lang=en"), wait_until="load")
-        page.locator(".status").wait_for(timeout=10000)
-        assert "Feeding safety not established" in page.locator(".status").inner_text()
+        page.locator(".decision .verdictlabel").wait_for(timeout=10000)
+        assert page.locator(".decision .verdictlabel").inner_text().strip() == "Feeding safety not established"
+        assert page.locator(".decision .verdictbadge").inner_text().strip() == "—"
+        assert "fecal" in page.locator(".decision .decisionwhy").inner_text().lower()
+        assert "13" in page.locator(".decision .decisionwhy").inner_text()
+        page.goto(url("taxon/?id=gbif:3764831&lang=en"), wait_until="load")
+        page.locator(".decision .verdictlabel").wait_for(timeout=10000)
+        assert "Helicostylis tomentosa" == page.locator(".sub .sci").inner_text().strip()
+        assert page.locator(".decision .verdictbadge").inner_text().strip() == "—"
+        assert "17" in page.locator(".decision .decisionwhy").inner_text()
+        assert page.locator('#evidence a[href="https://doi.org/10.1007/s00442-009-1396-8"]').count() >= 1
         page.goto(url("index.html"), wait_until="load")
         page.locator("#searchInput").fill(SAMPLE[1])
         page.locator("#taxonomy-home-results a").first.wait_for(timeout=10000)
