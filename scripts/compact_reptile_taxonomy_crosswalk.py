@@ -11,10 +11,18 @@ RUN_ID = 51548814556
 RAW_SHA256 = "5f69de0589746f435642cf1b8b63ec48fd6ec14d54c3bf8b63351259c0f7c257"
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 
+ARTIFACT_PROFILES = {
+    RAW_SHA256: (RUN_ID, ARTIFACT_ID, 56),
+    "e96a0bd5b8200f55c1337997a6f9cafcf3c38f5bd8092e649834048bba82641e": (51779112159, 17846466008, 97),
+}
 def compact(raw, inputs):
-    if sha(raw) != RAW_SHA256:
+    raw_hash = sha(raw)
+    if raw_hash not in ARTIFACT_PROFILES:
         raise ValueError("Unexpected original artifact checksum")
+    run_id, artifact_id, expected_count = ARTIFACT_PROFILES[raw_hash]
     source = json.loads(raw.read_text())
+    if source["observation_count"] != expected_count:
+        raise ValueError("Artifact count mismatch")
     if source["public_eligible"] is not False or source["feeding_verdict_use"] is not False:
         raise ValueError("Unsafe source")
     if {p.name:sha(p) for p in inputs} != source["inputs"]:
@@ -46,9 +54,9 @@ def compact(raw, inputs):
     if seen != set(lookup) or len(rows)!=source["unique_source_labels"] or len(seen)!=source["observation_count"]:
         raise ValueError("Incomplete snapshot")
     return {**{k:v for k,v in source.items() if k!="rows"},
-        "raw_artifact":{"run_id":RUN_ID,"artifact_id":ARTIFACT_ID,"sha256":RAW_SHA256,
-          "url":f"https://github.com/JinwooSon1988/tortoise-food-db-korea/actions/runs/{RUN_ID}/artifacts/{ARTIFACT_ID}"},
-        "snapshot_note":"Compact archived decisions for the original 56 observations only. Raw API responses excluded; crosswalk is not updated or independently re-resolved.",
+        "raw_artifact":{"run_id":run_id,"artifact_id":artifact_id,"sha256":raw_hash,
+          "url":f"https://github.com/JinwooSon1988/tortoise-food-db-korea/actions/runs/{run_id}/artifacts/{artifact_id}"},
+        "snapshot_note":f"Compact archived decisions for {expected_count} observations only. Raw API responses excluded; crosswalk is not updated or independently re-resolved.",
         "taxonomy_disposition_counts":dict(Counter(r["taxonomy_disposition"] for r in rows)),
         "rows":rows}
 if __name__ == "__main__":
