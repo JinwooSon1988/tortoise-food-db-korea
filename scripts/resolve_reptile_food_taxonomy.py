@@ -14,7 +14,9 @@ from pathlib import Path
 
 API = "https://api.gbif.org/v1/"
 PLANTS = {"Lactuca sativa", "Cucumis sativus", "Capsicum annuum", "Hydrilla verticillata",
-          "Lemna valdiviana", "Heliotropium polyphyllum", "Fimbristylis cymosa", "Polypremum procumbens"}
+          "Lemna valdiviana", "Heliotropium polyphyllum", "Fimbristylis cymosa", "Polypremum procumbens",
+          "Annona", "Chrysobalanus", "Nymphaea", "Desmondium scorpiurus",
+          "Ficus", "Rubus", "Musa", "Schinus terebinthifolius"}
 SCOPES = {"research_only_source_review", "research_only_terrestrial_tortoise_review",
           "research_only_publication_review_batch"}
 
@@ -162,6 +164,14 @@ def build(paths, output, fetch=get):
                 raise ValueError("Duplicate observation ID across review inputs")
             observation_ids.add(o["observation_id"])
             k = (o["food_name_as_reported"], o["food_rank_as_reported"])
+            kingdom_hint = o.get("food_kingdom_as_reported")
+            if kingdom_hint is not None:
+                if kingdom_hint not in {"Animalia", "Plantae"}:
+                    raise ValueError("Unknown source kingdom")
+                if k[1] in {"species", "genus"}:
+                    q = re.sub(r"\s+spp?\.$", "", k[0]) if k[1] == "genus" else k[0]
+                    if kingdom_hint != ("Plantae" if q in PLANTS else "Animalia"):
+                        raise ValueError("Source kingdom differs from explicit resolver mapping")
             names.setdefault(k, []).append({"batch": p.name, "observation_id": o["observation_id"]})
     keys = sorted(names)
     with ThreadPoolExecutor(max_workers=4) as pool:

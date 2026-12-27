@@ -1,0 +1,3388 @@
+{
+  "schema_version": 1,
+  "scope": "research_only_publication_review_batch",
+  "review_date": "2026-12-27",
+  "source_worklist": "research/evidence-queue/reptile_remaining_publication_worklist_20261225.json",
+  "source_worklist_sha256": "73d6a24052fe65b373d21846f76451602275750def967d30d5b1e1f0bf2f4544",
+  "source_queue_sha256": "70d4f72367295585ed52a03ab172b4cdbd7b0f92bf96fcb482d3bba7bccf2570",
+  "literature_artifact_sha256": "246b4f5eac8bde416f3c084134974be6b496fe6d41478de1ae30b1339a343b46",
+  "selection_note": "All 69 remaining topic-priority records in historical worklist; source-specific abstract screen with relevant full-text excerpts for selected high-yield records. Review is not an exhaustive full-text/supplement audit.",
+  "scope_limits": [
+    "No public promotion or feeding verdict; observations are research-only.",
+    "Archived abstract screens are preliminary, and not exclusion of all possible full-text food evidence.",
+    "Food names and ranks preserved; nested stomach detections are not additive or independent events.",
+    "DNA signals, direct remains, local reports, supplement exposure and provision remain distinct.",
+    "No independent second review or new food taxonomy resolution implied. Spelling conflicts are retained, not silently corrected.",
+    "No assumption that a source's matched reptile is a consumer; no inferred edible species from habitat, assays or parasites."
+  ],
+  "followup_source_record_ids": [
+    "35879521",
+    "38359299",
+    "39075553",
+    "39184396",
+    "41924123",
+    "42376688",
+    "42746048",
+    "IND605173218",
+    "IND605752255",
+    "494171",
+    "10801396",
+    "22458235",
+    "25935709",
+    "29082471",
+    "29689965",
+    "42420376",
+    "PPR1039929",
+    "PPR1057781"
+  ],
+  "selected_pair_count": 111,
+  "unique_publication_count": 69,
+  "observation_count": 53,
+  "source_count_with_observations": 6,
+  "feeding_verdict_use": false,
+  "public_eligible": false,
+  "reviews": [
+    {
+      "source_database": "MED",
+      "source_record_id": "20055998",
+      "doi": "10.1186/1471-2164-11-14",
+      "reviewed_doi": "10.1186/1471-2164-11-14",
+      "publication_url": "https://europepmc.org/article/MED/20055998",
+      "source_url": "https://europepmc.org/article/MED/20055998",
+      "review_level": "abstract",
+      "disposition": "genome_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Mitochondrial phylogeny and genome evolution; dietary shift discussed as an evolutionary hypothesis, not an identified food.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2451673",
+          "scientific_name": "Anilius scytale",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "genomic_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2448703",
+          "scientific_name": "Rhinophis philippinus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "genomic_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "23144831",
+      "doi": "10.1371/journal.pone.0047852",
+      "reviewed_doi": "10.1371/journal.pone.0047852",
+      "publication_url": "https://europepmc.org/article/MED/23144831",
+      "source_url": "https://europepmc.org/article/MED/23144831",
+      "review_level": "abstract",
+      "disposition": "anatomy_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Cranial and neck anatomy of the two sea turtles; inferred feeding mechanics, not direct diet-item evidence.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:8894817",
+          "scientific_name": "Caretta caretta",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2442165",
+          "scientific_name": "Lepidochelys kempii",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "23724135",
+      "doi": "10.1371/journal.pone.0065295",
+      "reviewed_doi": "10.1371/journal.pone.0065295",
+      "publication_url": "https://europepmc.org/article/MED/23724135",
+      "source_url": "https://europepmc.org/article/MED/23724135",
+      "review_level": "abstract",
+      "disposition": "biomechanics_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Living crocodilians provide mechanical-model comparisons with fossil spinosaurs; no item-specific consumption shown.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2441370",
+          "scientific_name": "Alligator mississippiensis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "biomechanical_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2441360",
+          "scientific_name": "Gavialis gangeticus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "biomechanical_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2441403",
+          "scientific_name": "Mecistops cataphractus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "biomechanical_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "25635152",
+      "doi": "10.1111/eth.12236",
+      "reviewed_doi": "10.1111/eth.12236",
+      "publication_url": "https://europepmc.org/article/MED/25635152",
+      "source_url": "https://europepmc.org/article/MED/25635152",
+      "review_level": "abstract",
+      "disposition": "encounter_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Black-bear reactions to encountering snakes; the rattlesnake is an encountered animal, not the consumer.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2444468",
+          "scientific_name": "Crotalus horridus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "encountered_animal_not_consumer",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "28114412",
+      "doi": "10.1371/journal.pone.0170789",
+      "reviewed_doi": "10.1371/journal.pone.0170789",
+      "publication_url": "https://europepmc.org/article/MED/28114412",
+      "source_url": "https://europepmc.org/article/MED/28114412",
+      "review_level": "abstract",
+      "disposition": "reverse_host_role",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Copepods were cultured using turtle skin; turtle is host/substrate rather than consumer.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:8894817",
+          "scientific_name": "Caretta caretta",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "host_substrate_not_consumer",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "31539419",
+      "doi": "10.1371/journal.pone.0222754",
+      "reviewed_doi": "10.1371/journal.pone.0222754",
+      "publication_url": "https://europepmc.org/article/MED/31539419",
+      "source_url": "https://europepmc.org/article/MED/31539419",
+      "review_level": "abstract",
+      "disposition": "reverse_prey_role",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Tiger shark trophic ecology; green turtle is a possible prey resource, not the feeding subject.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2442225",
+          "scientific_name": "Chelonia mydas",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "prey_context_not_consumer",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "31805055",
+      "doi": "10.1371/journal.pntd.0007899",
+      "reviewed_doi": "10.1371/journal.pntd.0007899",
+      "publication_url": "https://europepmc.org/article/MED/31805055",
+      "source_url": "https://europepmc.org/article/MED/31805055",
+      "review_level": "abstract",
+      "disposition": "venom_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Antivenom coverage and venom profiles; venom activity cannot substitute for documented consumption.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2470351",
+          "scientific_name": "Naja naja",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:9133009",
+          "scientific_name": "Bungarus caeruleus",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:8602156",
+          "scientific_name": "Daboia russelii",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2443876",
+          "scientific_name": "Echis carinatus",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "32656000",
+      "doi": "10.7717/peerj.9468",
+      "reviewed_doi": "10.7717/peerj.9468",
+      "publication_url": "https://europepmc.org/article/MED/32656000",
+      "source_url": "https://europepmc.org/article/MED/32656000",
+      "review_level": "abstract",
+      "disposition": "biomechanics_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Bite force and mechanisms of tooth attachment; no observed identified food.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5227650",
+          "scientific_name": "Sphenodon punctatus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "32998205",
+      "doi": "10.3390/pathogens9100799",
+      "reviewed_doi": "10.3390/pathogens9100799",
+      "publication_url": "https://europepmc.org/article/MED/32998205",
+      "source_url": "https://europepmc.org/article/MED/32998205",
+      "review_level": "abstract",
+      "disposition": "host_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Systematic review of zoonotic bacterial transmission; reptiles are microbial hosts, not reported consumers.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2459658",
+          "scientific_name": "Iguana iguana",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "microbial_host",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2465641",
+          "scientific_name": "Pogona vitticeps",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "microbial_host",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2462536",
+          "scientific_name": "Tiliqua nigrolutea",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "microbial_host",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "33504585",
+      "doi": "10.1242/jeb.234831",
+      "reviewed_doi": "10.1242/jeb.234831",
+      "publication_url": "https://europepmc.org/article/MED/33504585",
+      "source_url": "https://europepmc.org/article/MED/33504585",
+      "review_level": "abstract",
+      "disposition": "biomechanics_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Comparative cranial mechanics under modeled bite loads, no item identified.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5227370",
+          "scientific_name": "Salvator merianae",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2470656",
+          "scientific_name": "Varanus niloticus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "33732432",
+      "doi": "10.1002/ece3.7023",
+      "reviewed_doi": "10.1002/ece3.7023",
+      "publication_url": "https://europepmc.org/article/MED/33732432",
+      "source_url": "https://europepmc.org/article/MED/33732432",
+      "review_level": "abstract",
+      "disposition": "defense_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Tail breakage and defensive behavior inferred from museum specimens, not food identification.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2472932",
+          "scientific_name": "Amphisbaena vermicularis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "34280208",
+      "doi": "10.1371/journal.pone.0253916",
+      "reviewed_doi": "10.1371/journal.pone.0253916",
+      "publication_url": "https://europepmc.org/article/MED/34280208",
+      "source_url": "https://europepmc.org/article/MED/34280208",
+      "review_level": "abstract",
+      "disposition": "physiology_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Comparative plasma lipid profiling of captured foraging turtles; plasma compounds are not identified dietary organisms.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2442225",
+          "scientific_name": "Chelonia mydas",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:8841716",
+          "scientific_name": "Eretmochelys imbricata",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "34320652",
+      "doi": "10.1093/molbev/msab212",
+      "reviewed_doi": "10.1093/molbev/msab212",
+      "publication_url": "https://europepmc.org/article/MED/34320652",
+      "source_url": "https://europepmc.org/article/MED/34320652",
+      "review_level": "abstract",
+      "disposition": "genome_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Reference genomes of sea snakes and sensory/venom adaptations, not direct ingestion.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5960375",
+          "scientific_name": "Hydrophis cyanocinctus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "34437419",
+      "doi": "10.3390/toxins13080548",
+      "reviewed_doi": "10.3390/toxins13080548",
+      "publication_url": "https://europepmc.org/article/MED/34437419",
+      "source_url": "https://europepmc.org/article/MED/34437419",
+      "review_level": "abstract",
+      "disposition": "venom_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Venom proteomics and toxin evolution, not verified prey consumption.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5960375",
+          "scientific_name": "Hydrophis cyanocinctus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "35879521",
+      "doi": "10.1038/s41598-022-16955-0",
+      "reviewed_doi": "10.1038/s41598-022-16955-0",
+      "publication_url": "https://europepmc.org/article/MED/35879521",
+      "source_url": "https://www.nature.com/articles/s41598-022-16955-0",
+      "review_level": "fulltext",
+      "disposition": "direct_feeding_trial",
+      "source_locator": "Collection of samples; Results: Weight adjustment; Fig. 7",
+      "summary": "Adult island and mainland lizards were assigned novel moth-larva diet; intake documented in results.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:9185677",
+          "scientific_name": "Podarcis siculus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "36749728",
+      "doi": "10.1073/pnas.2201076120",
+      "reviewed_doi": "10.1073/pnas.2201076120",
+      "publication_url": "https://europepmc.org/article/MED/36749728",
+      "source_url": "https://europepmc.org/article/MED/36749728",
+      "review_level": "abstract",
+      "disposition": "genome_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Sensory and immune gene evolution of two sea turtle species; dietary adaptation is contextual.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2442225",
+          "scientific_name": "Chelonia mydas",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:9789983",
+          "scientific_name": "Dermochelys coriacea",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "37090964",
+      "doi": "10.1098/rsos.221424",
+      "reviewed_doi": "10.1098/rsos.221424",
+      "publication_url": "https://europepmc.org/article/MED/37090964",
+      "source_url": "https://europepmc.org/article/MED/37090964",
+      "review_level": "abstract",
+      "disposition": "biomechanics_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Mechanical properties of keratinous beaks in hard-prey consumers; no specific food observation.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:8894817",
+          "scientific_name": "Caretta caretta",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2442165",
+          "scientific_name": "Lepidochelys kempii",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "37443318",
+      "doi": "10.1038/s41598-023-36559-6",
+      "reviewed_doi": "10.1038/s41598-023-36559-6",
+      "publication_url": "https://europepmc.org/article/MED/37443318",
+      "source_url": "https://europepmc.org/article/MED/37443318",
+      "review_level": "abstract",
+      "disposition": "anatomy_comparator",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Fossil alligator description; Chinese alligator is extant anatomical comparator.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2441368",
+          "scientific_name": "Alligator sinensis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "anatomical_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "37569029",
+      "doi": "10.3390/ijerph20156489",
+      "reviewed_doi": "10.3390/ijerph20156489",
+      "publication_url": "https://europepmc.org/article/MED/37569029",
+      "source_url": "https://europepmc.org/article/MED/37569029",
+      "review_level": "abstract",
+      "disposition": "reverse_prey_role",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Mercury in turtle tissues evaluated for human consumption; not the turtle's own food.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2442795",
+          "scientific_name": "Podocnemis expansa",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "human_food_not_consumer",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "37575589",
+      "doi": "10.1002/ece3.10422",
+      "reviewed_doi": "10.1002/ece3.10422",
+      "publication_url": "https://europepmc.org/article/MED/37575589",
+      "source_url": "https://europepmc.org/article/MED/37575589",
+      "review_level": "abstract",
+      "disposition": "foraging_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Movement and sensory strategies in sympatric lizards; overlapping diets described without direct food-item attribution in abstract.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:8613410",
+          "scientific_name": "Gambelia wislizenii",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:8913064",
+          "scientific_name": "Aspidoscelis tigris",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "38100458",
+      "doi": "10.1371/journal.pone.0292235",
+      "reviewed_doi": "10.1371/journal.pone.0292235",
+      "publication_url": "https://europepmc.org/article/MED/38100458",
+      "source_url": "https://europepmc.org/article/MED/38100458",
+      "review_level": "abstract",
+      "disposition": "habitat_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "GPS-based residence areas and movement of immature green turtles; habitat locations are not dietary samples.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2442225",
+          "scientific_name": "Chelonia mydas",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "38144228",
+      "doi": "10.1016/j.toxcx.2023.100179",
+      "reviewed_doi": "10.1016/j.toxcx.2023.100179",
+      "publication_url": "https://europepmc.org/article/MED/38144228",
+      "source_url": "https://europepmc.org/article/MED/38144228",
+      "review_level": "abstract",
+      "disposition": "venom_assay_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Rodent resistance to rattlesnake venom; tested rodents are assay subjects, not proven consumed prey.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:8945077",
+          "scientific_name": "Crotalus viridis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:9454905",
+          "scientific_name": "Sistrurus tergeminus",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "38324523",
+      "doi": "10.1371/journal.pone.0295002",
+      "reviewed_doi": "10.1371/journal.pone.0295002",
+      "publication_url": "https://europepmc.org/article/MED/38324523",
+      "source_url": "https://europepmc.org/article/MED/38324523",
+      "review_level": "abstract",
+      "disposition": "anatomy_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Komodo tooth ontogeny via histology and CT; feeding apparatus not item observation.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2470854",
+          "scientific_name": "Varanus komodoensis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "38359299",
+      "doi": "10.1590/s1984-29612024013",
+      "reviewed_doi": "10.1590/s1984-29612024013",
+      "publication_url": "https://europepmc.org/article/MED/38359299",
+      "source_url": "https://europepmc.org/article/MED/38359299",
+      "review_level": "abstract",
+      "disposition": "parasite_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Morphologically identified gastrointestinal helminths are parasites, not food; human consumption of turtles is reverse direction.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5220518",
+          "scientific_name": "Peltocephalus dumerilianus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "38573996",
+      "doi": "10.1371/journal.pone.0290202",
+      "reviewed_doi": "10.1371/journal.pone.0290202",
+      "publication_url": "https://europepmc.org/article/MED/38573996",
+      "source_url": "https://europepmc.org/article/MED/38573996",
+      "review_level": "abstract",
+      "disposition": "habitat_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Sea turtle distribution and foraging/nesting habitat analysis; habitat does not establish ingestion.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:8894817",
+          "scientific_name": "Caretta caretta",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2442225",
+          "scientific_name": "Chelonia mydas",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "38709805",
+      "doi": "10.1371/journal.pone.0302889",
+      "reviewed_doi": "10.1371/journal.pone.0302889",
+      "publication_url": "https://europepmc.org/article/MED/38709805",
+      "source_url": "https://europepmc.org/article/MED/38709805",
+      "review_level": "abstract",
+      "disposition": "incidental_substrate_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Gastrolith and sediment research; ingested substrate does not constitute food evidence.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2442225",
+          "scientific_name": "Chelonia mydas",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "39075553",
+      "doi": "10.1186/s12915-024-01960-8",
+      "reviewed_doi": "10.1186/s12915-024-01960-8",
+      "publication_url": "https://europepmc.org/article/MED/39075553",
+      "source_url": "https://europepmc.org/article/MED/39075553",
+      "review_level": "abstract",
+      "disposition": "venom_assay_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Captive cobra and viper venom ontogeny; synthetic receptors and toxicity tests are not feeding, captive diet identity remains pending.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2470351",
+          "scientific_name": "Naja naja",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:8602156",
+          "scientific_name": "Daboia russelii",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "39184396",
+      "doi": "10.7717/peerj.17357",
+      "reviewed_doi": "10.7717/peerj.17357",
+      "publication_url": "https://europepmc.org/article/MED/39184396",
+      "source_url": "https://peerj.com/articles/17357/",
+      "review_level": "fulltext",
+      "disposition": "secondary_reference_lead",
+      "source_locator": "Materials and methods; study species; literature-review results and references",
+      "summary": "Urban monitor distribution from citizen science and literature; linked diet studies are secondary leads, not independently observed prey in this article.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2470685",
+          "scientific_name": "Varanus salvator",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "39774418",
+      "doi": "10.1371/journal.pone.0315737",
+      "reviewed_doi": "10.1371/journal.pone.0315737",
+      "publication_url": "https://europepmc.org/article/MED/39774418",
+      "source_url": "https://europepmc.org/article/MED/39774418",
+      "review_level": "abstract",
+      "disposition": "anatomy_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Red-eared slider digestive tract anatomy; diet described as context.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2443002",
+          "scientific_name": "Trachemys scripta",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "40230175",
+      "doi": "10.1002/ar.25659",
+      "reviewed_doi": "10.1002/ar.25659",
+      "publication_url": "https://europepmc.org/article/MED/40230175",
+      "source_url": "https://europepmc.org/article/MED/40230175",
+      "review_level": "abstract",
+      "disposition": "mechanical_assay_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Isolated alligator tooth test with materials; food-like test substrates are not actual ingestion.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2441370",
+          "scientific_name": "Alligator mississippiensis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "40864093",
+      "doi": "10.3390/toxins17080417",
+      "reviewed_doi": "10.3390/toxins17080417",
+      "publication_url": "https://europepmc.org/article/MED/40864093",
+      "source_url": "https://europepmc.org/article/MED/40864093",
+      "review_level": "abstract",
+      "disposition": "venom_assay_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Venom and plasma assays designed to characterize clotting activity; assay species not verified prey.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2449538",
+          "scientific_name": "Pseudechis porphyriacus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:8615718",
+          "scientific_name": "Pseudonaja textilis",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "40931068",
+      "doi": "10.1038/s41586-025-09496-9",
+      "reviewed_doi": "10.1038/s41586-025-09496-9",
+      "publication_url": "https://europepmc.org/article/MED/40931068",
+      "source_url": "https://europepmc.org/article/MED/40931068",
+      "review_level": "abstract",
+      "disposition": "anatomy_comparator",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Fossil lepidosaur cranial comparison using living tuatara; no directly observed food.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5227650",
+          "scientific_name": "Sphenodon punctatus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "anatomical_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "41200243",
+      "doi": "10.1098/rsos.251281",
+      "reviewed_doi": "10.1098/rsos.251281",
+      "publication_url": "https://europepmc.org/article/MED/41200243",
+      "source_url": "https://europepmc.org/article/MED/41200243",
+      "review_level": "abstract",
+      "disposition": "development_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Embryonic caiman cranial development, not feeding observation.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:8953936",
+          "scientific_name": "Caiman crocodilus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "41218787",
+      "doi": "10.1098/rspb.2025.1773",
+      "reviewed_doi": "10.1098/rspb.2025.1773",
+      "publication_url": "https://europepmc.org/article/MED/41218787",
+      "source_url": "https://europepmc.org/article/MED/41218787",
+      "review_level": "abstract",
+      "disposition": "biomechanics_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Finite-element crocodilian cranial analyses, feeding ecology inferred via shape/load.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2441370",
+          "scientific_name": "Alligator mississippiensis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2441341",
+          "scientific_name": "Crocodylus niloticus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2441396",
+          "scientific_name": "Paleosuchus palpebrosus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "41671206",
+      "doi": "10.1371/journal.pone.0339589",
+      "reviewed_doi": "10.1371/journal.pone.0339589",
+      "publication_url": "https://europepmc.org/article/MED/41671206",
+      "source_url": "https://europepmc.org/article/MED/41671206",
+      "review_level": "abstract",
+      "disposition": "isotope_inference",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Stable isotopes indicate possible changing trophic sources, including anthropogenic carrion; food identity not directly observed.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5960976",
+          "scientific_name": "Trionyx triunguis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "41673091",
+      "doi": "10.1038/s41598-026-39765-0",
+      "reviewed_doi": "10.1038/s41598-026-39765-0",
+      "publication_url": "https://europepmc.org/article/MED/41673091",
+      "source_url": "https://europepmc.org/article/MED/41673091",
+      "review_level": "abstract",
+      "disposition": "nonfood_exposure",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Hawksbill plastic-contact and biting tests; plastic is a nonfood hazard, not an eligible food observation.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:8841716",
+          "scientific_name": "Eretmochelys imbricata",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "41811938",
+      "doi": "10.1093/evolut/qpag036",
+      "reviewed_doi": "10.1093/evolut/qpag036",
+      "publication_url": "https://europepmc.org/article/MED/41811938",
+      "source_url": "https://europepmc.org/article/MED/41811938",
+      "review_level": "abstract",
+      "disposition": "venom_assay_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Venom functional breadth measured via cardiovascular/coagulation assays, not ingestion.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2444432",
+          "scientific_name": "Crotalus adamanteus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:9105722",
+          "scientific_name": "Agkistrodon piscivorus",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2443714",
+          "scientific_name": "Azemiops feae",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2444222",
+          "scientific_name": "Sistrurus miliarius",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "41887930",
+      "doi": "10.1002/tox.70081",
+      "reviewed_doi": "10.1002/tox.70081",
+      "publication_url": "https://europepmc.org/article/MED/41887930",
+      "source_url": "https://europepmc.org/article/MED/41887930",
+      "review_level": "abstract",
+      "disposition": "contaminant_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Tissue contaminant measurements in three freshwater turtle taxa, not item-specific food identity.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2442680",
+          "scientific_name": "Apalone spinifera",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2442831",
+          "scientific_name": "Pseudemys gorzugi",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2443002",
+          "scientific_name": "Trachemys scripta",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "41897967",
+      "doi": "10.3390/ani16060990",
+      "reviewed_doi": "10.3390/ani16060990",
+      "publication_url": "https://europepmc.org/article/MED/41897967",
+      "source_url": "https://europepmc.org/article/MED/41897967",
+      "review_level": "abstract",
+      "disposition": "anatomy_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Juvenile green turtle skull description by radiography and morphology, no diet sample.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2442225",
+          "scientific_name": "Chelonia mydas",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "41924123",
+      "doi": "10.1093/ismeco/ycag040",
+      "reviewed_doi": "10.1093/ismeco/ycag040",
+      "publication_url": "https://europepmc.org/article/MED/41924123",
+      "source_url": "https://europepmc.org/article/MED/41924123",
+      "review_level": "abstract",
+      "disposition": "diet_group_only",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Marine iguana fecal bacterial analysis; broad algae-based diet description, not algal species identification.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5224602",
+          "scientific_name": "Amblyrhynchus cristatus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "41951690",
+      "doi": "10.1038/s41598-026-42113-x",
+      "reviewed_doi": "10.1038/s41598-026-42113-x",
+      "publication_url": "https://europepmc.org/article/MED/41951690",
+      "source_url": "https://europepmc.org/article/MED/41951690",
+      "review_level": "abstract",
+      "disposition": "reverse_prey_role",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Archaeological evidence of Neanderthal use of pond turtles; turtles are food of another taxon.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:8909809",
+          "scientific_name": "Emys orbicularis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "human_food_not_consumer",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42008519",
+      "doi": "10.1371/journal.pone.0326473",
+      "reviewed_doi": "10.1371/journal.pone.0326473",
+      "publication_url": "https://europepmc.org/article/MED/42008519",
+      "source_url": "https://europepmc.org/article/MED/42008519",
+      "review_level": "abstract",
+      "disposition": "habitat_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Acoustic tracking of juvenile green turtles; macroalgal habitat association does not verify consumption.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2442225",
+          "scientific_name": "Chelonia mydas",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42216262",
+      "doi": "10.1093/gbe/evag131",
+      "reviewed_doi": "10.1093/gbe/evag131",
+      "publication_url": "https://europepmc.org/article/MED/42216262",
+      "source_url": "https://europepmc.org/article/MED/42216262",
+      "review_level": "abstract",
+      "disposition": "venom_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Island-mainland venom expression evolution; ontogenetic dietary change is contextual, no identified food in abstract.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2444432",
+          "scientific_name": "Crotalus adamanteus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42360275",
+      "doi": "10.1093/gbe/evag144",
+      "reviewed_doi": "10.1093/gbe/evag144",
+      "publication_url": "https://europepmc.org/article/MED/42360275",
+      "source_url": "https://europepmc.org/article/MED/42360275",
+      "review_level": "abstract",
+      "disposition": "genome_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Genetic analysis of adder color morph; feeding is ecological background.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5960862",
+          "scientific_name": "Vipera berus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42376688",
+      "doi": "10.1002/vms3.70571",
+      "reviewed_doi": "10.1002/vms3.70571",
+      "publication_url": "https://europepmc.org/article/MED/42376688",
+      "source_url": "https://europepmc.org/article/MED/42376688",
+      "review_level": "abstract",
+      "disposition": "clinical_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Captive python with tick/hemoparasite infestation resumed feeding after treatment; food identity not given in abstract.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2465346",
+          "scientific_name": "Python sebae",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42517672",
+      "doi": "10.1111/1758-2229.70373",
+      "reviewed_doi": "10.1111/1758-2229.70373",
+      "publication_url": "https://europepmc.org/article/MED/42517672",
+      "source_url": "https://europepmc.org/article/MED/42517672",
+      "review_level": "abstract",
+      "disposition": "microbiome_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Wild fence lizard fecal bacterial communities over time; bacteria are not food identities.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2451347",
+          "scientific_name": "Sceloporus undulatus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42616296",
+      "doi": "10.1007/s12011-026-05303-2",
+      "reviewed_doi": "10.1007/s12011-026-05303-2",
+      "publication_url": "https://europepmc.org/article/MED/42616296",
+      "source_url": "https://europepmc.org/article/MED/42616296",
+      "review_level": "abstract",
+      "disposition": "contaminant_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Element concentrations in green turtle tissues; exposure not attributed to a verified named food item.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2442225",
+          "scientific_name": "Chelonia mydas",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42746048",
+      "doi": "10.3389/fmicb.2026.1913228",
+      "reviewed_doi": "10.3389/fmicb.2026.1913228",
+      "publication_url": "https://europepmc.org/article/MED/42746048",
+      "source_url": "https://europepmc.org/article/MED/42746048",
+      "review_level": "abstract",
+      "disposition": "secondary_reference_lead",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Review of reptilian gut microbes and resistance; named host taxa are not evidence of their own diet items.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5221283",
+          "scientific_name": "Eublepharis macularius",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2465380",
+          "scientific_name": "Python regius",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2462503",
+          "scientific_name": "Tiliqua scincoides",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2455615",
+          "scientific_name": "Pantherophis guttatus",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "AGR",
+      "source_record_id": "IND605173218",
+      "doi": null,
+      "reviewed_doi": "10.1139/z94-271",
+      "publication_url": "https://europepmc.org/article/AGR/IND605173218",
+      "source_url": "https://europepmc.org/article/AGR/IND605173218",
+      "review_level": "abstract",
+      "disposition": "diet_group_only",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Brazilian field study identifies broad prey groups (grasshoppers, roaches, beetles, spiders and larvae). Exact prey identities require original food table.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2472164",
+          "scientific_name": "Ameiva ameiva",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "reviewed_doi": "10.1007/s10530-017-1389-1",
+      "publication_url": "https://europepmc.org/article/AGR/IND605752255",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "review_level": "fulltext",
+      "disposition": "direct_stomach_content",
+      "source_locator": "Methods; Results; Table 1 and Discussion",
+      "summary": "Original stomach microscopy for brown anoles; Bermuda skink diet is historical/secondary comparison, not sampled in study. Predation on skinks was predicted, not observed.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:4287413",
+          "scientific_name": "Anolis sagrei",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:5960593",
+          "scientific_name": "Plestiodon longirostris",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "secondary_diet_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "CBA",
+      "source_record_id": "494171",
+      "doi": null,
+      "reviewed_doi": null,
+      "publication_url": "https://europepmc.org/article/CBA/494171",
+      "source_url": "https://europepmc.org/article/CBA/494171",
+      "review_level": "abstract",
+      "disposition": "secondary_reference_lead",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Overview of Chinese freshwater reptile research including food composition; abstract supplies no specific source-linked items.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2441368",
+          "scientific_name": "Alligator sinensis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2443499",
+          "scientific_name": "Cuora trifasciata",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:5220435",
+          "scientific_name": "Pelodiscus sinensis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "10801396",
+      "doi": "10.1086/316731",
+      "reviewed_doi": "10.1086/316731",
+      "publication_url": "https://europepmc.org/article/MED/10801396",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10801396/",
+      "review_level": "abstract",
+      "disposition": "supplement_trial",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Captive juvenile tuatara received fish oil containing EPA/DHA; plasma fatty acids changed, without significant growth, feed efficiency or metabolic differences over two years.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5227650",
+          "scientific_name": "Sphenodon punctatus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "17702349",
+      "doi": "10.1897/06-594r.1",
+      "reviewed_doi": "10.1897/06-594r.1",
+      "publication_url": "https://europepmc.org/article/MED/17702349",
+      "source_url": "https://europepmc.org/article/MED/17702349",
+      "review_level": "abstract",
+      "disposition": "isotope_inference",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Blood mercury and stable isotope trophic-position comparison across four turtle species; no direct item identity in abstract.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2441905",
+          "scientific_name": "Chelydra serpentina",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2443133",
+          "scientific_name": "Chrysemys picta",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:9601519",
+          "scientific_name": "Pseudemys rubriventris",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:5220393",
+          "scientific_name": "Sternotherus odoratus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "18512698",
+      "doi": "10.1002/jmor.10634",
+      "reviewed_doi": "10.1002/jmor.10634",
+      "publication_url": "https://europepmc.org/article/MED/18512698",
+      "source_url": "https://europepmc.org/article/MED/18512698",
+      "review_level": "abstract",
+      "disposition": "anatomy_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Skull and feeding-strategy evolution among rhynchocephalians; inferred mechanics not direct ingestion.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5227650",
+          "scientific_name": "Sphenodon punctatus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "19675933",
+      "doi": "10.1590/s1519-69842009000200012",
+      "reviewed_doi": "10.1590/s1519-69842009000200012",
+      "publication_url": "https://europepmc.org/article/MED/19675933",
+      "source_url": "https://europepmc.org/article/MED/19675933",
+      "review_level": "abstract",
+      "disposition": "physiology_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Hatchling tissue metabolism enzymes and inferred energy substrates, not actual identified food.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2442795",
+          "scientific_name": "Podocnemis expansa",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "22458235",
+      "doi": "10.15517/rbt.v60i1.2777",
+      "reviewed_doi": "10.15517/rbt.v60i1.2777",
+      "publication_url": "https://europepmc.org/article/MED/22458235",
+      "source_url": "https://www.scielo.sa.cr/scielo.php?pid=S0034-77442012000100030&script=sci_arttext",
+      "review_level": "fulltext",
+      "disposition": "mixed_direct_and_local_report",
+      "source_locator": "Materials and methods: Sampling; Results: Population structure; Discussion",
+      "summary": "Seeds of two plant genera identified in feces of captured R. p. punctularia; local reports of Nymphaea differ in evidential status; dried fish was trap bait only.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2443655",
+          "scientific_name": "Rhinoclemmys punctularia",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "25935709",
+      "doi": "10.1016/j.zool.2014.12.003",
+      "reviewed_doi": "10.1016/j.zool.2014.12.003",
+      "publication_url": "https://europepmc.org/article/MED/25935709",
+      "source_url": "https://europepmc.org/article/MED/25935709",
+      "review_level": "abstract",
+      "disposition": "diet_trial_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Tail regeneration and diet level in juvenile leopard geckos; food identity requires referenced husbandry protocol, abstract insufficient.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5221283",
+          "scientific_name": "Eublepharis macularius",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "29082471",
+      "doi": "10.1007/s11356-017-0427-y",
+      "reviewed_doi": "10.1007/s11356-017-0427-y",
+      "publication_url": "https://europepmc.org/article/MED/29082471",
+      "source_url": "https://europepmc.org/article/MED/29082471",
+      "review_level": "abstract",
+      "disposition": "pending_food_identity",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Stomach contents identified in heavy-metal study but individual item names not given in abstract. Original food table pending.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5224858",
+          "scientific_name": "Tropidurus torquatus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "29689965",
+      "doi": "10.11646/zootaxa.4379.4.6",
+      "reviewed_doi": "10.11646/zootaxa.4379.4.6",
+      "publication_url": "https://europepmc.org/article/MED/29689965",
+      "source_url": "https://europepmc.org/article/MED/29689965",
+      "review_level": "abstract",
+      "disposition": "pending_food_identity",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "New L. absconditus described with diet observations mentioned; other Liolaemus species are comparison taxa, not assumed to share its diet. Fulltext pending.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2460376",
+          "scientific_name": "Liolaemus saxatilis",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "taxonomic_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:9656023",
+          "scientific_name": "Liolaemus absconditus",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2460529",
+          "scientific_name": "Liolaemus gracilis",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "taxonomic_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:8091664",
+          "scientific_name": "Liolaemus tandiliensis",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "taxonomic_comparator",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "32634705",
+      "doi": "10.1016/j.zool.2020.125812",
+      "reviewed_doi": "10.1016/j.zool.2020.125812",
+      "publication_url": "https://europepmc.org/article/MED/32634705",
+      "source_url": "https://europepmc.org/article/MED/32634705",
+      "review_level": "abstract",
+      "disposition": "isotope_inference",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Stable isotope mixture estimates of prey contributions, not direct ingestion confirmation; preserve trophic inference.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2454791",
+          "scientific_name": "Thamnodynastes hypoconia",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "36062377",
+      "doi": "10.1017/s143192762201234x",
+      "reviewed_doi": "10.1017/s143192762201234x",
+      "publication_url": "https://europepmc.org/article/MED/36062377",
+      "source_url": "https://europepmc.org/article/MED/36062377",
+      "review_level": "abstract",
+      "disposition": "anatomy_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Digestive morphology of stillborn hawksbill hatchlings, not actual feeding trials.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:8841716",
+          "scientific_name": "Eretmochelys imbricata",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "39907333",
+      "doi": "10.1590/1519-6984.286236",
+      "reviewed_doi": "10.1590/1519-6984.286236",
+      "publication_url": "https://europepmc.org/article/MED/39907333",
+      "source_url": "https://europepmc.org/article/MED/39907333",
+      "review_level": "abstract",
+      "disposition": "reverse_prey_role",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Lesser grison stomach contents and diet review; Salvator eggs are prey rather than consumer evidence.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5227370",
+          "scientific_name": "Salvator merianae",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "prey_not_consumer",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "40926343",
+      "doi": "10.1111/joa.70038",
+      "reviewed_doi": "10.1111/joa.70038",
+      "publication_url": "https://europepmc.org/article/MED/40926343",
+      "source_url": "https://europepmc.org/article/MED/40926343",
+      "review_level": "abstract",
+      "disposition": "development_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Pathological anole embryos and craniofacial development; no actual food observation.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:4287413",
+          "scientific_name": "Anolis sagrei",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "reviewed_doi": "10.1038/s41598-026-59067-9",
+      "publication_url": "https://europepmc.org/article/MED/42420376",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "review_level": "fulltext",
+      "disposition": "dna_detection_only",
+      "source_locator": "Accepted manuscript: Results; Discussion; Materials and Methods",
+      "summary": "Accepted manuscript reports stomach DNA signals (COI/trnL); named animal and plant taxa extracted from inspected Results/Discussion, not complete supplement tables. Host DNA, nematodes and inaccessible bait excluded.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5226316",
+          "scientific_name": "Agama picticauda",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42867106",
+      "doi": "10.1002/ar.70372",
+      "reviewed_doi": "10.1002/ar.70372",
+      "publication_url": "https://europepmc.org/article/MED/42867106",
+      "source_url": "https://europepmc.org/article/MED/42867106",
+      "review_level": "abstract",
+      "disposition": "anatomy_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Oropharyngeal structure of mud turtle subspecies; association with diet is morphology-based.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2442361",
+          "scientific_name": "Kinosternon scorpioides",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "PPR",
+      "source_record_id": "PPR1039929",
+      "doi": "10.21203/rs.3.rs-6830034/v1",
+      "reviewed_doi": "10.21203/rs.3.rs-6830034/v1",
+      "publication_url": "https://europepmc.org/article/PPR/PPR1039929",
+      "source_url": "https://europepmc.org/article/PPR/PPR1039929",
+      "review_level": "abstract",
+      "disposition": "version_duplicate",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Matching title and abstract to published Agama record 42420376; no independent observation added. Published record carries extracted signals; formal preprint linkage still requires verification.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5226316",
+          "scientific_name": "Agama picticauda",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "PPR",
+      "source_record_id": "PPR1057781",
+      "doi": "10.1101/2025.07.27.667008",
+      "reviewed_doi": "10.7717/peerj.21014",
+      "publication_url": "https://europepmc.org/article/PPR/PPR1057781",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13045836/",
+      "review_level": "published_fulltext",
+      "disposition": "published_successor_husbandry",
+      "source_locator": "Published Methods: Housing/feeding; Experimental set-up and procedure; Results",
+      "summary": "Matching authors/title and experimental design to published PeerJ 21014; upgraded prior abstract-only context by extracting named provision and diet-change arms from published methods.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2447367",
+          "scientific_name": "Gekko gecko",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "PPR",
+      "source_record_id": "PPR1163732",
+      "doi": "10.21203/rs.3.rs-8920080/v1",
+      "reviewed_doi": "10.21203/rs.3.rs-8920080/v1",
+      "publication_url": "https://europepmc.org/article/PPR/PPR1163732",
+      "source_url": "https://europepmc.org/article/PPR/PPR1163732",
+      "review_level": "abstract",
+      "disposition": "anatomy_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Preprint tongue morphology; rodents, mammals and birds are broad diet background, not identified primary food items.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2464899",
+          "scientific_name": "Boa constrictor",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "PPR",
+      "source_record_id": "PPR619702",
+      "doi": "10.31233/osf.io/73fne",
+      "reviewed_doi": "10.31233/osf.io/73fne",
+      "publication_url": "https://europepmc.org/article/PPR/PPR619702",
+      "source_url": "https://europepmc.org/article/PPR/PPR619702",
+      "review_level": "abstract",
+      "disposition": "behavior_assay_context",
+      "source_locator": "Abstract (archived research discovery artifact)",
+      "summary": "Death roll elicited by bait-resistance or escape cue; measured biting/rolling, not item-specific ingestion.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2441344",
+          "scientific_name": "Crocodylus intermedius",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2441360",
+          "scientific_name": "Gavialis gangeticus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2441403",
+          "scientific_name": "Mecistops cataphractus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:9950263",
+          "scientific_name": "Mecistops leptorhynchus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2441396",
+          "scientific_name": "Paleosuchus palpebrosus",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        },
+        {
+          "taxon_id": "gbif:2441378",
+          "scientific_name": "Tomistoma schlegelii",
+          "gbif_extinct_flag": "false",
+          "review_priority": "review_topic_mention",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "MED:35879521:01",
+      "source_database": "MED",
+      "source_record_id": "35879521",
+      "doi": "10.1038/s41598-022-16955-0",
+      "source_url": "https://www.nature.com/articles/s41598-022-16955-0",
+      "source_locator": "Collection of samples; Results: Weight adjustment; Fig. 7",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis siculus",
+          "taxon_id": "gbif:9185677"
+        }
+      ],
+      "food_name_as_reported": "Galleria mellonella",
+      "food_rank_as_reported": "species",
+      "observation_type": "controlled_ingestion",
+      "context": "Larvae, 5-day novel diet trial in adult island/mainland populations; intake recorded in both groups.",
+      "limitation": "Short experiment, not nutritional completeness, lifetime safety, or natural wild diet.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:01",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Araneidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 2 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:02",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Blattidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 1 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:03",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Chrysomelidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 3 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:04",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Coccinellidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 2 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:05",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Curculionidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 3 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:06",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Elateridae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 3 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:07",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Scarabaeidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 9 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:08",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Scolytidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 4 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:09",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Anisolabididae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 15 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:10",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Aphididae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 7 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:11",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Blissidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 15 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:12",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Cydnidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 2 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:13",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Cicadellidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 28 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:14",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Apidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 1 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:15",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Formicidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 398 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:16",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Hesperiidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 16 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:17",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Nymphalidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 4 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:18",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Pieridae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 13 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:19",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Gryllidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 1 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:20",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Acridae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 1 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:21",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Thripidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 1 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:22",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Talitridae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 1 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:23",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Porcellionidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 13 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:24",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Geophilidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 1 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:25",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1, combined prey counts",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Dactyloidae",
+      "food_rank_as_reported": "family",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined stomach count 4 in Table 1: two Bermuda populations of A. sagrei.",
+      "limitation": "Family-level observation only; parent/child taxonomic signals may overlap, not independent prey events; no feeding recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:26",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Gastropoda",
+      "food_rank_as_reported": "class",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined count 4; Table 1 does not specify a narrower family for this group.",
+      "limitation": "Retain reported rank and historical taxon label; do not infer species or recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:27",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Diptera",
+      "food_rank_as_reported": "order",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined count 5; Table 1 does not specify a narrower family for this group.",
+      "limitation": "Retain reported rank and historical taxon label; do not infer species or recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:28",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Table 1",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Isoptera",
+      "food_rank_as_reported": "order",
+      "observation_type": "wild_stomach_contents",
+      "context": "Combined count 1; Table 1 does not specify a narrower family for this group.",
+      "limitation": "Retain reported rank and historical taxon label; do not infer species or recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:29",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Results",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Pheidole megacephalus",
+      "food_rank_as_reported": "species",
+      "observation_type": "wild_stomach_contents",
+      "context": "Named stomach item in Results.",
+      "limitation": "Source Results spelling preserved (P. megacephala also appears in the paper); taxonomy requires reconciliation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:30",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Results",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Platorchestia platensis",
+      "food_rank_as_reported": "species",
+      "observation_type": "wild_stomach_contents",
+      "context": "Named stomach item in Results.",
+      "limitation": "Nested within Table 1 family totals, not additive; no husbandry recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "AGR:IND605752255:31",
+      "source_database": "AGR",
+      "source_record_id": "IND605752255",
+      "doi": "10.1007/s10530-017-1389-1",
+      "source_url": "https://static1.squarespace.com/static/5cd233651ca2d00001f681c0/t/5d2524fc16cc110001762598/1562715390459/Stroudetal_2017.pdf",
+      "source_locator": "Results",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Anolis sagrei",
+          "taxon_id": "gbif:4287413"
+        }
+      ],
+      "food_name_as_reported": "Anolis sagrei",
+      "food_rank_as_reported": "species",
+      "observation_type": "wild_stomach_contents",
+      "context": "Two instances of cannibalism described in Results.",
+      "limitation": "Nested within Table 1 family totals, not additive; no husbandry recommendation.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:10801396:01",
+      "source_database": "MED",
+      "source_record_id": "10801396",
+      "doi": "10.1086/316731",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10801396/",
+      "source_locator": "Abstract",
+      "review_level": "abstract",
+      "consumers": [
+        {
+          "name": "Sphenodon punctatus",
+          "taxon_id": "gbif:5227650"
+        }
+      ],
+      "food_name_as_reported": "fish oil supplement",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "controlled_supplement_exposure",
+      "context": "EPA/DHA-containing supplement in captive juvenile tuatara; plasma lipid profile changed during 2-year experiment.",
+      "limitation": "Abstract only; fish species, formulation, dosing and long-term benefit not established.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:22458235:01",
+      "source_database": "MED",
+      "source_record_id": "22458235",
+      "doi": "10.15517/rbt.v60i1.2777",
+      "source_url": "https://www.scielo.sa.cr/scielo.php?pid=S0034-77442012000100030&script=sci_arttext",
+      "source_locator": "Results: population structure",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Rhinoclemmys punctularia",
+          "taxon_id": "gbif:2443655"
+        }
+      ],
+      "food_name_as_reported": "Annona sp.",
+      "food_rank_as_reported": "genus",
+      "observation_type": "wild_fecal_remains",
+      "context": "Seeds identified in feces of captured R. punctularia punctularia (Brazil).",
+      "limitation": "Genus-level seed remains only; species, plant part beyond seed, dose and safety unknown.",
+      "food_kingdom_as_reported": "Plantae",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:22458235:02",
+      "source_database": "MED",
+      "source_record_id": "22458235",
+      "doi": "10.15517/rbt.v60i1.2777",
+      "source_url": "https://www.scielo.sa.cr/scielo.php?pid=S0034-77442012000100030&script=sci_arttext",
+      "source_locator": "Results: population structure",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Rhinoclemmys punctularia",
+          "taxon_id": "gbif:2443655"
+        }
+      ],
+      "food_name_as_reported": "Chrysobalanus sp.",
+      "food_rank_as_reported": "genus",
+      "observation_type": "wild_fecal_remains",
+      "context": "Seeds identified in feces of captured R. punctularia punctularia (Brazil).",
+      "limitation": "Genus-level seed remains only; species, plant part beyond seed, dose and safety unknown.",
+      "food_kingdom_as_reported": "Plantae",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:22458235:03",
+      "source_database": "MED",
+      "source_record_id": "22458235",
+      "doi": "10.15517/rbt.v60i1.2777",
+      "source_url": "https://www.scielo.sa.cr/scielo.php?pid=S0034-77442012000100030&script=sci_arttext",
+      "source_locator": "Results: local inhabitants' reports",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Rhinoclemmys punctularia",
+          "taxon_id": "gbif:2443655"
+        }
+      ],
+      "food_name_as_reported": "Nymphaea sp.",
+      "food_rank_as_reported": "genus",
+      "observation_type": "local_report_only",
+      "context": "Local inhabitants named water lily as part of this subspecies' diet.",
+      "limitation": "Interview report, not fecal detection or directly observed ingestion; species and consumed part unknown.",
+      "food_kingdom_as_reported": "Plantae",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:01",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Paratrechina longicornis",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; 49.15% FO.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Animalia",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:02",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Brachymyrmex cordemoyi",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; 11.86% FO.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Animalia",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:03",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Solenopsis geminate",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; 8.47% FO; manuscript spelling retained.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Animalia",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:04",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Pheidole megacephala",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; 6.78% FO.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Animalia",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:05",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Apis mellifera",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; 18.64% FO.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Animalia",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:06",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Exochomus laeviusculus",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; 15.25% FO.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Animalia",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:07",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Hemidactylus frenatus",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; 1.47% as reported.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Animalia",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:08",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Frankliniella schultzei",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; discussion specifically warns of secondary prey origin.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Animalia",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:09",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Unidentified Solanaceae",
+      "food_rank_as_reported": "family",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; 25% reported.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Plantae",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:10",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Unidentified Fabaceae",
+      "food_rank_as_reported": "family",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; 22% reported.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Plantae",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:11",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Desmondium scorpiurus",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; 13%; manuscript spelling preserved, requires verification.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Plantae",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:12",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Ficus sp.",
+      "food_rank_as_reported": "genus",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; potential fruit source; actual tissue not established.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Plantae",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:13",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Rubus sp.",
+      "food_rank_as_reported": "genus",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; potential fruit source; actual tissue not established.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Plantae",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:14",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Musa sp.",
+      "food_rank_as_reported": "genus",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; potential fruit source; actual tissue not established.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Plantae",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42420376:15",
+      "source_database": "MED",
+      "source_record_id": "42420376",
+      "doi": "10.1038/s41598-026-59067-9",
+      "source_url": "https://www.researchgate.net/publication/408610470_Metabarcoding_assessment_of_the_diet_of_an_introduced_continental_lizard_to_an_oceanic_island_reveals_dietary_niche_conservatism",
+      "source_locator": "Accepted manuscript Results and Discussion",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Agama picticauda",
+          "taxon_id": "gbif:5226316"
+        }
+      ],
+      "food_name_as_reported": "Schinus terebinthifolius",
+      "food_rank_as_reported": "species",
+      "observation_type": "dna_detection_only",
+      "context": "Stomach DNA signal from Réunion A. picticauda; reported plant sequence.",
+      "limitation": "Molecular signal only; primary vs secondary ingestion and food part are uncertain; no safety inference. Accepted manuscript, full supplementary table remains to review.",
+      "food_kingdom_as_reported": "Plantae",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "PPR:PPR1057781:01",
+      "source_database": "PPR",
+      "source_record_id": "PPR1057781",
+      "doi": "10.7717/peerj.21014",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13045836/",
+      "source_locator": "Published Methods: housing and feeding",
+      "review_level": "published_fulltext",
+      "consumers": [
+        {
+          "name": "Gekko gecko",
+          "taxon_id": "gbif:2447367"
+        }
+      ],
+      "food_name_as_reported": "Acheta domesticus",
+      "food_rank_as_reported": "species",
+      "observation_type": "documented_provision",
+      "context": "Adult house crickets provided before trial; all 39 geckos had cricket-based feeding at baseline.",
+      "limitation": "Provision does not establish item-specific safety; source is published successor of preprint, not a second independent experiment.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "PPR:PPR1057781:02",
+      "source_database": "PPR",
+      "source_record_id": "PPR1057781",
+      "doi": "10.7717/peerj.21014",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13045836/",
+      "source_locator": "Published Methods: experimental set-up and procedure",
+      "review_level": "published_fulltext",
+      "consumers": [
+        {
+          "name": "Gekko gecko",
+          "taxon_id": "gbif:2447367"
+        }
+      ],
+      "food_name_as_reported": "cockroaches",
+      "food_rank_as_reported": "common_or_composite",
+      "observation_type": "documented_provision",
+      "context": "Experimental diet-change treatment replaced crickets with cockroaches.",
+      "limitation": "Scientific identity not confirmed in inspected excerpt; combined housing/diet intervention cannot be interpreted as ingredient-specific harm or safety.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    }
+  ]
+}

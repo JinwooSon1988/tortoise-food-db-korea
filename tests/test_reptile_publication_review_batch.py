@@ -116,4 +116,91 @@ class PublicationBatchTest(unittest.TestCase):
         self.assertEqual(seen,set(expected))
         self.assertEqual(len(seen),56)
 
+class Dec27BatchTest(unittest.TestCase):
+    def setUp(self):
+        self.batch_path=ROOT/"reptile_publication_review_20261227.json"
+        self.batch=read(self.batch_path)
+        self.work=read(NEXT)
+
+    def test_complete_topic_priority_partition(self):
+        result=advance(NEXT,self.batch_path)
+        self.assertEqual(result,read(ROOT/"reptile_remaining_publication_worklist_20261227.json"))
+        self.assertEqual((200,385,277),(result["reviewed_pair_count"],result["pending_pair_count"],result["pending_publication_count"]))
+        self.assertEqual(result["reviewed_pair_count"]+result["pending_pair_count"],585)
+        source=lambda r:(r["source_database"],r["source_record_id"])
+        expected={source(r) for r in self.work["work_items"] if r["access_bucket"].startswith("topic_")}
+        self.assertEqual({source(r) for r in self.batch["reviews"]},expected)
+        self.assertEqual(len(expected),69)
+        self.assertEqual(self.batch["selected_pair_count"],111)
+        self.assertEqual(Counter(r["review_level"] for r in self.batch["reviews"]),{"abstract":63,"fulltext":5,"published_fulltext":1})
+        self.assertEqual(len(self.batch["observations"]),53)
+
+    def test_role_and_version_boundaries(self):
+        obs=self.batch["observations"]
+        self.assertFalse(any(o["source_record_id"]=="PPR1039929" for o in obs))
+        anole=[o for o in obs if o["source_record_id"]=="IND605752255"]
+        self.assertEqual({c["name"] for o in anole for c in o["consumers"]},{"Anolis sagrei"})
+        self.assertTrue(all(o["observation_type"]=="wild_stomach_contents" for o in anole))
+        self.assertEqual(len(anole),31)
+        gecko=[o for o in obs if o["source_record_id"]=="PPR1057781"]
+        self.assertEqual({o["doi"] for o in gecko},{"10.7717/peerj.21014"})
+        self.assertEqual({o["food_name_as_reported"] for o in gecko},{"Acheta domesticus","cockroaches"})
+        self.assertFalse(any(o["source_record_id"] in {"40230175","41673091","PPR619702"} for o in obs))
+
+    def test_plant_evidence_and_exclusions(self):
+        obs=self.batch["observations"]
+        turtle=[o for o in obs if o["source_record_id"]=="22458235"]
+        self.assertEqual({o["food_name_as_reported"]:o["observation_type"] for o in turtle},
+            {"Annona sp.":"wild_fecal_remains","Chrysobalanus sp.":"wild_fecal_remains","Nymphaea sp.":"local_report_only"})
+        self.assertTrue(all(o["food_rank_as_reported"]=="genus" for o in turtle))
+        agama=[o for o in obs if o["source_record_id"]=="42420376"]
+        self.assertEqual(len(agama),15)
+        self.assertTrue(all(o["observation_type"]=="dna_detection_only" for o in agama))
+        self.assertFalse(any(o["food_name_as_reported"] in {"Pycnoscelus surinamensis","Agama picticauda","Nematoda"} for o in agama))
+        self.assertEqual({o["food_name_as_reported"] for o in agama if o["food_kingdom_as_reported"]=="Plantae"},
+            {"Unidentified Solanaceae","Unidentified Fabaceae","Desmondium scorpiurus","Ficus sp.","Rubus sp.","Musa sp.","Schinus terebinthifolius"})
+
+    def test_new_resolver_kingdom_gate_and_safe_counts(self):
+        from scripts.resolve_reptile_food_taxonomy import build
+        paths=[ROOT/"reptile_priority_source_review_20261224.json",ROOT/"terrestrial_tortoise_source_review_20261224.json",BATCH,self.batch_path]
+        calls=[]
+        def empty(path,params):
+            calls.append((path,params))
+            return {}
+        with tempfile.TemporaryDirectory() as d:
+            r=build(paths,Path(d)/"crosswalk.json",fetch=empty)
+            self.assertEqual(r["observation_count"],150)
+            self.assertFalse(r["public_eligible"])
+            for name in ("Annona","Chrysobalanus","Nymphaea","Desmondium scorpiurus","Ficus","Rubus","Musa","Schinus terebinthifolius"):
+                self.assertTrue(any(p and p.get("kingdom")=="Plantae" and name in (p.get("name"),p.get("scientificName")) for _,p in calls),name)
+            b=copy.deepcopy(self.batch)
+            o=next(o for o in b["observations"] if o["food_name_as_reported"]=="Annona sp.")
+            o["food_kingdom_as_reported"]="Animalia"
+            bad=Path(d)/"bad.json";bad.write_text(json.dumps(b))
+            with self.assertRaises(ValueError):build(paths[:-1]+[bad],Path(d)/"bad-out.json",fetch=empty)
+
+    def test_new_archived_snapshot(self):
+        snapshot=read(ROOT/"reptile_food_taxonomy_snapshot_20261225.json")
+        self.assertEqual(snapshot["raw_artifact"]["artifact_id"],17846466008)
+        self.assertEqual(snapshot["raw_artifact"]["sha256"],"e96a0bd5b8200f55c1337997a6f9cafcf3c38f5bd8092e649834048bba82641e")
+        self.assertEqual(snapshot["taxonomy_disposition_counts"],{"dual_source_agreement":42,"manual_review_required":15,"not_applicable":34})
+        self.assertEqual(snapshot["observation_count"],97)
+        self.assertEqual(len(snapshot["rows"]),91)
+        expected={}
+        for name,sha in snapshot["inputs"].items():
+            path=ROOT/name
+            self.assertEqual(sha,hashlib.sha256(path.read_bytes()).hexdigest())
+            for o in read(path)["observations"]:
+                expected[(name,o["observation_id"])]=(o["food_name_as_reported"],o["food_rank_as_reported"])
+        seen=set()
+        for row in snapshot["rows"]:
+            self.assertFalse(row["public_eligible"])
+            self.assertIsNone(row["feeding_verdict"])
+            self.assertNotIn("raw",row)
+            for o in row["observations"]:
+                k=(o["batch"],o["observation_id"])
+                self.assertNotIn(k,seen);seen.add(k)
+                self.assertEqual(expected[k],(row["source_name"],row["source_rank"]))
+        self.assertEqual(seen,set(expected))
+
 if __name__=="__main__":unittest.main()
