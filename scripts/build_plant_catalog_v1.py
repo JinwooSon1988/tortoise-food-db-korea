@@ -175,8 +175,8 @@ def evidence_sources():
             item = {"type": r["type"], "tortoise": r.get("tortoise") or s["tortoise_taxon"], "source": s["citation"], "url": s["url"],
                     "locator": r["locator"], "verification": r["verification"], "context": r.get("context") or s["context"],
                     "plant_part": r["plant_part"], "finding": r["finding"], "study": s.get("study_id") or r["source_key"]}
-            if s.get("method"):
-                item["method"] = s["method"]
+            if r.get("method") or s.get("method"):
+                item["method"] = r.get("method") or s["method"]
             for k in ("source_class", "language"):
                 if s.get(k):
                     item[k] = s[k]

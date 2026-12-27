@@ -95,7 +95,7 @@ def check(record, names):
     for field in ("citation", "locator"):
         if len(str(record.get(field, "")).strip()) < 5:
             raise ValueError(field + " missing")
-    for field in ("plant_part", "finding"):
+    for field in ("plant_part", "finding") + (("method",) if "method" in record else ()):
         value = record.get(field)
         if not isinstance(value, dict) or not all(str(value.get(lang, "")).strip() for lang in ("ko", "en")):
             raise ValueError(field + " must contain ko and en")
@@ -146,7 +146,7 @@ def main():
                      "context": record.get("context", "keeper" if community else "wild"),
                      "locator": record["locator"], "plant_part": record["plant_part"], "finding": record["finding"],
                      "reviewer": record["reviewer"]}
-            for k in ("nutrition", "toxicity"):
+            for k in ("nutrition", "toxicity", "method"):
                 if record.get(k):
                     entry[k] = record[k]
             if community:

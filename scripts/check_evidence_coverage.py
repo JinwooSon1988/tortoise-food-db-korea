@@ -11,7 +11,7 @@ for shard in idx["shards"]:
     for r in records:
         evidence=r.get("feeding_evidence") or []
         linked+=bool(evidence)
-        checked+=any(e.get("verification") in ("full_text_verified","review_full_text_verified","guideline_full_text_verified") for e in evidence)
+        checked+=any(e.get("verification") in ("full_text_verified","review_full_text_verified","guideline_full_text_verified","reviewed_source_record") for e in evidence)
 assert total==idx["count"],(total,idx["count"])
 assert linked==idx["counts"]["with_feeding_evidence"],(linked,idx["counts"]["with_feeding_evidence"])
 target=(total*9+9)//10

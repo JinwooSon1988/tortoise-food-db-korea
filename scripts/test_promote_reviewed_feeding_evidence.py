@@ -38,6 +38,15 @@ class PromoteTests(unittest.TestCase):
         self.assertEqual((rec["type"], rec["verification"]), ("captive_feeding_record", "reviewed_source_record"))
         self.assertTrue(batch["sources"][0]["url"].startswith("https://") and batch["sources"][0]["study_id"])
 
+    def test_bilingual_method_is_preserved_and_incomplete_method_rejected(self):
+        method={"ko":"분변 분석","en":"Fecal analysis"}
+        code, report, batch=self.run_with([dict(GOOD,method=method)])
+        self.assertEqual((code,report["promoted"]),(0,1))
+        self.assertEqual(batch["records"][0]["method"],method)
+        code, report, batch=self.run_with([dict(GOOD,method={"en":"Fecal analysis"})])
+        self.assertEqual((code,report["rejected"]),(2,1))
+        self.assertIsNone(batch)
+
     def test_unreviewed_or_not_read_or_incomplete_rejected(self):
         bad = [dict(GOOD, reviewed=False), dict(GOOD, original_inspected=False), dict(GOOD, reviewer=""),
                dict(GOOD, tortoise="tortoise"), dict(GOOD, plant_part={"ko": "", "en": "pad"}), dict(GOOD, source_url="ftp://x/y"),
