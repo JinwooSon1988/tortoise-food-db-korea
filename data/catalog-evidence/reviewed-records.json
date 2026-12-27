@@ -1,10 +1,10 @@
 {
  "schema_version": "1.0",
  "batch": "reviewed",
- "built": "2026-12-27",
+ "built": "2026-12-28",
  "corpus": {
   "id": "reviewed-records",
-  "searched": "2026-12-27",
+  "searched": "2026-12-28",
   "summary": {
    "ko": "검토자가 원문을 읽고 승인한 기록입니다.",
    "en": "Records approved by a reviewer who read the original."
@@ -15,6 +15,30 @@
   "reviewed_source_record": "a reviewer read the original and approved the record"
  },
  "sources": [
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+   "url": "https://doi.org/10.1080/21564574.2002.9635461",
+   "language": "en",
+   "source_class": "peer_reviewed",
+   "tortoise_taxon": "Homopus signatus signatus",
+   "context": "wild",
+   "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+   "read": "AI reviewer read original; record is not a safety grade",
+   "collected_by": "reviewed-import"
+  },
+  {
+   "source_key": "reviewed_43394efe5b07cc9c",
+   "citation": "Leuteritz, T. E. J. (2003). Observations on diet and drinking behaviour of radiated tortoises (Geochelone radiata) in Southwest Madagascar. African Journal of Herpetology 52(2):127–130. DOI: 10.1080/21564574.2003.9635490.",
+   "url": "https://doi.org/10.1080/21564574.2003.9635490",
+   "language": "en",
+   "source_class": "peer_reviewed",
+   "tortoise_taxon": "Astrochelys radiata",
+   "context": "wild",
+   "study_id": "leuteritz_2003_10.1080/21564574.2003.9635490",
+   "read": "AI reviewer read original; record is not a safety grade",
+   "collected_by": "reviewed-import"
+  },
   {
    "source_key": "reviewed_52f0429aa7de4c9f",
    "citation": "Falcón, W., Moll, D. & Hansen, D. M. 2018. Frugivory and seed dispersal by chelonians: a review and synthesis. bioRxiv preprint 379933 (v1, posted 30 July 2018); published 2020 in Biological Reviews 95: 142-166.",
@@ -251,6 +275,666 @@
    "method": {
     "ko": "연구시설에서 익은 열매 제공 후 분변의 씨앗을 회수해 발아 시험",
     "en": "Controlled ripe-fruit offering, recovery of ingested seeds from feces, and germination trial"
+   }
+  },
+  {
+   "source_key": "reviewed_43394efe5b07cc9c",
+   "reported_name": "Pseudoruellia perrieri",
+   "tortoise": "Astrochelys radiata",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+   "plant_part": {
+    "ko": "잎·줄기",
+    "en": "leaves, stems"
+   },
+   "finding": {
+    "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎·줄기입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+    "en": "Table 1 documents ingestion of leaves, stems of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+    "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+   }
+  },
+  {
+   "source_key": "reviewed_43394efe5b07cc9c",
+   "reported_name": "Ruellia poissonii",
+   "tortoise": "Astrochelys radiata",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+   "plant_part": {
+    "ko": "잎·꽃",
+    "en": "leaves, flowers"
+   },
+   "finding": {
+    "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎·꽃입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+    "en": "Table 1 documents ingestion of leaves, flowers of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+    "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+   }
+  },
+  {
+   "source_key": "reviewed_43394efe5b07cc9c",
+   "reported_name": "Operculicarya pachypus",
+   "tortoise": "Astrochelys radiata",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+   "plant_part": {
+    "ko": "열매",
+    "en": "fruit"
+   },
+   "finding": {
+    "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 열매입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+    "en": "Table 1 documents ingestion of fruit of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+    "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+   }
+  },
+  {
+   "source_key": "reviewed_43394efe5b07cc9c",
+   "reported_name": "Crassula humbertii",
+   "tortoise": "Astrochelys radiata",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+   "plant_part": {
+    "ko": "잎",
+    "en": "leaves"
+   },
+   "finding": {
+    "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+    "en": "Table 1 documents ingestion of leaves of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+    "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+   }
+  },
+  {
+   "source_key": "reviewed_43394efe5b07cc9c",
+   "reported_name": "Croton boiteaui",
+   "tortoise": "Astrochelys radiata",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+   "plant_part": {
+    "ko": "잎",
+    "en": "leaves"
+   },
+   "finding": {
+    "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+    "en": "Table 1 documents ingestion of leaves of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+    "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+   }
+  },
+  {
+   "source_key": "reviewed_43394efe5b07cc9c",
+   "reported_name": "Euphorbia stenoclada",
+   "tortoise": "Astrochelys radiata",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+   "plant_part": {
+    "ko": "잎(원문 표기; 실제 식물 부위 재확인 필요)",
+    "en": "Leaves (as reported in the source; botanical part requires rechecking)"
+   },
+   "finding": {
+    "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다. 원문은 잎으로 표기했지만 Kew가 인용한 식물지에서는 잎이 없는 가지를 설명하므로 실제 부위를 그대로 확정할 수 없습니다.",
+    "en": "Table 1 documents ingestion of leaves of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety. The source labels the part as leaves, but Flora of Tropical East Africa (via Kew POWO) describes leafless branches; the botanical part needs rechecking."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+    "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+   }
+  },
+  {
+   "source_key": "reviewed_43394efe5b07cc9c",
+   "reported_name": "Bauhinia grandidieri",
+   "tortoise": "Astrochelys radiata",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+   "plant_part": {
+    "ko": "잎",
+    "en": "leaves"
+   },
+   "finding": {
+    "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+    "en": "Table 1 documents ingestion of leaves of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+    "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+   }
+  },
+  {
+   "source_key": "reviewed_43394efe5b07cc9c",
+   "reported_name": "Clerodendrum perrieri",
+   "tortoise": "Astrochelys radiata",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+   "plant_part": {
+    "ko": "열매",
+    "en": "fruit"
+   },
+   "finding": {
+    "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 열매입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+    "en": "Table 1 documents ingestion of fruit of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+    "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+   }
+  },
+  {
+   "source_key": "reviewed_43394efe5b07cc9c",
+   "reported_name": "Zygophyllum depauperatum",
+   "tortoise": "Astrochelys radiata",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+   "plant_part": {
+    "ko": "잎·줄기·열매",
+    "en": "leaves, stems, fruit"
+   },
+   "finding": {
+    "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎·줄기·열매입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다. 학명은 현재 카탈로그의 GBIF 기준을 따르며, Kew POWO는 동일 분류군의 이명 관계를 Zygophyllum madagascariense로 정리합니다.",
+    "en": "Table 1 documents ingestion of leaves, stems, fruit of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety. The catalog follows the GBIF name; Kew POWO treats the same taxon under the synonym-linked accepted name Zygophyllum madagascariense."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+    "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+   }
+  },
+  {
+   "source_key": "reviewed_43394efe5b07cc9c",
+   "reported_name": "Zygophyllum madecassum",
+   "tortoise": "Astrochelys radiata",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+   "plant_part": {
+    "ko": "잎",
+    "en": "leaves"
+   },
+   "finding": {
+    "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다. 학명은 현재 카탈로그의 GBIF 기준을 따르며, Kew POWO는 동일 분류군의 이명 관계를 Zygophyllum madecassum로 정리합니다.",
+    "en": "Table 1 documents ingestion of leaves of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety. The catalog follows the GBIF name; Kew POWO treats the same taxon under the synonym-linked accepted name Zygophyllum madecassum."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+    "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Galenia africana",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "해당 식물의 부위는 따로 제시되지 않음",
+    "en": "Plant-specific part not separately reported"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 1회 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category 1. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Tetragonia rosea",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "해당 식물의 부위는 따로 제시되지 않음",
+    "en": "Plant-specific part not separately reported"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 1회 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category 1. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Osteospermum hyoseroides",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "해당 식물의 부위는 따로 제시되지 않음",
+    "en": "Plant-specific part not separately reported"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 1회 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category 1. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Pteronia divaricata",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "해당 식물의 부위는 따로 제시되지 않음",
+    "en": "Plant-specific part not separately reported"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 1회 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category 1. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Albuca acuminata",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "해당 식물의 부위는 따로 제시되지 않음",
+    "en": "Plant-specific part not separately reported"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 1회 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category 1. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Cotula laxa",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "해당 식물의 부위는 따로 제시되지 않음",
+    "en": "Plant-specific part not separately reported"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Felicia merxmuelleri",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "해당 식물의 부위는 따로 제시되지 않음",
+    "en": "Plant-specific part not separately reported"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 본문에는 이 식물의 직접 섭식 관찰 2회가 별도로 명시됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The results additionally specify two direct focal observations of this plant. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Heliophila variabilis",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "열매(논의에서 별도로 확인; 다른 부위 미확인)",
+    "en": "Fruit (confirmed in the discussion; other parts not established)"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 논의에서 열매 섭취가 별도로 확인됩니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The discussion separately confirms fruit ingestion. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Salsola kali",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "해당 식물의 부위는 따로 제시되지 않음",
+    "en": "Plant-specific part not separately reported"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Lebeckia sericea",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "해당 식물의 부위는 따로 제시되지 않음",
+    "en": "Plant-specific part not separately reported"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Lachenalia carnosa",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "해당 식물의 부위는 따로 제시되지 않음",
+    "en": "Plant-specific part not separately reported"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Antizoma miersiana",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "열매(논의에서 별도로 확인; 다른 부위 미확인)",
+    "en": "Fruit (confirmed in the discussion; other parts not established)"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 논의에서 열매 섭취가 별도로 확인됩니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The discussion separately confirms fruit ingestion. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Hyobanche sanguinea",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "해당 식물의 부위는 따로 제시되지 않음",
+    "en": "Plant-specific part not separately reported"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Diascia namaquensis",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "해당 식물의 부위는 따로 제시되지 않음",
+    "en": "Plant-specific part not separately reported"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 10회 이하 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤10. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_212e4f5ec140fff3",
+   "reported_name": "Leysera tenella",
+   "tortoise": "Homopus signatus signatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+   "plant_part": {
+    "ko": "해당 식물의 부위는 따로 제시되지 않음",
+    "en": "Plant-specific part not separately reported"
+   },
+   "finding": {
+    "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 10회 초과 범주로 보고됐습니다. 분변에서 자주 확인된 식물 중 하나였습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+    "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category >10. It was among the most frequently detected plants in the fecal samples. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+    "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+   }
+  },
+  {
+   "source_key": "reviewed_6e440eb9913c8d0b",
+   "reported_name": "Tetragastris altissima",
+   "tortoise": "Chelonoidis denticulatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 519 (wild-origin feces)",
+   "plant_part": {
+    "ko": "분변에서 회수한 씨앗(다른 부위 미확인)",
+    "en": "Seeds recovered from feces (other parts not confirmed)"
+   },
+   "finding": {
+    "ko": "브라질 아마존 남동부 야생 노란발육지거북의 분변 시료 94개 중 5개에서 이 식물의 씨앗 44개가 회수됐습니다. 분변 분석을 통한 실제 섭취 근거이며 직접 섭식 장면의 관찰은 아닙니다. 사육 시 급여 안전성·적정량·다른 부위의 안전성을 확인하지 않은 연구입니다. 학명은 현재 카탈로그의 GBIF 기준을 따르며, Kew POWO는 동일 분류군의 이명 관계를 Protium altissimum로 정리합니다.",
+    "en": "Seeds of this plant (44) were recovered from 5 of 94 wild-origin yellow-footed tortoise fecal samples in southeastern Amazonia. This supports ingestion through fecal evidence, not direct observation of feeding. It does not establish captive feeding safety, suitable portions, or safety of other plant parts. The catalog follows the GBIF name; Kew POWO treats the same taxon under the synonym-linked accepted name Protium altissimum."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "야생 유래 분변 94개에서 회수한 씨앗을 식물 표본과 비교해 동정",
+    "en": "Identification of seeds recovered from 94 wild-origin fecal samples against reference fruit material"
+   }
+  },
+  {
+   "source_key": "reviewed_6e440eb9913c8d0b",
+   "reported_name": "Pourouma guianensis",
+   "tortoise": "Chelonoidis denticulatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 519 (wild-origin feces)",
+   "plant_part": {
+    "ko": "분변에서 회수한 씨앗(다른 부위 미확인)",
+    "en": "Seeds recovered from feces (other parts not confirmed)"
+   },
+   "finding": {
+    "ko": "브라질 아마존 남동부 야생 노란발육지거북의 분변 시료 94개 중 5개에서 이 식물의 씨앗 112개가 회수됐습니다. 분변 분석을 통한 실제 섭취 근거이며 직접 섭식 장면의 관찰은 아닙니다. 사육 시 급여 안전성·적정량·다른 부위의 안전성을 확인하지 않은 연구입니다.",
+    "en": "Seeds of this plant (112) were recovered from 5 of 94 wild-origin yellow-footed tortoise fecal samples in southeastern Amazonia. This supports ingestion through fecal evidence, not direct observation of feeding. It does not establish captive feeding safety, suitable portions, or safety of other plant parts."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "야생 유래 분변 94개에서 회수한 씨앗을 식물 표본과 비교해 동정",
+    "en": "Identification of seeds recovered from 94 wild-origin fecal samples against reference fruit material"
+   }
+  },
+  {
+   "source_key": "reviewed_6e440eb9913c8d0b",
+   "reported_name": "Clarisia ilicifolia",
+   "tortoise": "Chelonoidis denticulatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 519 (wild-origin feces)",
+   "plant_part": {
+    "ko": "분변에서 회수한 씨앗(다른 부위 미확인)",
+    "en": "Seeds recovered from feces (other parts not confirmed)"
+   },
+   "finding": {
+    "ko": "브라질 아마존 남동부 야생 노란발육지거북의 분변 시료 94개 중 4개에서 이 식물의 씨앗 211개가 회수됐습니다. 분변 분석을 통한 실제 섭취 근거이며 직접 섭식 장면의 관찰은 아닙니다. 사육 시 급여 안전성·적정량·다른 부위의 안전성을 확인하지 않은 연구입니다.",
+    "en": "Seeds of this plant (211) were recovered from 4 of 94 wild-origin yellow-footed tortoise fecal samples in southeastern Amazonia. This supports ingestion through fecal evidence, not direct observation of feeding. It does not establish captive feeding safety, suitable portions, or safety of other plant parts."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "야생 유래 분변 94개에서 회수한 씨앗을 식물 표본과 비교해 동정",
+    "en": "Identification of seeds recovered from 94 wild-origin fecal samples against reference fruit material"
+   }
+  },
+  {
+   "source_key": "reviewed_6e440eb9913c8d0b",
+   "reported_name": "Quiina paraensis",
+   "tortoise": "Chelonoidis denticulatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 519 (wild-origin feces)",
+   "plant_part": {
+    "ko": "분변에서 회수한 씨앗(다른 부위 미확인)",
+    "en": "Seeds recovered from feces (other parts not confirmed)"
+   },
+   "finding": {
+    "ko": "브라질 아마존 남동부 야생 노란발육지거북의 분변 시료 94개 중 1개에서 이 식물의 씨앗 11개가 회수됐습니다. 분변 분석을 통한 실제 섭취 근거이며 직접 섭식 장면의 관찰은 아닙니다. 사육 시 급여 안전성·적정량·다른 부위의 안전성을 확인하지 않은 연구입니다.",
+    "en": "Seeds of this plant (11) were recovered from 1 of 94 wild-origin yellow-footed tortoise fecal samples in southeastern Amazonia. This supports ingestion through fecal evidence, not direct observation of feeding. It does not establish captive feeding safety, suitable portions, or safety of other plant parts."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "야생 유래 분변 94개에서 회수한 씨앗을 식물 표본과 비교해 동정",
+    "en": "Identification of seeds recovered from 94 wild-origin fecal samples against reference fruit material"
+   }
+  },
+  {
+   "source_key": "reviewed_6e440eb9913c8d0b",
+   "reported_name": "Geophila cordifolia",
+   "tortoise": "Chelonoidis denticulatus",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, p. 519 (wild-origin feces)",
+   "plant_part": {
+    "ko": "분변에서 회수한 씨앗(다른 부위 미확인)",
+    "en": "Seeds recovered from feces (other parts not confirmed)"
+   },
+   "finding": {
+    "ko": "브라질 아마존 남동부 야생 노란발육지거북의 분변 시료 94개 중 3개에서 이 식물의 씨앗 25개가 회수됐습니다. 분변 분석을 통한 실제 섭취 근거이며 직접 섭식 장면의 관찰은 아닙니다. 사육 시 급여 안전성·적정량·다른 부위의 안전성을 확인하지 않은 연구입니다.",
+    "en": "Seeds of this plant (25) were recovered from 3 of 94 wild-origin yellow-footed tortoise fecal samples in southeastern Amazonia. This supports ingestion through fecal evidence, not direct observation of feeding. It does not establish captive feeding safety, suitable portions, or safety of other plant parts."
+   },
+   "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+   "method": {
+    "ko": "야생 유래 분변 94개에서 회수한 씨앗을 식물 표본과 비교해 동정",
+    "en": "Identification of seeds recovered from 94 wild-origin fecal samples against reference fruit material"
    }
   }
  ],
