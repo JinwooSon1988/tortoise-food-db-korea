@@ -1,0 +1,1815 @@
+{
+  "note": "AI review of original studies; source and accepted names, source-specific observations, independent third-source name checks and method limitations retained. The GBIF/COL XR raw crosswalk JSON was SHA256-verified. Third-source explicit synonym relations under alternative accepted combinations retained, but source identity conflicts held. Safety is unassessed; no inferred common name, nutrient data or photo. Excluded Cynodon dactylon (separately reviewed plant) and eight Jerozolimski records already present.",
+  "base_commit": "a863d44a3f9c6632dccdfe3aee61a870ab32ac95",
+  "scope": "reviewed_original_study_feeding_records",
+  "records": [
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2003.9635490",
+      "citation": "Leuteritz, T. E. J. (2003). Observations on diet and drinking behaviour of radiated tortoises (Geochelone radiata) in Southwest Madagascar. African Journal of Herpetology 52(2):127–130. DOI: 10.1080/21564574.2003.9635490.",
+      "study_id": "leuteritz_2003_10.1080/21564574.2003.9635490",
+      "tortoise": "Astrochelys radiata",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Pseudoruellia perrieri",
+      "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+      "plant_part": {
+        "ko": "잎·줄기",
+        "en": "leaves, stems"
+      },
+      "finding": {
+        "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎·줄기입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+        "en": "Table 1 documents ingestion of leaves, stems of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+      },
+      "method": {
+        "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+        "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2003.9635490:003",
+      "catalog_taxon_id": "gbif:5573511",
+      "accepted_scientific": "Ruellia perrieri",
+      "col_xr_key": "6WY28",
+      "original_fulltext_url": "https://www.paludarium.net/uploads/4/4/1/8/4418601/observations_on_diet_and_drinking_behavior_of_radiated_tortoises_in_southwest_madagascar.pdf",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 5573511,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Ruellia perrieri",
+          "authorship": "Benoist",
+          "genus": "Ruellia",
+          "family": "Acanthaceae",
+          "order": "Lamiales"
+        },
+        "matched_gbif_key": 3771328,
+        "name_resolution": "exact_synonym",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Ruellia perrieri",
+          "url": "https://powo.science.kew.org/taxon/54419-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2003.9635490",
+      "citation": "Leuteritz, T. E. J. (2003). Observations on diet and drinking behaviour of radiated tortoises (Geochelone radiata) in Southwest Madagascar. African Journal of Herpetology 52(2):127–130. DOI: 10.1080/21564574.2003.9635490.",
+      "study_id": "leuteritz_2003_10.1080/21564574.2003.9635490",
+      "tortoise": "Astrochelys radiata",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Ruellia poissonii",
+      "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+      "plant_part": {
+        "ko": "잎·꽃",
+        "en": "leaves, flowers"
+      },
+      "finding": {
+        "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎·꽃입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+        "en": "Table 1 documents ingestion of leaves, flowers of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+      },
+      "method": {
+        "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+        "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2003.9635490:004",
+      "catalog_taxon_id": "gbif:5573461",
+      "accepted_scientific": "Ruellia poissonii",
+      "col_xr_key": "4TNF4",
+      "original_fulltext_url": "https://www.paludarium.net/uploads/4/4/1/8/4418601/observations_on_diet_and_drinking_behavior_of_radiated_tortoises_in_southwest_madagascar.pdf",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 5573461,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Ruellia poissonii",
+          "authorship": "Benoist",
+          "genus": "Ruellia",
+          "family": "Acanthaceae",
+          "order": "Lamiales"
+        },
+        "matched_gbif_key": 5573461,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Ruellia poissonii",
+          "url": "https://powo.science.kew.org/taxon/54438-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2003.9635490",
+      "citation": "Leuteritz, T. E. J. (2003). Observations on diet and drinking behaviour of radiated tortoises (Geochelone radiata) in Southwest Madagascar. African Journal of Herpetology 52(2):127–130. DOI: 10.1080/21564574.2003.9635490.",
+      "study_id": "leuteritz_2003_10.1080/21564574.2003.9635490",
+      "tortoise": "Astrochelys radiata",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Operculicarya pachypus",
+      "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+      "plant_part": {
+        "ko": "열매",
+        "en": "fruit"
+      },
+      "finding": {
+        "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 열매입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+        "en": "Table 1 documents ingestion of fruit of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+      },
+      "method": {
+        "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+        "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2003.9635490:006",
+      "catalog_taxon_id": "gbif:3659753",
+      "accepted_scientific": "Operculicarya pachypus",
+      "col_xr_key": "74NQW",
+      "original_fulltext_url": "https://www.paludarium.net/uploads/4/4/1/8/4418601/observations_on_diet_and_drinking_behavior_of_radiated_tortoises_in_southwest_madagascar.pdf",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3659753,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Operculicarya pachypus",
+          "authorship": "Eggli",
+          "genus": "Operculicarya",
+          "family": "Anacardiaceae",
+          "order": "Sapindales"
+        },
+        "matched_gbif_key": 3659753,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Operculicarya pachypus",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A986930-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2003.9635490",
+      "citation": "Leuteritz, T. E. J. (2003). Observations on diet and drinking behaviour of radiated tortoises (Geochelone radiata) in Southwest Madagascar. African Journal of Herpetology 52(2):127–130. DOI: 10.1080/21564574.2003.9635490.",
+      "study_id": "leuteritz_2003_10.1080/21564574.2003.9635490",
+      "tortoise": "Astrochelys radiata",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Crassula humbertii",
+      "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+      "plant_part": {
+        "ko": "잎",
+        "en": "leaves"
+      },
+      "finding": {
+        "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+        "en": "Table 1 documents ingestion of leaves of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+      },
+      "method": {
+        "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+        "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2003.9635490:013",
+      "catalog_taxon_id": "gbif:5688439",
+      "accepted_scientific": "Crassula humbertii",
+      "col_xr_key": "6BBJW",
+      "original_fulltext_url": "https://www.paludarium.net/uploads/4/4/1/8/4418601/observations_on_diet_and_drinking_behavior_of_radiated_tortoises_in_southwest_madagascar.pdf",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 5688439,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Crassula humbertii",
+          "authorship": "Desc.",
+          "genus": "Crassula",
+          "family": "Crassulaceae",
+          "order": "Saxifragales"
+        },
+        "matched_gbif_key": 5688439,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Crassula humbertii",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A273197-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2003.9635490",
+      "citation": "Leuteritz, T. E. J. (2003). Observations on diet and drinking behaviour of radiated tortoises (Geochelone radiata) in Southwest Madagascar. African Journal of Herpetology 52(2):127–130. DOI: 10.1080/21564574.2003.9635490.",
+      "study_id": "leuteritz_2003_10.1080/21564574.2003.9635490",
+      "tortoise": "Astrochelys radiata",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Croton boiteaui",
+      "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+      "plant_part": {
+        "ko": "잎",
+        "en": "leaves"
+      },
+      "finding": {
+        "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+        "en": "Table 1 documents ingestion of leaves of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+      },
+      "method": {
+        "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+        "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2003.9635490:016",
+      "catalog_taxon_id": "gbif:3058820",
+      "accepted_scientific": "Croton boiteaui",
+      "col_xr_key": "ZPNP",
+      "original_fulltext_url": "https://www.paludarium.net/uploads/4/4/1/8/4418601/observations_on_diet_and_drinking_behavior_of_radiated_tortoises_in_southwest_madagascar.pdf",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3058820,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Croton boiteaui",
+          "authorship": "Leandri",
+          "genus": "Croton",
+          "family": "Euphorbiaceae",
+          "order": "Malpighiales"
+        },
+        "matched_gbif_key": 3058820,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Croton boiteaui",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A342163-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2003.9635490",
+      "citation": "Leuteritz, T. E. J. (2003). Observations on diet and drinking behaviour of radiated tortoises (Geochelone radiata) in Southwest Madagascar. African Journal of Herpetology 52(2):127–130. DOI: 10.1080/21564574.2003.9635490.",
+      "study_id": "leuteritz_2003_10.1080/21564574.2003.9635490",
+      "tortoise": "Astrochelys radiata",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Euphorbia stenoclada",
+      "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+      "plant_part": {
+        "ko": "잎(원문 표기; 실제 식물 부위 재확인 필요)",
+        "en": "Leaves (as reported in the source; botanical part requires rechecking)"
+      },
+      "finding": {
+        "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다. 원문은 잎으로 표기했지만 Kew가 인용한 식물지에서는 잎이 없는 가지를 설명하므로 실제 부위를 그대로 확정할 수 없습니다.",
+        "en": "Table 1 documents ingestion of leaves of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety. The source labels the part as leaves, but Flora of Tropical East Africa (via Kew POWO) describes leafless branches; the botanical part needs rechecking."
+      },
+      "method": {
+        "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+        "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2003.9635490:017",
+      "catalog_taxon_id": "gbif:3064163",
+      "accepted_scientific": "Euphorbia stenoclada",
+      "col_xr_key": "6HB2L",
+      "original_fulltext_url": "https://www.paludarium.net/uploads/4/4/1/8/4418601/observations_on_diet_and_drinking_behavior_of_radiated_tortoises_in_southwest_madagascar.pdf",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3064163,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Euphorbia stenoclada",
+          "authorship": "Baill.",
+          "genus": "Euphorbia",
+          "family": "Euphorbiaceae",
+          "order": "Malpighiales"
+        },
+        "matched_gbif_key": 3064163,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Euphorbia stenoclada",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A348349-1",
+          "basis": "accepted_name_agreement"
+        },
+        "part_discrepancy_url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A348349-1/general-information"
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2003.9635490",
+      "citation": "Leuteritz, T. E. J. (2003). Observations on diet and drinking behaviour of radiated tortoises (Geochelone radiata) in Southwest Madagascar. African Journal of Herpetology 52(2):127–130. DOI: 10.1080/21564574.2003.9635490.",
+      "study_id": "leuteritz_2003_10.1080/21564574.2003.9635490",
+      "tortoise": "Astrochelys radiata",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Bauhinia grandidieri",
+      "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+      "plant_part": {
+        "ko": "잎",
+        "en": "leaves"
+      },
+      "finding": {
+        "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+        "en": "Table 1 documents ingestion of leaves of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+      },
+      "method": {
+        "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+        "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2003.9635490:019",
+      "catalog_taxon_id": "gbif:2953521",
+      "accepted_scientific": "Bauhinia grandidieri",
+      "col_xr_key": "L425",
+      "original_fulltext_url": "https://www.paludarium.net/uploads/4/4/1/8/4418601/observations_on_diet_and_drinking_behavior_of_radiated_tortoises_in_southwest_madagascar.pdf",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 2953521,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Bauhinia grandidieri",
+          "authorship": "Baill.",
+          "genus": "Bauhinia",
+          "family": "Fabaceae",
+          "order": "Fabales"
+        },
+        "matched_gbif_key": 2953521,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Bauhinia grandidieri",
+          "url": "https://powo.science.kew.org/taxon/481349-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2003.9635490",
+      "citation": "Leuteritz, T. E. J. (2003). Observations on diet and drinking behaviour of radiated tortoises (Geochelone radiata) in Southwest Madagascar. African Journal of Herpetology 52(2):127–130. DOI: 10.1080/21564574.2003.9635490.",
+      "study_id": "leuteritz_2003_10.1080/21564574.2003.9635490",
+      "tortoise": "Astrochelys radiata",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Clerodendrum perrieri",
+      "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+      "plant_part": {
+        "ko": "열매",
+        "en": "fruit"
+      },
+      "finding": {
+        "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 열매입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다.",
+        "en": "Table 1 documents ingestion of fruit of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety."
+      },
+      "method": {
+        "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+        "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2003.9635490:027",
+      "catalog_taxon_id": "gbif:3890637",
+      "accepted_scientific": "Clerodendrum perrieri",
+      "col_xr_key": "W42Z",
+      "original_fulltext_url": "https://www.paludarium.net/uploads/4/4/1/8/4418601/observations_on_diet_and_drinking_behavior_of_radiated_tortoises_in_southwest_madagascar.pdf",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3890637,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Clerodendrum perrieri",
+          "authorship": "Moldenke",
+          "genus": "Clerodendrum",
+          "family": "Lamiaceae",
+          "order": "Lamiales"
+        },
+        "matched_gbif_key": 3890637,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Clerodendrum perrieri",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A862562-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2003.9635490",
+      "citation": "Leuteritz, T. E. J. (2003). Observations on diet and drinking behaviour of radiated tortoises (Geochelone radiata) in Southwest Madagascar. African Journal of Herpetology 52(2):127–130. DOI: 10.1080/21564574.2003.9635490.",
+      "study_id": "leuteritz_2003_10.1080/21564574.2003.9635490",
+      "tortoise": "Astrochelys radiata",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Zygophyllum depauperatum",
+      "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+      "plant_part": {
+        "ko": "잎·줄기·열매",
+        "en": "leaves, stems, fruit"
+      },
+      "finding": {
+        "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎·줄기·열매입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다. 학명은 현재 카탈로그의 GBIF 기준을 따르며, Kew POWO는 동일 분류군의 이명 관계를 Zygophyllum madagascariense로 정리합니다.",
+        "en": "Table 1 documents ingestion of leaves, stems, fruit of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety. The catalog follows the GBIF name; Kew POWO treats the same taxon under the synonym-linked accepted name Zygophyllum madagascariense."
+      },
+      "method": {
+        "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+        "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2003.9635490:028",
+      "catalog_taxon_id": "gbif:3987102",
+      "accepted_scientific": "Tetraena madagascariensis",
+      "col_xr_key": "55M4F",
+      "original_fulltext_url": "https://www.paludarium.net/uploads/4/4/1/8/4418601/observations_on_diet_and_drinking_behavior_of_radiated_tortoises_in_southwest_madagascar.pdf",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3987102,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Tetraena madagascariensis",
+          "authorship": "(Baill.) Beier & Thulin",
+          "genus": "Tetraena",
+          "family": "Zygophyllaceae",
+          "order": "Zygophyllales"
+        },
+        "matched_gbif_key": 3987482,
+        "name_resolution": "exact_synonym",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Zygophyllum madagascariense",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A873621-1",
+          "basis": "explicit taxonomic synonym under alternate accepted combination"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2003.9635490",
+      "citation": "Leuteritz, T. E. J. (2003). Observations on diet and drinking behaviour of radiated tortoises (Geochelone radiata) in Southwest Madagascar. African Journal of Herpetology 52(2):127–130. DOI: 10.1080/21564574.2003.9635490.",
+      "study_id": "leuteritz_2003_10.1080/21564574.2003.9635490",
+      "tortoise": "Astrochelys radiata",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Zygophyllum madecassum",
+      "locator": "Table 1, p. 128; focal observations, pp. 127–128",
+      "plant_part": {
+        "ko": "잎",
+        "en": "leaves"
+      },
+      "finding": {
+        "ko": "야생 방사거북이 이 식물의 섭식이 표 1에 기록됐으며, 기록된 부위는 잎입니다. 전체 172건의 식별 가능한 섭식 관찰 중 이 식물의 개별 관찰 횟수는 제시되지 않았습니다. 예비 야생 식이 연구로 사육 중 적정량·빈도나 장기 안전성을 확인하지 않았습니다. 학명은 현재 카탈로그의 GBIF 기준을 따르며, Kew POWO는 동일 분류군의 이명 관계를 Zygophyllum madecassum로 정리합니다.",
+        "en": "Table 1 documents ingestion of leaves of this plant by wild radiated tortoises. Among the 172 identifiable feeding observations overall, the paper does not give a separate count for this plant. This preliminary field diet study did not establish captive feeding amounts, frequency, or long-term safety. The catalog follows the GBIF name; Kew POWO treats the same taxon under the synonym-linked accepted name Zygophyllum madecassum."
+      },
+      "method": {
+        "ko": "1998~2000년 마다가스카르 남서부 야생 방사거북의 직접 섭식 관찰 및 식물 표본 동정",
+        "en": "Focal feeding observations of wild radiated tortoises in southwestern Madagascar, 1998–2000; plant specimens identified by botanical specialists"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2003.9635490:029",
+      "catalog_taxon_id": "gbif:3987094",
+      "accepted_scientific": "Tetraena madecassa",
+      "col_xr_key": "55M4G",
+      "original_fulltext_url": "https://www.paludarium.net/uploads/4/4/1/8/4418601/observations_on_diet_and_drinking_behavior_of_radiated_tortoises_in_southwest_madagascar.pdf",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3987094,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Tetraena madecassa",
+          "authorship": "(H.Perrier) Beier & Thulin",
+          "genus": "Tetraena",
+          "family": "Zygophyllaceae",
+          "order": "Zygophyllales"
+        },
+        "matched_gbif_key": 3987123,
+        "name_resolution": "exact_synonym",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Zygophyllum madecassum",
+          "url": "https://powo.science.kew.org/taxon/873622-1",
+          "basis": "explicit taxonomic synonym under alternate accepted combination"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Galenia africana",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "해당 식물의 부위는 따로 제시되지 않음",
+        "en": "Plant-specific part not separately reported"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 1회 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category 1. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:001",
+      "catalog_taxon_id": "gbif:9810425",
+      "accepted_scientific": "Aizoon africanum",
+      "col_xr_key": "5TV4J",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 9810425,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Aizoon africanum",
+          "authorship": "(L.) Klak",
+          "genus": "Aizoon",
+          "family": "Aizoaceae",
+          "order": "Caryophyllales"
+        },
+        "matched_gbif_key": 5554121,
+        "name_resolution": "exact_synonym",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Aizoon africanum",
+          "url": "https://powo.science.kew.org/taxon/77173662-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Tetragonia rosea",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "해당 식물의 부위는 따로 제시되지 않음",
+        "en": "Plant-specific part not separately reported"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 1회 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category 1. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:002",
+      "catalog_taxon_id": "gbif:5554600",
+      "accepted_scientific": "Tetragonia rosea",
+      "col_xr_key": "7BR9S",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 5554600,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Tetragonia rosea",
+          "authorship": "Schltr.",
+          "genus": "Tetragonia",
+          "family": "Aizoaceae",
+          "order": "Caryophyllales"
+        },
+        "matched_gbif_key": 5554600,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Tetragonia rosea",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A364787-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Osteospermum hyoseroides",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "해당 식물의 부위는 따로 제시되지 않음",
+        "en": "Plant-specific part not separately reported"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 1회 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category 1. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:004",
+      "catalog_taxon_id": "gbif:3125887",
+      "accepted_scientific": "Osteospermum hyoseroides",
+      "col_xr_key": "75BFZ",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3125887,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Osteospermum hyoseroides",
+          "authorship": "(DC.) Norl.",
+          "genus": "Osteospermum",
+          "family": "Asteraceae",
+          "order": "Asterales"
+        },
+        "matched_gbif_key": 3125887,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Osteospermum hyoseroides",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A235817-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Pteronia divaricata",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "해당 식물의 부위는 따로 제시되지 않음",
+        "en": "Plant-specific part not separately reported"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 1회 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category 1. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:005",
+      "catalog_taxon_id": "gbif:5394807",
+      "accepted_scientific": "Pteronia divaricata",
+      "col_xr_key": "4PZVR",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 5394807,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Pteronia divaricata",
+          "authorship": "(P.J.Bergius) Less.",
+          "genus": "Pteronia",
+          "family": "Asteraceae",
+          "order": "Asterales"
+        },
+        "matched_gbif_key": 5394807,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Pteronia divaricata",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A240241-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Albuca acuminata",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "해당 식물의 부위는 따로 제시되지 않음",
+        "en": "Plant-specific part not separately reported"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 1회 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category 1. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:007",
+      "catalog_taxon_id": "gbif:2772298",
+      "accepted_scientific": "Albuca acuminata",
+      "col_xr_key": "BGG7",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 2772298,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Albuca acuminata",
+          "authorship": "Baker",
+          "genus": "Albuca",
+          "family": "Asparagaceae",
+          "order": "Asparagales"
+        },
+        "matched_gbif_key": 2772298,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Albuca acuminata",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A527308-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Cotula laxa",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "해당 식물의 부위는 따로 제시되지 않음",
+        "en": "Plant-specific part not separately reported"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:010",
+      "catalog_taxon_id": "gbif:3112101",
+      "accepted_scientific": "Cotula laxa",
+      "col_xr_key": "YYP5",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3112101,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Cotula laxa",
+          "authorship": "DC.",
+          "genus": "Cotula",
+          "family": "Asteraceae",
+          "order": "Asterales"
+        },
+        "matched_gbif_key": 3112101,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Cotula laxa",
+          "url": "https://powo.science.kew.org/taxon/198493-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Felicia merxmuelleri",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "해당 식물의 부위는 따로 제시되지 않음",
+        "en": "Plant-specific part not separately reported"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 본문에는 이 식물의 직접 섭식 관찰 2회가 별도로 명시됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The results additionally specify two direct focal observations of this plant. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:012",
+      "catalog_taxon_id": "gbif:5401240",
+      "accepted_scientific": "Felicia merxmuelleri",
+      "col_xr_key": "3DXKX",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 5401240,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Felicia merxmuelleri",
+          "authorship": "Grau",
+          "genus": "Felicia",
+          "family": "Asteraceae",
+          "order": "Asterales"
+        },
+        "matched_gbif_key": 5401240,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "SANBI",
+          "accepted_name": "Felicia merxmuelleri",
+          "url": "https://redlist.sanbi.org/species.php?species=3052-91",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Heliophila variabilis",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "열매(논의에서 별도로 확인; 다른 부위 미확인)",
+        "en": "Fruit (confirmed in the discussion; other parts not established)"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 논의에서 열매 섭취가 별도로 확인됩니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The discussion separately confirms fruit ingestion. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:014",
+      "catalog_taxon_id": "gbif:5374416",
+      "accepted_scientific": "Heliophila variabilis",
+      "col_xr_key": "3KBXF",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 5374416,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Heliophila variabilis",
+          "authorship": "Burch. ex DC.",
+          "genus": "Heliophila",
+          "family": "Brassicaceae",
+          "order": "Brassicales"
+        },
+        "matched_gbif_key": 5374416,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Heliophila variabilis",
+          "url": "https://powo.science.kew.org/taxon/284807-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Salsola kali",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "해당 식물의 부위는 따로 제시되지 않음",
+        "en": "Plant-specific part not separately reported"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:015",
+      "catalog_taxon_id": "gbif:3083957",
+      "accepted_scientific": "Salsola kali",
+      "col_xr_key": "7NLB6",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3083957,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Salsola kali",
+          "authorship": "L.",
+          "genus": "Salsola",
+          "family": "Amaranthaceae",
+          "order": "Caryophyllales"
+        },
+        "matched_gbif_key": 3083957,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Salsola kali",
+          "url": "https://powo.science.kew.org/taxon/303401-2",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "existing_catalog"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Lebeckia sericea",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "해당 식물의 부위는 따로 제시되지 않음",
+        "en": "Plant-specific part not separately reported"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:016",
+      "catalog_taxon_id": "gbif:4929855",
+      "accepted_scientific": "Calobota sericea",
+      "col_xr_key": "9CXTQ",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 4929855,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Calobota sericea",
+          "authorship": "(Thunb.) Boatwr. & B.-E.van Wyk",
+          "genus": "Calobota",
+          "family": "Fabaceae",
+          "order": "Fabales"
+        },
+        "matched_gbif_key": 2956809,
+        "name_resolution": "exact_synonym",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Calobota sericea",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A77100905-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Lachenalia carnosa",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "해당 식물의 부위는 따로 제시되지 않음",
+        "en": "Plant-specific part not separately reported"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:018",
+      "catalog_taxon_id": "gbif:2775267",
+      "accepted_scientific": "Lachenalia carnosa",
+      "col_xr_key": "3RN6V",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 2775267,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Lachenalia carnosa",
+          "authorship": "Baker",
+          "genus": "Lachenalia",
+          "family": "Asparagaceae",
+          "order": "Asparagales"
+        },
+        "matched_gbif_key": 2775267,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Lachenalia carnosa",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A537149-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Antizoma miersiana",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "열매(논의에서 별도로 확인; 다른 부위 미확인)",
+        "en": "Fruit (confirmed in the discussion; other parts not established)"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 논의에서 열매 섭취가 별도로 확인됩니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The discussion separately confirms fruit ingestion. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:019",
+      "catalog_taxon_id": "gbif:3830345",
+      "accepted_scientific": "Antizoma miersiana",
+      "col_xr_key": "F3CZ",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3830345,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Antizoma miersiana",
+          "authorship": "Harv.",
+          "genus": "Antizoma",
+          "family": "Menispermaceae",
+          "order": "Ranunculales"
+        },
+        "matched_gbif_key": 3830345,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Antizoma miersiana",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A580198-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Hyobanche sanguinea",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "해당 식물의 부위는 따로 제시되지 않음",
+        "en": "Plant-specific part not separately reported"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 5회 이하 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤5. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:021",
+      "catalog_taxon_id": "gbif:3742087",
+      "accepted_scientific": "Hyobanche sanguinea",
+      "col_xr_key": "3NLVL",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3742087,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Hyobanche sanguinea",
+          "authorship": "L.",
+          "genus": "Hyobanche",
+          "family": "Orobanchaceae",
+          "order": "Lamiales"
+        },
+        "matched_gbif_key": 3742087,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Hyobanche sanguinea",
+          "url": "https://powo.science.kew.org/taxon/803938-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Diascia namaquensis",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "해당 식물의 부위는 따로 제시되지 않음",
+        "en": "Plant-specific part not separately reported"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 10회 이하 범주로 보고됐습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category ≤10. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:027",
+      "catalog_taxon_id": "gbif:5559480",
+      "accepted_scientific": "Diascia namaquensis",
+      "col_xr_key": "6CRHP",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 5559480,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Diascia namaquensis",
+          "authorship": "Hiern",
+          "genus": "Diascia",
+          "family": "Scrophulariaceae",
+          "order": "Lamiales"
+        },
+        "matched_gbif_key": 5559480,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Diascia namaquensis",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A801924-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "citation": "Loehr, V. J. T. (2002). Diet of the Namaqualand speckled padloper, Homopus signatus signatus, in early spring. African Journal of Herpetology 51(1):47–55. DOI: 10.1080/21564574.2002.9635461.",
+      "study_id": "loehr_2002_10.1080/21564574.2002.9635461",
+      "tortoise": "Homopus signatus signatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Leysera tenella",
+      "locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "plant_part": {
+        "ko": "해당 식물의 부위는 따로 제시되지 않음",
+        "en": "Plant-specific part not separately reported"
+      },
+      "finding": {
+        "ko": "나마콸랜드 점박이육지거북(원문 학명 Homopus signatus signatus)의 야생 식이 표에서 이 식물은 합산 관찰 10회 초과 범주로 보고됐습니다. 분변에서 자주 확인된 식물 중 하나였습니다. 이 범주는 개체 수나 섭취량이 아니며, 식물별 조사 방법은 표에서 구분되지 않습니다. 초기 봄의 자료이고 분변 부피의 약 50~60%만 동정됐으므로 사육 급여 안전성·적정량을 확인한 근거가 아닙니다.",
+        "en": "The diet table for wild Namaqualand speckled padlopers (reported as Homopus signatus signatus) places this plant in the combined observation category >10. It was among the most frequently detected plants in the fecal samples. The category does not represent individual tortoises or intake amount; the table does not separate the methods for each plant. This early-spring study identified only about 50–60% of fecal volume and did not establish captive feeding safety or suitable portions."
+      },
+      "method": {
+        "ko": "2000년 8~9월 남아프리카 스프링복의 야생 개체 직접 관찰 13회 및 분변 49개 분석; 표 1은 두 방법의 기록을 합산",
+        "en": "Field observations (13 focal observations) and 49 fecal samples of wild tortoises near Springbok, South Africa, August–September 2000; Table 1 combines methods"
+      },
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:030",
+      "catalog_taxon_id": "gbif:3092604",
+      "accepted_scientific": "Leysera tenella",
+      "col_xr_key": "6Q74Q",
+      "original_fulltext_url": "https://www.researchgate.net/publication/233126185_Diet_of_the_namaqualand_speckled_padloperhomopus_signatus_signatusin_early_spring",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3092604,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Leysera tenella",
+          "authorship": "DC.",
+          "genus": "Leysera",
+          "family": "Asteraceae",
+          "order": "Asterales"
+        },
+        "matched_gbif_key": 3092604,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Leysera tenella",
+          "url": "https://powo.science.kew.org/taxon/230346-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1007/s00442-009-1396-8",
+      "citation": "Jerozolimski, A., Ribeiro, M. B. N. & Martins, M. (2009). Are tortoises important seed dispersers in Amazonian forests? Oecologia 161:517–528. DOI: 10.1007/s00442-009-1396-8.",
+      "study_id": "jerozolimski_2009_10.1007/s00442-009-1396-8",
+      "tortoise": "Chelonoidis denticulatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Tetragastris altissima",
+      "locator": "Table 1, p. 519 (wild-origin feces)",
+      "plant_part": {
+        "ko": "분변에서 회수한 씨앗(다른 부위 미확인)",
+        "en": "Seeds recovered from feces (other parts not confirmed)"
+      },
+      "finding": {
+        "ko": "브라질 아마존 남동부 야생 노란발육지거북의 분변 시료 94개 중 5개에서 이 식물의 씨앗 44개가 회수됐습니다. 분변 분석을 통한 실제 섭취 근거이며 직접 섭식 장면의 관찰은 아닙니다. 사육 시 급여 안전성·적정량·다른 부위의 안전성을 확인하지 않은 연구입니다. 학명은 현재 카탈로그의 GBIF 기준을 따르며, Kew POWO는 동일 분류군의 이명 관계를 Protium altissimum로 정리합니다.",
+        "en": "Seeds of this plant (44) were recovered from 5 of 94 wild-origin yellow-footed tortoise fecal samples in southeastern Amazonia. This supports ingestion through fecal evidence, not direct observation of feeding. It does not establish captive feeding safety, suitable portions, or safety of other plant parts. The catalog follows the GBIF name; Kew POWO treats the same taxon under the synonym-linked accepted name Protium altissimum."
+      },
+      "method": {
+        "ko": "야생 유래 분변 94개에서 회수한 씨앗을 식물 표본과 비교해 동정",
+        "en": "Identification of seeds recovered from 94 wild-origin fecal samples against reference fruit material"
+      },
+      "source_observation_id": "DOI:10.1007/s00442-009-1396-8:006",
+      "catalog_taxon_id": "gbif:3994018",
+      "accepted_scientific": "Tetragastris altissima",
+      "col_xr_key": "55M56",
+      "original_fulltext_url": "https://www.academia.edu/56533423/Are_tortoises_important_seed_dispersers_in_Amazonian_forests",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3994018,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Tetragastris altissima",
+          "authorship": "(Aubl.) Swart",
+          "genus": "Tetragastris",
+          "family": "Burseraceae",
+          "order": "Sapindales"
+        },
+        "matched_gbif_key": 3994018,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Protium altissimum",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A128272-1",
+          "basis": "explicit taxonomic synonym under alternate accepted combination"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1007/s00442-009-1396-8",
+      "citation": "Jerozolimski, A., Ribeiro, M. B. N. & Martins, M. (2009). Are tortoises important seed dispersers in Amazonian forests? Oecologia 161:517–528. DOI: 10.1007/s00442-009-1396-8.",
+      "study_id": "jerozolimski_2009_10.1007/s00442-009-1396-8",
+      "tortoise": "Chelonoidis denticulatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Pourouma guianensis",
+      "locator": "Table 1, p. 519 (wild-origin feces)",
+      "plant_part": {
+        "ko": "분변에서 회수한 씨앗(다른 부위 미확인)",
+        "en": "Seeds recovered from feces (other parts not confirmed)"
+      },
+      "finding": {
+        "ko": "브라질 아마존 남동부 야생 노란발육지거북의 분변 시료 94개 중 5개에서 이 식물의 씨앗 112개가 회수됐습니다. 분변 분석을 통한 실제 섭취 근거이며 직접 섭식 장면의 관찰은 아닙니다. 사육 시 급여 안전성·적정량·다른 부위의 안전성을 확인하지 않은 연구입니다.",
+        "en": "Seeds of this plant (112) were recovered from 5 of 94 wild-origin yellow-footed tortoise fecal samples in southeastern Amazonia. This supports ingestion through fecal evidence, not direct observation of feeding. It does not establish captive feeding safety, suitable portions, or safety of other plant parts."
+      },
+      "method": {
+        "ko": "야생 유래 분변 94개에서 회수한 씨앗을 식물 표본과 비교해 동정",
+        "en": "Identification of seeds recovered from 94 wild-origin fecal samples against reference fruit material"
+      },
+      "source_observation_id": "DOI:10.1007/s00442-009-1396-8:009",
+      "catalog_taxon_id": "gbif:7316407",
+      "accepted_scientific": "Pourouma guianensis",
+      "col_xr_key": "4M777",
+      "original_fulltext_url": "https://www.academia.edu/56533423/Are_tortoises_important_seed_dispersers_in_Amazonian_forests",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 7316407,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Pourouma guianensis",
+          "authorship": "Aubl.",
+          "genus": "Pourouma",
+          "family": "Urticaceae",
+          "order": "Rosales"
+        },
+        "matched_gbif_key": 7316407,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Pourouma guianensis",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A856084-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1007/s00442-009-1396-8",
+      "citation": "Jerozolimski, A., Ribeiro, M. B. N. & Martins, M. (2009). Are tortoises important seed dispersers in Amazonian forests? Oecologia 161:517–528. DOI: 10.1007/s00442-009-1396-8.",
+      "study_id": "jerozolimski_2009_10.1007/s00442-009-1396-8",
+      "tortoise": "Chelonoidis denticulatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Clarisia ilicifolia",
+      "locator": "Table 1, p. 519 (wild-origin feces)",
+      "plant_part": {
+        "ko": "분변에서 회수한 씨앗(다른 부위 미확인)",
+        "en": "Seeds recovered from feces (other parts not confirmed)"
+      },
+      "finding": {
+        "ko": "브라질 아마존 남동부 야생 노란발육지거북의 분변 시료 94개 중 4개에서 이 식물의 씨앗 211개가 회수됐습니다. 분변 분석을 통한 실제 섭취 근거이며 직접 섭식 장면의 관찰은 아닙니다. 사육 시 급여 안전성·적정량·다른 부위의 안전성을 확인하지 않은 연구입니다.",
+        "en": "Seeds of this plant (211) were recovered from 4 of 94 wild-origin yellow-footed tortoise fecal samples in southeastern Amazonia. This supports ingestion through fecal evidence, not direct observation of feeding. It does not establish captive feeding safety, suitable portions, or safety of other plant parts."
+      },
+      "method": {
+        "ko": "야생 유래 분변 94개에서 회수한 씨앗을 식물 표본과 비교해 동정",
+        "en": "Identification of seeds recovered from 94 wild-origin fecal samples against reference fruit material"
+      },
+      "source_observation_id": "DOI:10.1007/s00442-009-1396-8:015",
+      "catalog_taxon_id": "gbif:7262841",
+      "accepted_scientific": "Clarisia ilicifolia",
+      "col_xr_key": "5YW8R",
+      "original_fulltext_url": "https://www.academia.edu/56533423/Are_tortoises_important_seed_dispersers_in_Amazonian_forests",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 7262841,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Clarisia ilicifolia",
+          "authorship": "(Spreng.) Lanj. & Rossberg",
+          "genus": "Clarisia",
+          "family": "Moraceae",
+          "order": "Rosales"
+        },
+        "matched_gbif_key": 7262841,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Clarisia ilicifolia",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A59683-2",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1007/s00442-009-1396-8",
+      "citation": "Jerozolimski, A., Ribeiro, M. B. N. & Martins, M. (2009). Are tortoises important seed dispersers in Amazonian forests? Oecologia 161:517–528. DOI: 10.1007/s00442-009-1396-8.",
+      "study_id": "jerozolimski_2009_10.1007/s00442-009-1396-8",
+      "tortoise": "Chelonoidis denticulatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Quiina paraensis",
+      "locator": "Table 1, p. 519 (wild-origin feces)",
+      "plant_part": {
+        "ko": "분변에서 회수한 씨앗(다른 부위 미확인)",
+        "en": "Seeds recovered from feces (other parts not confirmed)"
+      },
+      "finding": {
+        "ko": "브라질 아마존 남동부 야생 노란발육지거북의 분변 시료 94개 중 1개에서 이 식물의 씨앗 11개가 회수됐습니다. 분변 분석을 통한 실제 섭취 근거이며 직접 섭식 장면의 관찰은 아닙니다. 사육 시 급여 안전성·적정량·다른 부위의 안전성을 확인하지 않은 연구입니다.",
+        "en": "Seeds of this plant (11) were recovered from 1 of 94 wild-origin yellow-footed tortoise fecal samples in southeastern Amazonia. This supports ingestion through fecal evidence, not direct observation of feeding. It does not establish captive feeding safety, suitable portions, or safety of other plant parts."
+      },
+      "method": {
+        "ko": "야생 유래 분변 94개에서 회수한 씨앗을 식물 표본과 비교해 동정",
+        "en": "Identification of seeds recovered from 94 wild-origin fecal samples against reference fruit material"
+      },
+      "source_observation_id": "DOI:10.1007/s00442-009-1396-8:023",
+      "catalog_taxon_id": "gbif:3986497",
+      "accepted_scientific": "Quiina paraensis",
+      "col_xr_key": "4R6QX",
+      "original_fulltext_url": "https://www.academia.edu/56533423/Are_tortoises_important_seed_dispersers_in_Amazonian_forests",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3986497,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Quiina paraensis",
+          "authorship": "Pires & Fróes",
+          "genus": "Quiina",
+          "family": "Quiinaceae",
+          "order": "Malpighiales"
+        },
+        "matched_gbif_key": 3986497,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Quiina paraensis",
+          "url": "https://powo.science.kew.org/taxon/216668-2",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    },
+    {
+      "reviewed": true,
+      "reviewer": "ChatGPT (AI review requested by the repository owner, 2026-12-28)",
+      "original_inspected": true,
+      "evidence_basis": "original_study",
+      "source_class": "peer_reviewed",
+      "source_url": "https://doi.org/10.1007/s00442-009-1396-8",
+      "citation": "Jerozolimski, A., Ribeiro, M. B. N. & Martins, M. (2009). Are tortoises important seed dispersers in Amazonian forests? Oecologia 161:517–528. DOI: 10.1007/s00442-009-1396-8.",
+      "study_id": "jerozolimski_2009_10.1007/s00442-009-1396-8",
+      "tortoise": "Chelonoidis denticulatus",
+      "context": "wild",
+      "type": "wild_feeding_observation",
+      "language": "en",
+      "scientific": "Geophila cordifolia",
+      "locator": "Table 1, p. 519 (wild-origin feces)",
+      "plant_part": {
+        "ko": "분변에서 회수한 씨앗(다른 부위 미확인)",
+        "en": "Seeds recovered from feces (other parts not confirmed)"
+      },
+      "finding": {
+        "ko": "브라질 아마존 남동부 야생 노란발육지거북의 분변 시료 94개 중 3개에서 이 식물의 씨앗 25개가 회수됐습니다. 분변 분석을 통한 실제 섭취 근거이며 직접 섭식 장면의 관찰은 아닙니다. 사육 시 급여 안전성·적정량·다른 부위의 안전성을 확인하지 않은 연구입니다.",
+        "en": "Seeds of this plant (25) were recovered from 3 of 94 wild-origin yellow-footed tortoise fecal samples in southeastern Amazonia. This supports ingestion through fecal evidence, not direct observation of feeding. It does not establish captive feeding safety, suitable portions, or safety of other plant parts."
+      },
+      "method": {
+        "ko": "야생 유래 분변 94개에서 회수한 씨앗을 식물 표본과 비교해 동정",
+        "en": "Identification of seeds recovered from 94 wild-origin fecal samples against reference fruit material"
+      },
+      "source_observation_id": "DOI:10.1007/s00442-009-1396-8:025",
+      "catalog_taxon_id": "gbif:5340401",
+      "accepted_scientific": "Geophila cordifolia",
+      "col_xr_key": "6KBR5",
+      "original_fulltext_url": "https://www.academia.edu/56533423/Are_tortoises_important_seed_dispersers_in_Amazonian_forests",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 5340401,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Geophila cordifolia",
+          "authorship": "Miq.",
+          "genus": "Geophila",
+          "family": "Rubiaceae",
+          "order": "Gentianales"
+        },
+        "matched_gbif_key": 5340401,
+        "name_resolution": "exact_accepted",
+        "col_xr_status": "agrees_with_backbone",
+        "third_source": {
+          "source": "Kew POWO",
+          "accepted_name": "Geophila cordifolia",
+          "url": "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A751420-1",
+          "basis": "accepted_name_agreement"
+        }
+      },
+      "intake_status": "new_catalog_candidate"
+    }
+  ],
+  "held_not_published": [
+    {
+      "scientific": "Lycium tenue",
+      "catalog_candidate": "gbif:3796932",
+      "gbif_accepted_name": "Lycium horridum",
+      "source_observation_id": "DOI:10.1080/21564574.2003.9635490:026",
+      "source_url": "https://doi.org/10.1080/21564574.2003.9635490",
+      "source_locator": "Table 1, p. 128; focal observations, pp. 127–128",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3796932,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Lycium horridum",
+          "authorship": "Thunb.",
+          "genus": "Lycium",
+          "family": "Solanaceae",
+          "order": "Solanales"
+        },
+        "matched_gbif_key": 3802416,
+        "name_resolution": "exact_synonym",
+        "col_xr_status": "agrees_with_backbone"
+      },
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "reason": "GBIF and COL XR matched Lycium horridum but POWO retains Lycium tenue Willd. as a separate species; both accepted names have mainland African native ranges, not Madagascar. The study gives no author or voucher identifier for this row. Hold identity, do not map to either.",
+      "references": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A816485-1",
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A816653-1"
+      ]
+    },
+    {
+      "scientific": "Felicia australis",
+      "catalog_candidate": "gbif:9593437",
+      "gbif_accepted_name": "Felicia australia",
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:011",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "source_locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 9593437,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Felicia australia",
+          "authorship": "(Alston) E.Phillips",
+          "genus": "Felicia",
+          "family": "Asteraceae",
+          "order": "Asterales"
+        },
+        "matched_gbif_key": 5401201,
+        "name_resolution": "exact_synonym",
+        "col_xr_status": "agrees_with_backbone"
+      },
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "reason": "GBIF and COL XR returned Felicia australia, whereas POWO accepts Felicia australis (Alston) E.Phillips, matching the source. Resolve catalog canonical-name discrepancy before publishing; no silent substitution.",
+      "references": [
+        "https://powo.science.kew.org/taxon/urn%3Alsid%3Aipni.org%3Anames%3A207662-1"
+      ]
+    },
+    {
+      "scientific": "Sutera pedunculosa",
+      "catalog_candidate": "gbif:3740765",
+      "gbif_accepted_name": "Jamesbrittenia pedunculosa",
+      "source_observation_id": "DOI:10.1080/21564574.2002.9635461:022",
+      "source_url": "https://doi.org/10.1080/21564574.2002.9635461",
+      "source_locator": "Table 1, p. 51; appendix, p. 55; results, p. 49; discussion, p. 51",
+      "taxonomy_evidence": {
+        "archive_sha256": "5d45a3c39b26cbab4b3e8d72261cdc1dd41abeb8d951db19b495baa7f37c38cf",
+        "gbif_accepted": {
+          "key": 3740765,
+          "kingdom": "Plantae",
+          "rank": "SPECIES",
+          "taxonomicStatus": "ACCEPTED",
+          "canonicalName": "Jamesbrittenia pedunculosa",
+          "authorship": "(Benth.) Hilliard",
+          "genus": "Jamesbrittenia",
+          "family": "Scrophulariaceae",
+          "order": "Lamiales"
+        },
+        "matched_gbif_key": 3728067,
+        "name_resolution": "exact_synonym",
+        "col_xr_status": "agrees_with_backbone"
+      },
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "reason": "SANBI supports Jamesbrittenia pedunculosa as the nomenclatural synonym target, but documents historical misapplication of Sutera pedunculosa in part to Jamesbrittenia tenella. The source lacks an author and voucher identifier for this row. Preserve source record pending voucher/identity review.",
+      "references": [
+        "https://redlist.sanbi.org/species.php?species=1074-63",
+        "https://redlist.sanbi.org/species.php?species=1074-75"
+      ]
+    }
+  ]
+}
