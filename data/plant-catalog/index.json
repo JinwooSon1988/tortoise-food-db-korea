@@ -6,14 +6,14 @@
  "count": 22765,
  "counts": {
   "entries": 22765,
-  "with_feeding_evidence": 952,
+  "with_feeding_evidence": 954,
   "feeding_safety_unassessed": 22765,
   "with_safety_grade": 0,
   "with_english_name": 8405,
   "with_korean_name": 398,
   "evidence_by_type": {
-   "wild_feeding_observation": 1154,
-   "captive_feeding_record": 86,
+   "wild_feeding_observation": 1160,
+   "captive_feeding_record": 88,
    "wild_diet_not_detected": 83,
    "offered_not_eaten": 28,
    "community_report": 42,
@@ -31,19 +31,20 @@
    "full_text_auto_extracted": 17,
    "community_report_unverified": 42,
    "full_text_named_not_extracted": 11,
-   "video_observation_unverified": 2
+   "video_observation_unverified": 2,
+   "reviewed_source_record": 8
   },
-  "evidence_studies": 107,
+  "evidence_studies": 108,
   "evidence_linked_by_name_resolution": {
    "gbif_synonym": 176,
    "orthographic_variant": 11
   },
   "research_status": {
-   "evidence_checked_in_full_text": 907,
+   "evidence_checked_in_full_text": 909,
    "evidence_leads_only": 15,
    "community_reports_only": 25,
    "evidence_auto_extracted": 5,
-   "no_record_found": 21809,
+   "no_record_found": 21807,
    "reviewed_not_feeding_evidence": 4
   }
  },
@@ -303,7 +304,7 @@
   },
   {
    "id": "reviewed-records",
-   "searched": "2026-10-23",
+   "searched": "2026-12-27",
    "summary": {
     "ko": "검토자가 원문을 읽고 승인한 기록입니다.",
     "en": "Records approved by a reviewer who read the original."
@@ -353,17 +354,17 @@
   {
    "file": "taxa-06.json",
    "count": 530,
-   "sha256": "575a34f33890bb0cae51a324a374571401febbce2a5ae8bff542f989106534d3"
+   "sha256": "a082ebae211d735bac7f07b2895deb4a9012fdbb66fc0cfc36508b53d6702687"
   },
   {
    "file": "taxa-07.json",
    "count": 548,
-   "sha256": "a6947e1dd9d82eb0b68e113f5d32832a012adb83c7a883c842cdd30f6ee33bfe"
+   "sha256": "f6dfe6de85e67ffeb9950eeb12f66f6a3c2b2eb393550d200a093c60321a9a56"
   },
   {
    "file": "taxa-08.json",
    "count": 575,
-   "sha256": "5be75b2a1f039bc9637eb65aa0214e239dd34d92a6441bc674f805c3fd56e14a"
+   "sha256": "2b146779469cc41aeaf6ec012382dd5da68e7254500088fab0891950aa11f9a9"
   },
   {
    "file": "taxa-09.json",
@@ -478,7 +479,7 @@
   {
    "file": "taxa-31.json",
    "count": 596,
-   "sha256": "d54aa4bccf593498c3e1b71a2abd3fdfc2a71547da1b128923d0d31111fc8718"
+   "sha256": "e14fde4430e5b372d1ece41efe939438ae413858b6054fef0a6333be5bf418a8"
   },
   {
    "file": "taxa-32.json",
@@ -488,7 +489,7 @@
   {
    "file": "taxa-33.json",
    "count": 562,
-   "sha256": "91f86d4c62745b5222fcc857aecb905a6b1266092312e9fed7a3e12e3746cf9e"
+   "sha256": "bcab7e951991e4b21ddde1ff6676dee109022e5fbf6cc803ce320b00e2fe0927"
   },
   {
    "file": "taxa-34.json",
@@ -518,7 +519,7 @@
   {
    "file": "taxa-39.json",
    "count": 555,
-   "sha256": "df8cfdba65d4f0c12ce92e626a62935f8ed985d658b13c74ed35ea5ac579753b"
+   "sha256": "56c96ba82384cc2ea8df60f4fdceb7dced7af4bdd14d18a3caf7989c5faa516f"
   }
  ]
 }

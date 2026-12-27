@@ -391,4 +391,73 @@ class DirectTortoiseTablesTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 build([tmp],Path(d)/"badout.json",fetch=empty)
 
+class DirectCatalogPromotionTest(unittest.TestCase):
+    def test_snapshot_and_author_overlap(self):
+        snap=read(ROOT/"reptile_food_taxonomy_snapshot_20261227_direct_tables.json")
+        self.assertEqual((363,344),(snap["observation_count"],snap["unique_source_labels"]))
+        self.assertEqual(snap["taxonomy_disposition_counts"],{"dual_source_agreement":166,"manual_review_required":81,"not_applicable":97})
+        seen=set()
+        for name,sha in snap["inputs"].items():
+            self.assertEqual(hashlib.sha256((ROOT/name).read_bytes()).hexdigest(),sha)
+        for r in snap["rows"]:
+            self.assertFalse(r["public_eligible"])
+            self.assertIsNone(r["feeding_verdict"])
+            for o in r["observations"]:
+                self.assertNotIn(o["observation_id"],seen)
+                seen.add(o["observation_id"])
+        self.assertEqual(len(seen),363)
+        audit=read(ROOT/"terrestrial_tortoise_kabigumila_author_overlap_20261227.json")
+        self.assertEqual((47,0),(audit["duplicate_existing_catalog_source_records"],audit["new_source_records"]))
+        self.assertEqual(audit["overlap_counts"],{"same_table_same_record":46,"same_table_orthography_difference":1})
+        self.assertEqual(audit["author_validation_counts"]["source_author_disambiguated_candidate"],10)
+        self.assertTrue(all(not r["public_eligible"] and r["feeding_verdict"] is None for r in audit["rows"]))
+        base=ROOT.parents[1]
+        old=read(base/"data/catalog-evidence/batch-002-20261021.json")
+        self.assertEqual(hashlib.sha256((base/"data/catalog-evidence/batch-002-20261021.json").read_bytes()).hexdigest(),
+                         audit["input_checksums"]["data/catalog-evidence/batch-002-20261021.json"])
+        self.assertEqual({r["catalog_reported_name"] for r in audit["rows"]},
+                         {r["reported_name"] for r in old["records"] if r["source_key"]=="kabigumila2001_pardalis_afrjecol"})
+
+    def test_approved_primary_records_match_catalog_and_search(self):
+        src=read(ROOT/"terrestrial_tortoise_source_review_20261227_direct_tables.json")
+        obs={o["observation_id"]:o for o in src["observations"]}
+        snap=read(ROOT/"reptile_food_taxonomy_snapshot_20261227_direct_tables.json")
+        rows={o["observation_id"]:r for r in snap["rows"] for o in r["observations"]}
+        a=read(ROOT/"reviewed-2026-12-27/approved-feeding-records.json")["records"]
+        self.assertEqual((8,6),(len(a),len({r["catalog_taxon_id"] for r in a})))
+        self.assertEqual(Counter(r["type"] for r in a),{"wild_feeding_observation":6,"captive_feeding_record":2})
+        base=ROOT.parents[1]
+        catalog=base/"data/plant-catalog"
+        search={r[0]:r for r in read(catalog/"search.json")["rows"]}
+        idx=read(catalog/"index.json")
+        self.assertGreaterEqual(idx["counts"]["with_feeding_evidence"],954)
+        reviewed=read(base/"data/catalog-evidence/reviewed-records.json")
+        source_keys={s["source_key"] for s in reviewed["sources"] if s["url"]=="https://doi.org/10.1007/s00442-009-1396-8"}
+        self.assertEqual(len(source_keys),1)
+        self.assertEqual(len([r for r in reviewed["records"] if r["source_key"] in source_keys]),8)
+        for r in a:
+            o=obs[r["source_observation_id"]]
+            tax=rows[r["source_observation_id"]]
+            self.assertEqual(o["food_name_as_reported"],r["scientific"])
+            self.assertEqual(tax["taxonomy_disposition"],"dual_source_agreement")
+            self.assertEqual(tax["accepted_gbif_key"],int(r["catalog_taxon_id"].split(":")[1]))
+            self.assertEqual(tax["accepted_name"],r["scientific"])
+            self.assertTrue(r["reviewed"] and r["original_inspected"])
+            self.assertIn("ChatGPT",r["reviewer"])
+            self.assertEqual(r["context"],"wild" if o["observation_type"]=="wild_fecal_remains" else "captive")
+            self.assertTrue(r["method"]["ko"] and r["method"]["en"])
+            key=int(r["catalog_taxon_id"].split(":")[1]);name=f"taxa-{key%40:02d}.json"
+            file=catalog/name
+            self.assertEqual(hashlib.sha256(file.read_bytes()).hexdigest(),idx["shards"][key%40]["sha256"])
+            taxon=next(t for t in read(file)["records"] if t["id"]==r["catalog_taxon_id"])
+            self.assertEqual((taxon["scientific"],taxon["feeding_safety_status"],taxon["safety_grade"]),(r["scientific"],"unassessed",None))
+            items=[e for e in taxon["feeding_evidence"] if e["url"]==r["source_url"] and e["type"]==r["type"]]
+            self.assertEqual(len(items),1)
+            e=items[0]
+            self.assertEqual(e["verification"],"reviewed_source_record")
+            for field in ("method","finding","context","plant_part","locator"):
+                self.assertEqual(e[field],r[field])
+            self.assertEqual(search[taxon["id"]][5],1)
+            self.assertIn(taxon["id"].replace(":","%3A"),(base/"sitemap-taxa.xml").read_text())
+
 if __name__=="__main__":unittest.main()
