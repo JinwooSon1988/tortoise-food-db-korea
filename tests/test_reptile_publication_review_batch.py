@@ -283,4 +283,112 @@ class Dec27Batch2Test(unittest.TestCase):
                 self.assertTrue(any(p and p.get("kingdom")=="Plantae" and name in (p.get("name"),p.get("scientificName")) for _,p in calls),name)
             self.assertTrue(all(not row["public_eligible"] and row["feeding_verdict"] is None for row in r["rows"]))
 
+class DirectTortoiseTablesTest(unittest.TestCase):
+    def setUp(self):
+        self.path=ROOT/"terrestrial_tortoise_source_review_20261227_direct_tables.json"
+        self.batch=read(self.path)
+        self.obs=self.batch["observations"]
+        self.snap=read(ROOT/"reptile_food_taxonomy_snapshot_20261227_batch2.json")
+
+    def test_source_integrity(self):
+        self.assertEqual((4,141),(len(self.batch["reviews"]),len(self.obs)))
+        self.assertEqual(Counter(o["source_id"] for o in self.obs),
+            {"leuteritz_2003":29,"kabigumila_2001":47,"loehr_2002":33,"jerozolimski_2009":32})
+        self.assertEqual(Counter(o["food_rank_as_reported"] for o in self.obs),
+            {"species":112,"genus":22,"family":3,"common_or_composite":1,
+             "infraspecific_unspecified":1,"genus_morphotype":2})
+        sources={r["source_id"]:r for r in self.batch["reviews"]}
+        self.assertEqual(len({o["observation_id"] for o in self.obs}),141)
+        self.assertEqual(len({r["doi"] for r in sources.values()}),4)
+        self.assertFalse(self.batch["public_eligible"])
+        self.assertFalse(self.batch["feeding_verdict_use"])
+        for o in self.obs:
+            r=sources[o["source_id"]]
+            self.assertEqual(o["doi"],r["doi"])
+            self.assertEqual(o["source_url"],r["source_url"])
+            self.assertTrue(o["source_locator"] and o["limitation"])
+            self.assertEqual(o["food_kingdom_as_reported"],"Plantae")
+            self.assertFalse(o["public_eligible"])
+            self.assertIsNone(o["feeding_verdict"])
+            self.assertIsNone(o["food_taxon_id"])
+        prior_dois={o.get("doi",o.get("source_record_id","")).lower() for name in self.snap["inputs"]
+                    for o in read(ROOT/name)["observations"] if o.get("doi",o.get("source_record_id"))}
+        self.assertFalse(prior_dois & {r["doi"].lower() for r in sources.values()})
+
+    def test_methods_and_taxonomic_scope(self):
+        groups={key:[o for o in self.obs if o["source_id"]==key] for key in
+                ("leuteritz_2003","kabigumila_2001","loehr_2002","jerozolimski_2009")}
+        self.assertTrue(all(o["plant_parts_as_reported"] and o["observation_type"]=="wild_direct_feeding_observation"
+                            for o in groups["leuteritz_2003"]))
+        leopard=groups["kabigumila_2001"]
+        self.assertTrue(all(not o["plant_parts_as_reported"] and o["source_metrics"]["feeding_item_denominator"]==136
+                            for o in leopard))
+        c=next(o for o in leopard if o["food_name_as_reported"]=="Cissus rotundifolia")
+        self.assertEqual((23.5,6.2),(c["source_metrics"]["feeding_item_occurrence_percent"],
+                                    c["source_metrics"]["vegetation_relative_frequency_percent"]))
+        dwarf=groups["loehr_2002"]
+        self.assertTrue(all(o["consumers"][0]["taxon_id"] is None and
+                            o["consumers"][0]["consumer_name_as_reported"]=="Homopus signatus signatus" for o in dwarf))
+        self.assertEqual(Counter(o["observation_type"] for o in dwarf),
+                         {"wild_focal_or_fecal_mixed":31,"wild_focal_confirmed_plus_combined_counts":2})
+        self.assertNotIn("Euphorbia sp.",{o["food_name_as_reported"] for o in dwarf})
+        forest=groups["jerozolimski_2009"]
+        self.assertEqual(Counter(o["observation_type"] for o in forest),
+                         {"wild_fecal_remains":29,"controlled_ingestion":3})
+        self.assertTrue(all(o["plant_parts_as_reported"]==["seed"] for o in forest if o["observation_type"]=="wild_fecal_remains"))
+        self.assertEqual({o["food_name_as_reported"] for o in forest if o["food_rank_as_reported"]=="genus_morphotype"},
+                         {"Ficus sp. 1","Ficus sp. 2"})
+        self.assertEqual([o["observation_type"] for o in forest if o["food_name_as_reported"]=="Duroia sp."],
+                         ["controlled_ingestion"])
+
+    def test_archived_snapshot_and_extended_resolver(self):
+        import re
+        from scripts.resolve_reptile_food_taxonomy import build, PLANTS
+        s=self.snap
+        self.assertEqual((222,206),(s["observation_count"],s["unique_source_labels"]))
+        self.assertEqual(s["taxonomy_disposition_counts"],{"dual_source_agreement":84,"manual_review_required":32,"not_applicable":90})
+        self.assertEqual(s["raw_artifact"]["sha256"],"2130a77b761a2b7502c8e167dd598fe81bf6f13bde0770f376f1bd7c75d18804")
+        expected={}
+        for name,sha in s["inputs"].items():
+            p=ROOT/name
+            self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(),sha)
+            expected.update({(name,o["observation_id"]):(o["food_name_as_reported"],o["food_rank_as_reported"]) for o in read(p)["observations"]})
+        archived={}
+        for r in s["rows"]:
+            self.assertFalse(r["public_eligible"])
+            self.assertIsNone(r["feeding_verdict"])
+            for o in r["observations"]:
+                key=(o["batch"],o["observation_id"])
+                self.assertNotIn(key,archived)
+                archived[key]=(r["source_name"],r["source_rank"])
+        self.assertEqual(archived,expected)
+        calls=[]
+        def empty(path,params):
+            calls.append((path,params))
+            return {}
+        with tempfile.TemporaryDirectory() as d:
+            paths=[ROOT/name for name in s["inputs"]]+[self.path]
+            out=build(paths,Path(d)/"crosswalk.json",fetch=empty)
+            self.assertEqual(out["observation_count"],363)
+            self.assertFalse(out["public_eligible"])
+            rows={(r["source_name"],r["source_rank"]):r for r in out["rows"]}
+            for o in self.obs:
+                name,rank=o["food_name_as_reported"],o["food_rank_as_reported"]
+                r=rows[name,rank]
+                self.assertFalse(r["public_eligible"])
+                self.assertIsNone(r["feeding_verdict"])
+                if rank not in {"species","genus"}:
+                    self.assertIsNone(r["accepted_gbif_key"])
+                    continue
+                q=re.sub(r"\s+spp?\.$","",name) if rank=="genus" else name
+                self.assertIn(q,PLANTS)
+                if re.fullmatch(r"[A-Z][a-z]+(?: [a-z][a-z-]+)?" ,q):
+                    self.assertTrue(any(p and p.get("kingdom")=="Plantae" and q in (p.get("name"),p.get("scientificName")) for _,p in calls),q)
+            bad=copy.deepcopy(self.batch)
+            bad["observations"][0]["public_eligible"]=True
+            tmp=Path(d)/"bad.json"
+            tmp.write_text(json.dumps(bad))
+            with self.assertRaises(ValueError):
+                build([tmp],Path(d)/"badout.json",fetch=empty)
+
 if __name__=="__main__":unittest.main()
