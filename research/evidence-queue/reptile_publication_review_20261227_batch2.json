@@ -1,0 +1,2166 @@
+{
+  "schema_version": 1,
+  "scope": "research_only_publication_review_batch",
+  "review_date": "2026-12-27",
+  "source_worklist": "research/evidence-queue/reptile_remaining_publication_worklist_20261227.json",
+  "source_worklist_sha256": "6a93aee2f26a46785c93682e24ab2e0e08bea15175a5ffb8422fd760a1bd0c90",
+  "source_queue_sha256": "70d4f72367295585ed52a03ab172b4cdbd7b0f92bf96fcb482d3bba7bccf2570",
+  "literature_artifact_sha256": "246b4f5eac8bde416f3c084134974be6b496fe6d41478de1ae30b1339a343b46",
+  "selection_note": "Priority full-text diet-source extraction across plant-eating, omnivorous and animal-eating reptiles. Partial source extractions retained in explicit follow-up list; pair review is not exhaustive prey inventory.",
+  "scope_limits": [
+    "Only research observations, no public feeding grades or safety verdicts.",
+    "Jurisdiction, consumer species, source taxonomic rank, food part and evidence method preserved where stated. Fecal/DNA/provision/observed ingestion distinguishable.",
+    "Higher-rank and common labels not inferred to species; no secondary prey or habitat associations promoted.",
+    "Quantified source metrics retain original denominator and are not additive across overlapping categories."
+  ],
+  "followup_source_record_ids": [
+    "26871439",
+    "36203631",
+    "36785705",
+    "42121734"
+  ],
+  "selected_pair_count": 10,
+  "unique_publication_count": 10,
+  "observation_count": 72,
+  "source_count_with_observations": 10,
+  "feeding_verdict_use": false,
+  "public_eligible": false,
+  "reviews": [
+    {
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "reviewed_doi": "10.1002/ece3.9783",
+      "publication_url": "https://europepmc.org/article/MED/36744080",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "review_level": "fulltext",
+      "disposition": "primary_diet_evidence",
+      "source_locator": "Table 2 (diet items and FO%); Table 3 (fecal seed counts)",
+      "summary": "Wild Saara loricata, SW Iran, 2016; 124 pellet groups from 440 pellets. Retain Table 2 and 3 item-level values only; narrative totals for plant-only and animal-only groups are internally inconsistent and not adopted.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:7437143",
+          "scientific_name": "Saara loricata",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "41788176",
+      "doi": "10.1098/rsos.251690",
+      "reviewed_doi": "10.1098/rsos.251690",
+      "publication_url": "https://europepmc.org/article/MED/41788176",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618820/",
+      "review_level": "fulltext",
+      "disposition": "primary_diet_evidence",
+      "source_locator": "Methods: foraging observations; Results; Figures 2 and 4",
+      "summary": "Field focal feeding observations in four seasonal periods; four plant genera and insect diet category retained at reported rank. Genus labels do not identify species; unpublished termite detail omitted.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:7374453",
+          "scientific_name": "Saara hardwickii",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "reviewed_doi": "10.1371/journal.pone.0148947",
+      "publication_url": "https://europepmc.org/article/MED/26871439",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "review_level": "fulltext",
+      "disposition": "primary_diet_evidence_partial_extraction",
+      "source_locator": "Results: plant consumption; Fig. 16–17; cannibalism/carrion; Discussion",
+      "summary": "Multi-year Aire Island fecal survey; 43.92% of pellets contained plant matter. Named taxa and groups explicitly reported in text selected; no uninspected supplement rows inferred.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2469155",
+          "scientific_name": "Podarcis lilfordi",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "36203631",
+      "doi": "10.1002/ece3.9363",
+      "reviewed_doi": "10.1002/ece3.9363",
+      "publication_url": "https://europepmc.org/article/MED/36203631",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.9363",
+      "review_level": "fulltext",
+      "disposition": "primary_diet_evidence_partial_extraction",
+      "source_locator": "Results: diet; Table 2; abstract",
+      "summary": "Stomach content study at El Simbral and Tuctumpaya; only explicitly identified dominant prey and plant aggregate extracted. Polylepis describes habitat, not a food record.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2460520",
+          "scientific_name": "Liolaemus etheridgei",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "37546566",
+      "doi": "10.1002/ece3.10363",
+      "reviewed_doi": "10.1002/ece3.10363",
+      "publication_url": "https://europepmc.org/article/MED/37546566",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10396791/",
+      "review_level": "fulltext",
+      "disposition": "primary_diet_evidence",
+      "source_locator": "Figure 1b caption",
+      "summary": "Species-specific figure shows feeding on caper fruit; not an outcome of systematic diet sampling.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2447093",
+          "scientific_name": "Teratoscincus roborowskii",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "39717646",
+      "doi": "10.1002/ece3.70751",
+      "reviewed_doi": "10.1002/ece3.70751",
+      "publication_url": "https://europepmc.org/article/MED/39717646",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.70751",
+      "review_level": "fulltext",
+      "disposition": "primary_diet_evidence",
+      "source_locator": "Methods: feeding experiment; Table 1",
+      "summary": "Captive mealworm-only vs homogenized mealworm/peeled-grape feeding intervention. Correction DOI 10.1002/ece3.70843 replaces introduction Figure 1 and legend; methods/Table 1 diet intervention remains the basis, not the superseded figure.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2447093",
+          "scientific_name": "Teratoscincus roborowskii",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "36785705",
+      "doi": "10.7717/peerj.14817",
+      "reviewed_doi": "10.7717/peerj.14817",
+      "publication_url": "https://europepmc.org/article/MED/36785705",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921990/",
+      "review_level": "fulltext",
+      "disposition": "primary_diet_evidence_partial_extraction",
+      "source_locator": "Table 1; Discussion: ontogenetic diet",
+      "summary": "Museum stomach/prey dataset: 193 specimens, 69 identifiable prey. Extract explicitly documented primary specimen-linked taxa only; other table entries need follow-up.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:5220796",
+          "scientific_name": "Bothrops asper",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "37122773",
+      "doi": "10.1002/ece3.10029",
+      "reviewed_doi": "10.1002/ece3.10029",
+      "publication_url": "https://europepmc.org/article/MED/37122773",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10029",
+      "review_level": "fulltext",
+      "disposition": "primary_diet_evidence",
+      "source_locator": "Results; prey DNA frequency table",
+      "summary": "Molecular diet study; prey detections in 70 prey-positive samples, 12 taxa. Historic literature and non-prey signals excluded.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:9223124",
+          "scientific_name": "Sistrurus catenatus",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42798374",
+      "doi": "10.1002/ece3.74371",
+      "reviewed_doi": "10.1002/ece3.74371",
+      "publication_url": "https://europepmc.org/article/MED/42798374",
+      "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/ece3.74371",
+      "review_level": "fulltext",
+      "disposition": "primary_diet_evidence",
+      "source_locator": "Results: feeding observations; Figure 1",
+      "summary": "Documented wild fish feeding, plus authors' prior toad feeding observation included as a figure. Surrounding animals or literature-review prey excluded.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2443882",
+          "scientific_name": "Echis omanensis",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "source_database": "MED",
+      "source_record_id": "42121734",
+      "doi": "10.3390/ani16091314",
+      "reviewed_doi": "10.3390/ani16091314",
+      "publication_url": "https://europepmc.org/article/MED/42121734",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13162864/pdf/",
+      "review_level": "fulltext",
+      "disposition": "primary_diet_evidence_partial_extraction",
+      "source_locator": "Discussion; Figure 5; Table A4 reference",
+      "summary": "Primary fecal survey (61 samples) on Es Vaixell. Extract only explicitly documented conspecific item; Asparagus fruit reference and earlier metabarcoding species are not repeated as independent new observations.",
+      "matched_taxa": [
+        {
+          "taxon_id": "gbif:2469028",
+          "scientific_name": "Podarcis pityusensis",
+          "gbif_extinct_flag": "unknown",
+          "review_priority": "verify_extinction_status",
+          "role": "study_subject_or_diet_context",
+          "public_eligible": false,
+          "feeding_verdict": null
+        }
+      ],
+      "public_eligible": false,
+      "feeding_verdict": null
+    }
+  ],
+  "observations": [
+    {
+      "observation_id": "MED:36744080:01",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Phoenix dactylifera",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 1.6%; fruit; Table 3 reports 2 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 1.6,
+        "seed_count": 2
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:02",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Ficus carica",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 0.8%; fruit; Table 3 reports 33 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 0.8,
+        "seed_count": 33
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:03",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Ziziphus spina-christi",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 5.6%; fruit; Table 3 reports 48 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 5.6,
+        "seed_count": 48
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:04",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Rhamnaceae",
+      "food_rank_as_reported": "family",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 2.4%; unidentified fruit; Table 3 reports 7 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 2.4,
+        "seed_count": 7
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:05",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Medicago polymorpha",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 27.4%; Table 3 reports 151 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 27.4,
+        "seed_count": 151
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:06",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Asteraceae",
+      "food_rank_as_reported": "family",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 12.1%; Table 3 reports 60 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 12.1,
+        "seed_count": 60
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:07",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Centaurea sp.",
+      "food_rank_as_reported": "genus",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 43.5%; Table 3 reports 158 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 43.5,
+        "seed_count": 158
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:08",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Fabaceae",
+      "food_rank_as_reported": "family",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 12.1%; Table 3 reports 133 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 12.1,
+        "seed_count": 133
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:09",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Poaceae",
+      "food_rank_as_reported": "family",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 56.4%; Table 3 reports 315 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 56.4,
+        "seed_count": 315
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:10",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Lamiaceae",
+      "food_rank_as_reported": "family",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 0.8%; no corresponding seed count assigned.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 0.8
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:11",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Taraxacum sp.",
+      "food_rank_as_reported": "genus",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 2.4%; no corresponding seed count assigned.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 2.4
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:12",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Bromus sp.",
+      "food_rank_as_reported": "genus",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 8.1%; Table 3 reports 226 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 8.1,
+        "seed_count": 226
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:13",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Prosopis juliflora",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 0.8%; Table 3 reports 1 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 0.8,
+        "seed_count": 1
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:14",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Cucumis melo",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 0.8%; Table 3 reports 4 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 0.8,
+        "seed_count": 4
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:15",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Triticum aestivum",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 1.6%; Table 3 reports 4 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 1.6,
+        "seed_count": 4
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:16",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2; Table 3",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Hordeum vulgare",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 0.8%; Table 3 reports 2 seeds.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 0.8,
+        "seed_count": 2
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:17",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Gastropoda",
+      "food_rank_as_reported": "class",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 0.8% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 0.8
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:18",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "unidentified insect",
+      "food_rank_as_reported": "common_or_composite",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 2.4% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 2.4
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:19",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "unidentified beetle",
+      "food_rank_as_reported": "common_or_composite",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 37.9% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 37.9
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:20",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Formicidae",
+      "food_rank_as_reported": "family",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 3.2% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 3.2
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:21",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Scorpiones",
+      "food_rank_as_reported": "order",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 0.8% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 0.8
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:22",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Curculionidae",
+      "food_rank_as_reported": "family",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 0.8% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 0.8
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:23",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Dictyoptera",
+      "food_rank_as_reported": "common_or_composite",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 0.8% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 0.8
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:24",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Carabidae",
+      "food_rank_as_reported": "family",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 3.2% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 3.2
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:25",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Buprestidae",
+      "food_rank_as_reported": "family",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 1.6% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 1.6
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:26",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Adesmia sp.",
+      "food_rank_as_reported": "genus",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 0.8% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 0.8
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:27",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Diptera",
+      "food_rank_as_reported": "order",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 0.8% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 0.8
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:28",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Hymenoptera",
+      "food_rank_as_reported": "order",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 0.8% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 0.8
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:29",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "Lepidoptera",
+      "food_rank_as_reported": "order",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 0.8% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 0.8
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36744080:30",
+      "source_database": "MED",
+      "source_record_id": "36744080",
+      "doi": "10.1002/ece3.9783",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9889844/",
+      "source_locator": "Table 2",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara loricata",
+          "taxon_id": "gbif:7437143"
+        }
+      ],
+      "food_name_as_reported": "small mammals",
+      "food_rank_as_reported": "common_or_composite",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Table 2 frequency of occurrence 4.8% in fecal sample groups.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Remains cannot establish whether prey was hunted or scavenged.",
+      "source_metrics": {
+        "frequency_of_occurrence_percent": 4.8
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:41788176:01",
+      "source_database": "MED",
+      "source_record_id": "41788176",
+      "doi": "10.1098/rsos.251690",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618820/",
+      "source_locator": "Methods: foraging observations; Results; Figures 2 and 4",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara hardwickii",
+          "taxon_id": "gbif:7374453"
+        }
+      ],
+      "food_name_as_reported": "Dactyloctenium sp.",
+      "food_rank_as_reported": "genus",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_direct_feeding_observation",
+      "context": "Reported 34–76% of diet across seasons.",
+      "limitation": "Genus only; season-specific wild diet; no species-level safety or tortoise inference.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:41788176:02",
+      "source_database": "MED",
+      "source_record_id": "41788176",
+      "doi": "10.1098/rsos.251690",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618820/",
+      "source_locator": "Methods: foraging observations; Results; Figures 2 and 4",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara hardwickii",
+          "taxon_id": "gbif:7374453"
+        }
+      ],
+      "food_name_as_reported": "Heliotropium sp.",
+      "food_rank_as_reported": "genus",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_direct_feeding_observation",
+      "context": "Among four principal consumed genera.",
+      "limitation": "Genus only; season-specific wild diet; no species-level safety or tortoise inference.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:41788176:03",
+      "source_database": "MED",
+      "source_record_id": "41788176",
+      "doi": "10.1098/rsos.251690",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618820/",
+      "source_locator": "Methods: foraging observations; Results; Figures 2 and 4",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara hardwickii",
+          "taxon_id": "gbif:7374453"
+        }
+      ],
+      "food_name_as_reported": "Euphorbia sp.",
+      "food_rank_as_reported": "genus",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_direct_feeding_observation",
+      "context": "Among four principal consumed genera.",
+      "limitation": "Genus only; season-specific wild diet; no species-level safety or tortoise inference.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:41788176:04",
+      "source_database": "MED",
+      "source_record_id": "41788176",
+      "doi": "10.1098/rsos.251690",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618820/",
+      "source_locator": "Methods: foraging observations; Results; Figures 2 and 4",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara hardwickii",
+          "taxon_id": "gbif:7374453"
+        }
+      ],
+      "food_name_as_reported": "Aerva sp.",
+      "food_rank_as_reported": "genus",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_direct_feeding_observation",
+      "context": "Reported 1–4% of diet across seasons.",
+      "limitation": "Genus only; season-specific wild diet; no species-level safety or tortoise inference.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:41788176:05",
+      "source_database": "MED",
+      "source_record_id": "41788176",
+      "doi": "10.1098/rsos.251690",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618820/",
+      "source_locator": "Methods: foraging observations; Results; Figures 2 and 4",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Saara hardwickii",
+          "taxon_id": "gbif:7374453"
+        }
+      ],
+      "food_name_as_reported": "insects",
+      "food_rank_as_reported": "common_or_composite",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_direct_feeding_observation",
+      "context": "Insects were a seasonal dietary component in June and August.",
+      "limitation": "No precise prey identification; termite detail based on unpublished fecal data excluded.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:26871439:01",
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "source_locator": "Results: Plant consumption; Figure 17",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis lilfordi",
+          "taxon_id": "gbif:2469155"
+        }
+      ],
+      "food_name_as_reported": "Crithmum maritimum",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Plant occurrence differed by area of the island.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:26871439:02",
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "source_locator": "Results: Plant consumption; Figure 17",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis lilfordi",
+          "taxon_id": "gbif:2469155"
+        }
+      ],
+      "food_name_as_reported": "Helicodiceros muscivorus",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_fecal_remains",
+      "context": "Fruits comprised 80.63% of detected fruits and 5.99% of all recorded prey items.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Fruit record only; other plant parts must not be inferred.",
+      "source_metrics": {
+        "share_of_detected_fruits_percent": 80.63,
+        "share_of_all_prey_items_percent": 5.99
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:26871439:03",
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "source_locator": "Discussion: dietary composition",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis lilfordi",
+          "taxon_id": "gbif:2469155"
+        }
+      ],
+      "food_name_as_reported": "Formicidae",
+      "food_rank_as_reported": "family",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Reported among dietary groups in results/discussion.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Overlapping taxonomic groups must not be summed.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:26871439:04",
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "source_locator": "Discussion: dietary composition",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis lilfordi",
+          "taxon_id": "gbif:2469155"
+        }
+      ],
+      "food_name_as_reported": "Hymenoptera",
+      "food_rank_as_reported": "order",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Reported among dietary groups in results/discussion.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Overlapping taxonomic groups must not be summed.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:26871439:05",
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "source_locator": "Discussion: dietary composition",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis lilfordi",
+          "taxon_id": "gbif:2469155"
+        }
+      ],
+      "food_name_as_reported": "Coleoptera",
+      "food_rank_as_reported": "order",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Reported among dietary groups in results/discussion.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Overlapping taxonomic groups must not be summed.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:26871439:06",
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "source_locator": "Discussion: dietary composition",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis lilfordi",
+          "taxon_id": "gbif:2469155"
+        }
+      ],
+      "food_name_as_reported": "Homoptera",
+      "food_rank_as_reported": "common_or_composite",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Reported among dietary groups in results/discussion.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Overlapping taxonomic groups must not be summed.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:26871439:07",
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "source_locator": "Discussion: dietary composition",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis lilfordi",
+          "taxon_id": "gbif:2469155"
+        }
+      ],
+      "food_name_as_reported": "Isopoda",
+      "food_rank_as_reported": "order",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Reported among dietary groups in results/discussion.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Overlapping taxonomic groups must not be summed.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:26871439:08",
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "source_locator": "Discussion: dietary composition",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis lilfordi",
+          "taxon_id": "gbif:2469155"
+        }
+      ],
+      "food_name_as_reported": "Diplopoda",
+      "food_rank_as_reported": "class",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Reported among dietary groups in results/discussion.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Overlapping taxonomic groups must not be summed.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:26871439:09",
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "source_locator": "Discussion: dietary composition",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis lilfordi",
+          "taxon_id": "gbif:2469155"
+        }
+      ],
+      "food_name_as_reported": "Diptera",
+      "food_rank_as_reported": "order",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Reported among dietary groups in results/discussion.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Overlapping taxonomic groups must not be summed.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:26871439:10",
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "source_locator": "Results: Cannibalism and carrion consumption",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis lilfordi",
+          "taxon_id": "gbif:2469155"
+        }
+      ],
+      "food_name_as_reported": "Podarcis lilfordi",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Conspecific remains: 61 records across 12 years.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Cannot identify mode of acquisition.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:26871439:11",
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "source_locator": "Results: Cannibalism and carrion consumption",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis lilfordi",
+          "taxon_id": "gbif:2469155"
+        }
+      ],
+      "food_name_as_reported": "mammal or bird carrion",
+      "food_rank_as_reported": "common_or_composite",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Carrion remains in 107 pellets.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Combined category; no species identification.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:26871439:12",
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "source_locator": "Results: interannual dietary composition; Fig. 6",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis lilfordi",
+          "taxon_id": "gbif:2469155"
+        }
+      ],
+      "food_name_as_reported": "Gastropoda",
+      "food_rank_as_reported": "class",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Explicitly reported in the primary diet analysis; contribution varied across years.",
+      "limitation": "Fecal identification; no species inference or safety verdict. Group-level or overlapping taxa are not additive.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:26871439:13",
+      "source_database": "MED",
+      "source_record_id": "26871439",
+      "doi": "10.1371/journal.pone.0148947",
+      "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0148947",
+      "source_locator": "Results: interannual dietary composition; Fig. 6",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis lilfordi",
+          "taxon_id": "gbif:2469155"
+        }
+      ],
+      "food_name_as_reported": "Heteroptera",
+      "food_rank_as_reported": "common_or_composite",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Explicitly reported in the primary diet analysis; contribution varied across years.",
+      "limitation": "Fecal identification; no species inference or safety verdict. Group-level or overlapping taxa are not additive.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36203631:01",
+      "source_database": "MED",
+      "source_record_id": "36203631",
+      "doi": "10.1002/ece3.9363",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.9363",
+      "source_locator": "Results: diet; Table 2; abstract",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Liolaemus etheridgei",
+          "taxon_id": "gbif:2460520"
+        }
+      ],
+      "food_name_as_reported": "plant material",
+      "food_rank_as_reported": "common_or_composite",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "wild_stomach_contents",
+      "context": "Plant material accounted for 47.924% of weight at El Simbral and 68.865% at Tuctumpaya.",
+      "limitation": "No plant taxa established; location-specific result; no diet safety inference.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36203631:02",
+      "source_database": "MED",
+      "source_record_id": "36203631",
+      "doi": "10.1002/ece3.9363",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.9363",
+      "source_locator": "Results: diet; Table 2; abstract",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Liolaemus etheridgei",
+          "taxon_id": "gbif:2460520"
+        }
+      ],
+      "food_name_as_reported": "Lygaeidae",
+      "food_rank_as_reported": "family",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_stomach_contents",
+      "context": "Highest-importance animal prey category; positive selection at El Simbral.",
+      "limitation": "Family identity only; no species-level prey inference.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:37546566:01",
+      "source_database": "MED",
+      "source_record_id": "37546566",
+      "doi": "10.1002/ece3.10363",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10396791/",
+      "source_locator": "Figure 1b caption",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Teratoscincus roborowskii",
+          "taxon_id": "gbif:2447093"
+        }
+      ],
+      "food_name_as_reported": "Capparis spinosa",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "figure_documented_ingestion",
+      "context": "Figure 1b depicts gecko feeding on caper fruit.",
+      "limitation": "Illustrative observation separate from microbiome sampling; no prevalence, other parts, or safety inference.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:39717646:01",
+      "source_database": "MED",
+      "source_record_id": "39717646",
+      "doi": "10.1002/ece3.70751",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.70751",
+      "source_locator": "Methods: feeding experiment; Table 1",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Teratoscincus roborowskii",
+          "taxon_id": "gbif:2447093"
+        }
+      ],
+      "food_name_as_reported": "mealworms",
+      "food_rank_as_reported": "common_or_composite",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "controlled_diet_provision",
+      "context": "Mealworm-only diet compared with mealworms and peeled grapes mixed 1:1.",
+      "limitation": "No species identity established; intervention not isolated ingredient safety testing.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:39717646:02",
+      "source_database": "MED",
+      "source_record_id": "39717646",
+      "doi": "10.1002/ece3.70751",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.70751",
+      "source_locator": "Methods: feeding experiment; Table 1",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Teratoscincus roborowskii",
+          "taxon_id": "gbif:2447093"
+        }
+      ],
+      "food_name_as_reported": "grapes",
+      "food_rank_as_reported": "common_or_composite",
+      "food_kingdom_as_reported": "Plantae",
+      "observation_type": "controlled_diet_provision",
+      "context": "Peeled grapes homogenized with mealworms 1:1 after fasting; fecal samples obtained from mixed-diet group.",
+      "limitation": "No grape species identity, standalone dose, lifetime safety or tortoise evidence.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36785705:01",
+      "source_database": "MED",
+      "source_record_id": "36785705",
+      "doi": "10.7717/peerj.14817",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921990/",
+      "source_locator": "Table 1; Discussion: ontogenetic diet",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Bothrops asper",
+          "taxon_id": "gbif:5220796"
+        }
+      ],
+      "food_name_as_reported": "Anolis bitectus",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_stomach_contents",
+      "context": "Juvenile female specimen QCAZ12463.",
+      "limitation": "Museum gastrointestinal record; not feeding safety, captive diet guidance, or comprehensive prey list.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36785705:02",
+      "source_database": "MED",
+      "source_record_id": "36785705",
+      "doi": "10.7717/peerj.14817",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921990/",
+      "source_locator": "Table 1; Discussion: ontogenetic diet",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Bothrops asper",
+          "taxon_id": "gbif:5220796"
+        }
+      ],
+      "food_name_as_reported": "Nephelomys moerex",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_stomach_contents",
+      "context": "Juvenile female specimen QCAZ5879.",
+      "limitation": "Museum gastrointestinal record; not feeding safety, captive diet guidance, or comprehensive prey list.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36785705:03",
+      "source_database": "MED",
+      "source_record_id": "36785705",
+      "doi": "10.7717/peerj.14817",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921990/",
+      "source_locator": "Table 1; Discussion: ontogenetic diet",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Bothrops asper",
+          "taxon_id": "gbif:5220796"
+        }
+      ],
+      "food_name_as_reported": "Proechimys semiespinosus",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_stomach_contents",
+      "context": "Adult female specimen QCAZ5858.",
+      "limitation": "Museum gastrointestinal record; not feeding safety, captive diet guidance, or comprehensive prey list.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:36785705:04",
+      "source_database": "MED",
+      "source_record_id": "36785705",
+      "doi": "10.7717/peerj.14817",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921990/",
+      "source_locator": "Table 1; Discussion: ontogenetic diet",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Bothrops asper",
+          "taxon_id": "gbif:5220796"
+        }
+      ],
+      "food_name_as_reported": "Medopheos edracanthus",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_stomach_contents",
+      "context": "Table 1 specimen MUTPL-45.",
+      "limitation": "Museum gastrointestinal record; not feeding safety, captive diet guidance, or comprehensive prey list.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:37122773:01",
+      "source_database": "MED",
+      "source_record_id": "37122773",
+      "doi": "10.1002/ece3.10029",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10029",
+      "source_locator": "Results; prey DNA frequency table",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Sistrurus catenatus",
+          "taxon_id": "gbif:9223124"
+        }
+      ],
+      "food_name_as_reported": "Microtus pennsylvanicus",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "dna_detection_only",
+      "context": "Reported prey-DNA detection frequency: 70% of 70 prey-positive samples.",
+      "limitation": "DNA detection does not establish direct observed consumption, biomass, or safety; percentages can overlap.",
+      "source_metrics": {
+        "prey_positive_sample_count": 70,
+        "detection_frequency_percent": 70
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:37122773:02",
+      "source_database": "MED",
+      "source_record_id": "37122773",
+      "doi": "10.1002/ece3.10029",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10029",
+      "source_locator": "Results; prey DNA frequency table",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Sistrurus catenatus",
+          "taxon_id": "gbif:9223124"
+        }
+      ],
+      "food_name_as_reported": "Blarina brevicauda",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "dna_detection_only",
+      "context": "Reported prey-DNA detection frequency: 15.7% of 70 prey-positive samples.",
+      "limitation": "DNA detection does not establish direct observed consumption, biomass, or safety; percentages can overlap.",
+      "source_metrics": {
+        "prey_positive_sample_count": 70,
+        "detection_frequency_percent": 15.7
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:37122773:03",
+      "source_database": "MED",
+      "source_record_id": "37122773",
+      "doi": "10.1002/ece3.10029",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10029",
+      "source_locator": "Results; prey DNA frequency table",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Sistrurus catenatus",
+          "taxon_id": "gbif:9223124"
+        }
+      ],
+      "food_name_as_reported": "Sorex cinereus",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "dna_detection_only",
+      "context": "Reported prey-DNA detection frequency: 15.7% of 70 prey-positive samples.",
+      "limitation": "DNA detection does not establish direct observed consumption, biomass, or safety; percentages can overlap.",
+      "source_metrics": {
+        "prey_positive_sample_count": 70,
+        "detection_frequency_percent": 15.7
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:37122773:04",
+      "source_database": "MED",
+      "source_record_id": "37122773",
+      "doi": "10.1002/ece3.10029",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10029",
+      "source_locator": "Results; prey DNA frequency table",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Sistrurus catenatus",
+          "taxon_id": "gbif:9223124"
+        }
+      ],
+      "food_name_as_reported": "Napaeozapus insignis",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "dna_detection_only",
+      "context": "Reported prey-DNA detection frequency: 10% of 70 prey-positive samples.",
+      "limitation": "DNA detection does not establish direct observed consumption, biomass, or safety; percentages can overlap.",
+      "source_metrics": {
+        "prey_positive_sample_count": 70,
+        "detection_frequency_percent": 10
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:37122773:05",
+      "source_database": "MED",
+      "source_record_id": "37122773",
+      "doi": "10.1002/ece3.10029",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10029",
+      "source_locator": "Results; prey DNA frequency table",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Sistrurus catenatus",
+          "taxon_id": "gbif:9223124"
+        }
+      ],
+      "food_name_as_reported": "Peromyscus leucopus",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "dna_detection_only",
+      "context": "Reported prey-DNA detection frequency: 7.1% of 70 prey-positive samples.",
+      "limitation": "DNA detection does not establish direct observed consumption, biomass, or safety; percentages can overlap.",
+      "source_metrics": {
+        "prey_positive_sample_count": 70,
+        "detection_frequency_percent": 7.1
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:37122773:06",
+      "source_database": "MED",
+      "source_record_id": "37122773",
+      "doi": "10.1002/ece3.10029",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10029",
+      "source_locator": "Results; prey DNA frequency table",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Sistrurus catenatus",
+          "taxon_id": "gbif:9223124"
+        }
+      ],
+      "food_name_as_reported": "Condylura cristata",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "dna_detection_only",
+      "context": "Reported prey-DNA detection frequency: 2.9% of 70 prey-positive samples.",
+      "limitation": "DNA detection does not establish direct observed consumption, biomass, or safety; percentages can overlap.",
+      "source_metrics": {
+        "prey_positive_sample_count": 70,
+        "detection_frequency_percent": 2.9
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:37122773:07",
+      "source_database": "MED",
+      "source_record_id": "37122773",
+      "doi": "10.1002/ece3.10029",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10029",
+      "source_locator": "Results; prey DNA frequency table",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Sistrurus catenatus",
+          "taxon_id": "gbif:9223124"
+        }
+      ],
+      "food_name_as_reported": "Zapus hudsonius",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "dna_detection_only",
+      "context": "Reported prey-DNA detection frequency: 2.9% of 70 prey-positive samples.",
+      "limitation": "DNA detection does not establish direct observed consumption, biomass, or safety; percentages can overlap.",
+      "source_metrics": {
+        "prey_positive_sample_count": 70,
+        "detection_frequency_percent": 2.9
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:37122773:08",
+      "source_database": "MED",
+      "source_record_id": "37122773",
+      "doi": "10.1002/ece3.10029",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10029",
+      "source_locator": "Results; prey DNA frequency table",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Sistrurus catenatus",
+          "taxon_id": "gbif:9223124"
+        }
+      ],
+      "food_name_as_reported": "Nerodia sipedon",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "dna_detection_only",
+      "context": "Reported prey-DNA detection frequency: 1.4% of 70 prey-positive samples.",
+      "limitation": "DNA detection does not establish direct observed consumption, biomass, or safety; percentages can overlap.",
+      "source_metrics": {
+        "prey_positive_sample_count": 70,
+        "detection_frequency_percent": 1.4
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:37122773:09",
+      "source_database": "MED",
+      "source_record_id": "37122773",
+      "doi": "10.1002/ece3.10029",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10029",
+      "source_locator": "Results; prey DNA frequency table",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Sistrurus catenatus",
+          "taxon_id": "gbif:9223124"
+        }
+      ],
+      "food_name_as_reported": "Storeria dekayi",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "dna_detection_only",
+      "context": "Reported prey-DNA detection frequency: 1.4% of 70 prey-positive samples.",
+      "limitation": "DNA detection does not establish direct observed consumption, biomass, or safety; percentages can overlap.",
+      "source_metrics": {
+        "prey_positive_sample_count": 70,
+        "detection_frequency_percent": 1.4
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:37122773:10",
+      "source_database": "MED",
+      "source_record_id": "37122773",
+      "doi": "10.1002/ece3.10029",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10029",
+      "source_locator": "Results; prey DNA frequency table",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Sistrurus catenatus",
+          "taxon_id": "gbif:9223124"
+        }
+      ],
+      "food_name_as_reported": "Plethodon cinereus",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "dna_detection_only",
+      "context": "Reported prey-DNA detection frequency: 1.4% of 70 prey-positive samples.",
+      "limitation": "DNA detection does not establish direct observed consumption, biomass, or safety; percentages can overlap.",
+      "source_metrics": {
+        "prey_positive_sample_count": 70,
+        "detection_frequency_percent": 1.4
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:37122773:11",
+      "source_database": "MED",
+      "source_record_id": "37122773",
+      "doi": "10.1002/ece3.10029",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10029",
+      "source_locator": "Results; prey DNA frequency table",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Sistrurus catenatus",
+          "taxon_id": "gbif:9223124"
+        }
+      ],
+      "food_name_as_reported": "Synaptomys cooperi",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "dna_detection_only",
+      "context": "Reported prey-DNA detection frequency: 1.4% of 70 prey-positive samples.",
+      "limitation": "DNA detection does not establish direct observed consumption, biomass, or safety; percentages can overlap.",
+      "source_metrics": {
+        "prey_positive_sample_count": 70,
+        "detection_frequency_percent": 1.4
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:37122773:12",
+      "source_database": "MED",
+      "source_record_id": "37122773",
+      "doi": "10.1002/ece3.10029",
+      "source_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.10029",
+      "source_locator": "Results; prey DNA frequency table",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Sistrurus catenatus",
+          "taxon_id": "gbif:9223124"
+        }
+      ],
+      "food_name_as_reported": "Spizella pusilla",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "dna_detection_only",
+      "context": "Reported prey-DNA detection frequency: 1.4% of 70 prey-positive samples.",
+      "limitation": "DNA detection does not establish direct observed consumption, biomass, or safety; percentages can overlap.",
+      "source_metrics": {
+        "prey_positive_sample_count": 70,
+        "detection_frequency_percent": 1.4
+      },
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42798374:01",
+      "source_database": "MED",
+      "source_record_id": "42798374",
+      "doi": "10.1002/ece3.74371",
+      "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/ece3.74371",
+      "source_locator": "Results: feeding observations; Figure 1",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Echis omanensis",
+          "taxon_id": "gbif:2443882"
+        }
+      ],
+      "food_name_as_reported": "Garra barreimiae",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_direct_feeding_observation",
+      "context": "Two fish feeding events documented, one completed swallowing and one partially observed.",
+      "limitation": "Isolated opportunistic behavior; not general dietary preference or safety.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42798374:02",
+      "source_database": "MED",
+      "source_record_id": "42798374",
+      "doi": "10.1002/ece3.74371",
+      "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/ece3.74371",
+      "source_locator": "Figure 1B and contextual description",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Echis omanensis",
+          "taxon_id": "gbif:2443882"
+        }
+      ],
+      "food_name_as_reported": "Sclerophrys arabica",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_direct_feeding_observation",
+      "context": "Earlier authors' observed toad feeding illustrated in Figure 1B; separate from fish observation.",
+      "limitation": "Historical author observation; nearby toads and tadpoles not evidence of additional ingestion.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    },
+    {
+      "observation_id": "MED:42121734:01",
+      "source_database": "MED",
+      "source_record_id": "42121734",
+      "doi": "10.3390/ani16091314",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13162864/pdf/",
+      "source_locator": "Discussion; Figure 5; Table A4 reference",
+      "review_level": "fulltext",
+      "consumers": [
+        {
+          "name": "Podarcis pityusensis",
+          "taxon_id": "gbif:2469028"
+        }
+      ],
+      "food_name_as_reported": "Podarcis pityusensis",
+      "food_rank_as_reported": "species",
+      "food_kingdom_as_reported": "Animalia",
+      "observation_type": "wild_fecal_remains",
+      "context": "Juvenile conspecific remains recorded in summer diet.",
+      "limitation": "Fecal item identification; not biomass intake, dietary requirement, safety or evidence for tortoises. Mode of acquisition unknown.",
+      "food_taxon_id": null,
+      "public_eligible": false,
+      "feeding_verdict": null
+    }
+  ]
+}

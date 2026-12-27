@@ -16,7 +16,8 @@ API = "https://api.gbif.org/v1/"
 PLANTS = {"Lactuca sativa", "Cucumis sativus", "Capsicum annuum", "Hydrilla verticillata",
           "Lemna valdiviana", "Heliotropium polyphyllum", "Fimbristylis cymosa", "Polypremum procumbens",
           "Annona", "Chrysobalanus", "Nymphaea", "Desmondium scorpiurus",
-          "Ficus", "Rubus", "Musa", "Schinus terebinthifolius"}
+          "Ficus", "Rubus", "Musa", "Schinus terebinthifolius",
+          "Phoenix dactylifera", "Ficus carica", "Ziziphus spina-christi", "Medicago polymorpha", "Centaurea", "Taraxacum", "Bromus", "Prosopis juliflora", "Cucumis melo", "Triticum aestivum", "Hordeum vulgare", "Dactyloctenium", "Heliotropium", "Euphorbia", "Aerva", "Crithmum maritimum", "Helicodiceros muscivorus", "Capparis spinosa"}
 SCOPES = {"research_only_source_review", "research_only_terrestrial_tortoise_review",
           "research_only_publication_review_batch"}
 
