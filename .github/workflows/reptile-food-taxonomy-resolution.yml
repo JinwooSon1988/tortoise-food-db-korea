@@ -43,6 +43,7 @@ jobs:
                     research/evidence-queue/reptile_publication_review_20261225.json \
                     research/evidence-queue/reptile_publication_review_20261227.json \
                     research/evidence-queue/reptile_publication_review_20261227_batch2.json \
+                    research/evidence-queue/terrestrial_tortoise_source_review_20261227_direct_tables.json \
             --output artifacts/food-taxonomy-crosswalk.json
       - uses: actions/upload-artifact@v4
         if: always()
