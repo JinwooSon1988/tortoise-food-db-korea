@@ -1,0 +1,4138 @@
+{
+  "scope": "research_only_food_taxonomy_crosswalk",
+  "feeding_verdict_use": false,
+  "public_eligible": false,
+  "source": "GBIF legacy Backbone v1 and current COL XR v2 (separate, not independent sources)",
+  "inputs": {
+    "reptile_priority_source_review_20261224.json": "f39627e94673a8603c26148d2aaf85f28c6c5b7b96e2a761d4a2b0c85bd1acfb",
+    "terrestrial_tortoise_source_review_20261224.json": "15b2ed3e711d5d3aa9110869b70aec81ba326fb513c9a31694c231bba7b7cf83",
+    "reptile_publication_review_20261225.json": "db871134ef9717f0814a1201f928a1f7e44d960b7fbbc1790babdc81d4ea0587",
+    "reptile_publication_review_20261227.json": "ebdc57c98392f17df5a8b43d978790212ac9ce71f3e62c2551b41c9530e96322"
+  },
+  "unique_source_labels": 143,
+  "observation_count": 150,
+  "status_counts": {
+    "exact_accepted": 56,
+    "higher_rank_not_resolved": 31,
+    "unresolved": 16,
+    "exact_synonym": 5,
+    "non_taxonomic_or_common_name": 35
+  },
+  "rank_counts": {
+    "species": 62,
+    "family": 28,
+    "genus": 15,
+    "order": 2,
+    "class": 1,
+    "common_or_composite": 34,
+    "non_taxonomic": 1
+  },
+  "col_xr_status_counts": {
+    "agrees_with_backbone": 55,
+    "not_applicable": 66,
+    "different_or_unresolved_backbone": 7,
+    "needs_manual_review": 15
+  },
+  "note": "Taxonomy is not ingestion, safety, nutrition, or endorsement. Common names, foods and unresolved identities remain unmapped; genus does not imply species.",
+  "raw_artifact": {
+    "run_id": 52109062609,
+    "artifact_id": 17975528755,
+    "sha256": "df07d195921d5772bfdc43f82d013401d17221f53c4005eb4f5991b2035127aa",
+    "url": "https://github.com/JinwooSon1988/tortoise-food-db-korea/actions/runs/52109062609/artifacts/17975528755"
+  },
+  "snapshot_note": "Compact archived decisions for 150 observations only. Raw API responses excluded; crosswalk is not updated or independently re-resolved.",
+  "taxonomy_disposition_counts": {
+    "dual_source_agreement": 55,
+    "not_applicable": 66,
+    "manual_review_required": 22
+  },
+  "rows": [
+    {
+      "source_name": "Acheta domesticus",
+      "source_rank": "species",
+      "query": "Acheta domesticus",
+      "accepted_name": "Acheta domesticus",
+      "accepted_gbif_key": 1718308,
+      "matched_gbif_key": 1718308,
+      "source_url": "https://www.gbif.org/species/1718308",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:26230087:01"
+        },
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:38988993:01"
+        },
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:37675545:01"
+        },
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:38066945:01"
+        },
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "PPR:PPR1057781:01"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Acheta domesticus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Acheta domesticus",
+        "accepted_col_xr_key": "96XX"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Acridae",
+      "source_rank": "family",
+      "query": "Acridae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:20"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Anax",
+      "source_rank": "genus",
+      "query": "Anax",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Competing exact same-rank name match",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:40809832:10"
+        }
+      ],
+      "col_xr": {
+        "status": "different_or_unresolved_backbone",
+        "params": {
+          "scientificName": "Anax",
+          "taxonRank": "GENUS",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Anax",
+        "accepted_col_xr_key": "VDK"
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Anguis fragilis",
+      "source_rank": "species",
+      "query": "Anguis fragilis",
+      "accepted_name": "Anguis fragilis",
+      "accepted_gbif_key": 2468095,
+      "matched_gbif_key": 2468095,
+      "source_url": "https://www.gbif.org/species/2468095",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "PPR:PPR1196264:02"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Anguis fragilis",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Anguis fragilis",
+        "accepted_col_xr_key": "672H4"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Anisolabididae",
+      "source_rank": "family",
+      "query": "Anisolabididae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:09"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Annona sp.",
+      "source_rank": "genus",
+      "query": "Annona",
+      "accepted_name": "Annona",
+      "accepted_gbif_key": 3155252,
+      "matched_gbif_key": 3155252,
+      "source_url": "https://www.gbif.org/species/3155252",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:22458235:01"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Annona",
+          "taxonRank": "GENUS",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Annona",
+        "accepted_col_xr_key": "C67SW"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Anolis sagrei",
+      "source_rank": "species",
+      "query": "Anolis sagrei",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Competing exact same-rank name match",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:31"
+        }
+      ],
+      "col_xr": {
+        "status": "different_or_unresolved_backbone",
+        "params": {
+          "scientificName": "Anolis sagrei",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Anolis sagrei",
+        "accepted_col_xr_key": "5V5QJ"
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Anthrenus sp. KY KLB-2011",
+      "source_rank": "genus",
+      "query": "Anthrenus sp. KY KLB-2011",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Invalid source name or rank",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:40809832:09"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Anthrenus sp. KY KLB-2011",
+          "taxonRank": "GENUS",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Aphididae",
+      "source_rank": "family",
+      "query": "Aphididae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:10"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Apidae",
+      "source_rank": "family",
+      "query": "Apidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:14"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Apis mellifera",
+      "source_rank": "species",
+      "query": "Apis mellifera",
+      "accepted_name": "Apis mellifera",
+      "accepted_gbif_key": 1341976,
+      "matched_gbif_key": 1341976,
+      "source_url": "https://www.gbif.org/species/1341976",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:05"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Apis mellifera",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Apis mellifera",
+        "accepted_col_xr_key": "FN46"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Apodemus sylvaticus",
+      "source_rank": "species",
+      "query": "Apodemus sylvaticus",
+      "accepted_name": "Apodemus sylvaticus",
+      "accepted_gbif_key": 2437760,
+      "matched_gbif_key": 2437760,
+      "source_url": "https://www.gbif.org/species/2437760",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "PPR:PPR1196264:05"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Apodemus sylvaticus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Araneidae",
+      "source_rank": "family",
+      "query": "Araneidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:01"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Blattidae",
+      "source_rank": "family",
+      "query": "Blattidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:02"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Blissidae",
+      "source_rank": "family",
+      "query": "Blissidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:11"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Brachymyrmex cordemoyi",
+      "source_rank": "species",
+      "query": "Brachymyrmex cordemoyi",
+      "accepted_name": "Brachymyrmex cordemoyi",
+      "accepted_gbif_key": 1317317,
+      "matched_gbif_key": 1317317,
+      "source_url": "https://www.gbif.org/species/1317317",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:02"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Brachymyrmex cordemoyi",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Brachymyrmex cordemoyi",
+        "accepted_col_xr_key": "MXQX"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Bufo crucifer",
+      "source_rank": "species",
+      "query": "Bufo crucifer",
+      "accepted_name": "Rhinella crucifer",
+      "accepted_gbif_key": 5216853,
+      "matched_gbif_key": 5216854,
+      "source_url": "https://www.gbif.org/species/5216853",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_synonym",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:11241971:08"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Bufo crucifer",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Rhinella crucifer",
+        "accepted_col_xr_key": "4S7MV"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Bufo sp.",
+      "source_rank": "genus",
+      "query": "Bufo",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Competing exact same-rank name match",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:11241971:02"
+        }
+      ],
+      "col_xr": {
+        "status": "different_or_unresolved_backbone",
+        "params": {
+          "scientificName": "Bufo",
+          "taxonRank": "GENUS",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Bufo",
+        "accepted_col_xr_key": "62GTW"
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Capsicum annuum",
+      "source_rank": "species",
+      "query": "Capsicum annuum",
+      "accepted_name": "Capsicum annuum",
+      "accepted_gbif_key": 2932944,
+      "matched_gbif_key": 2932944,
+      "source_url": "https://www.gbif.org/species/2932944",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:31940380:03"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Capsicum annuum",
+          "taxonRank": "SPECIES",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Capsicum annuum",
+        "accepted_col_xr_key": "QT4R"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Chironomus salinarius",
+      "source_rank": "species",
+      "query": "Chironomus salinarius",
+      "accepted_name": "Chironomus salinarius",
+      "accepted_gbif_key": 1448186,
+      "matched_gbif_key": 1448186,
+      "source_url": "https://www.gbif.org/species/1448186",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:33047508:04"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Chironomus salinarius",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Chironomus salinarius",
+        "accepted_col_xr_key": "5Y75W"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Chrysobalanus sp.",
+      "source_rank": "genus",
+      "query": "Chrysobalanus",
+      "accepted_name": "Chrysobalanus",
+      "accepted_gbif_key": 8241761,
+      "matched_gbif_key": 8241761,
+      "source_url": "https://www.gbif.org/species/8241761",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:22458235:02"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Chrysobalanus",
+          "taxonRank": "GENUS",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Chrysobalanus",
+        "accepted_col_xr_key": "3PFB"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Chrysomelidae",
+      "source_rank": "family",
+      "query": "Chrysomelidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:03"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Cicadellidae",
+      "source_rank": "family",
+      "query": "Cicadellidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:13"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Clupea harengus",
+      "source_rank": "species",
+      "query": "Clupea harengus",
+      "accepted_name": "Clupea harengus",
+      "accepted_gbif_key": 8351946,
+      "matched_gbif_key": 8351946,
+      "source_url": "https://www.gbif.org/species/8351946",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:31940380:05"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Clupea harengus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Clupea harengus",
+        "accepted_col_xr_key": "WCQZ"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Coccinellidae",
+      "source_rank": "family",
+      "query": "Coccinellidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:04"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Coenagrion pulchellum",
+      "source_rank": "species",
+      "query": "Coenagrion pulchellum",
+      "accepted_name": "Coenagrion pulchellum",
+      "accepted_gbif_key": 1421980,
+      "matched_gbif_key": 1421980,
+      "source_url": "https://www.gbif.org/species/1421980",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:40809832:05"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Coenagrion pulchellum",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Coenagrion pulchellum",
+        "accepted_col_xr_key": "WTXZ"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Cucumis sativus",
+      "source_rank": "species",
+      "query": "Cucumis sativus",
+      "accepted_name": "Cucumis sativus",
+      "accepted_gbif_key": 2874569,
+      "matched_gbif_key": 2874569,
+      "source_url": "https://www.gbif.org/species/2874569",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:31940380:02"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Cucumis sativus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Cucumis sativus",
+        "accepted_col_xr_key": "6BPNL"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Curculionidae",
+      "source_rank": "family",
+      "query": "Curculionidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:05"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Cydnidae",
+      "source_rank": "family",
+      "query": "Cydnidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:12"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Dactyloidae",
+      "source_rank": "family",
+      "query": "Dactyloidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:25"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Danio rerio",
+      "source_rank": "species",
+      "query": "Danio rerio",
+      "accepted_name": "Danio rerio",
+      "accepted_gbif_key": 9797255,
+      "matched_gbif_key": 9797255,
+      "source_url": "https://www.gbif.org/species/9797255",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:33674397:01"
+        },
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:33674397:02"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Danio rerio",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Danio rerio",
+        "accepted_col_xr_key": "3443J"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Desmondium scorpiurus",
+      "source_rank": "species",
+      "query": "Desmondium scorpiurus",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Match not exact, confident, rank-specific and kingdom-consistent",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:11"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Desmondium scorpiurus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Diadema africanum",
+      "source_rank": "species",
+      "query": "Diadema africanum",
+      "accepted_name": "Diadema africanum",
+      "accepted_gbif_key": 7453514,
+      "matched_gbif_key": 7453514,
+      "source_url": "https://www.gbif.org/species/7453514",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:31442294:01"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Diadema africanum",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Diadema africanum",
+        "accepted_col_xr_key": "3584Z"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Diptera",
+      "source_rank": "order",
+      "query": "Diptera",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:27"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Elateridae",
+      "source_rank": "family",
+      "query": "Elateridae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:06"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Enochrus testaceus",
+      "source_rank": "species",
+      "query": "Enochrus testaceus",
+      "accepted_name": "Enochrus testaceus",
+      "accepted_gbif_key": 4433939,
+      "matched_gbif_key": 4433939,
+      "source_url": "https://www.gbif.org/species/4433939",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:40809832:02"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Enochrus testaceus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Enochrus testaceus",
+        "accepted_col_xr_key": "39WB5"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Esox lucius",
+      "source_rank": "species",
+      "query": "Esox lucius",
+      "accepted_name": "Esox lucius",
+      "accepted_gbif_key": 2346633,
+      "matched_gbif_key": 2346633,
+      "source_url": "https://www.gbif.org/species/2346633",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:33047508:01"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Esox lucius",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Esox lucius",
+        "accepted_col_xr_key": "3BHYH"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Exochomus laeviusculus",
+      "source_rank": "species",
+      "query": "Exochomus laeviusculus",
+      "accepted_name": "Exochomus laeviusculus",
+      "accepted_gbif_key": 8420672,
+      "matched_gbif_key": 8420672,
+      "source_url": "https://www.gbif.org/species/8420672",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:06"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Exochomus laeviusculus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Exochomus laeviusculus",
+        "accepted_col_xr_key": "PFY3L"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Ficus sp.",
+      "source_rank": "genus",
+      "query": "Ficus",
+      "accepted_name": "Ficus",
+      "accepted_gbif_key": 2984588,
+      "matched_gbif_key": 2984588,
+      "source_url": "https://www.gbif.org/species/2984588",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:12"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Ficus",
+          "taxonRank": "GENUS",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Ficus",
+        "accepted_col_xr_key": "4JYX"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Fimbristylis cymosa",
+      "source_rank": "species",
+      "query": "Fimbristylis cymosa",
+      "accepted_name": "Fimbristylis cymosa",
+      "accepted_gbif_key": 2709108,
+      "matched_gbif_key": 2709108,
+      "source_url": "https://www.gbif.org/species/2709108",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "AGR:IND606326415:02"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Fimbristylis cymosa",
+          "taxonRank": "SPECIES",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Fimbristylis cymosa",
+        "accepted_col_xr_key": "6J49R"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Formicidae",
+      "source_rank": "family",
+      "query": "Formicidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:15"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Frankliniella schultzei",
+      "source_rank": "species",
+      "query": "Frankliniella schultzei",
+      "accepted_name": "Frankliniella schultzei",
+      "accepted_gbif_key": 1420680,
+      "matched_gbif_key": 1420680,
+      "source_url": "https://www.gbif.org/species/1420680",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:08"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Frankliniella schultzei",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Frankliniella schultzei",
+        "accepted_col_xr_key": "6JL74"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Galleria mellonella",
+      "source_rank": "species",
+      "query": "Galleria mellonella",
+      "accepted_name": "Galleria mellonella",
+      "accepted_gbif_key": 1876542,
+      "matched_gbif_key": 1876542,
+      "source_url": "https://www.gbif.org/species/1876542",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:35879521:01"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Galleria mellonella",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Galleria mellonella",
+        "accepted_col_xr_key": "3F6ST"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Gambusia spp.",
+      "source_rank": "genus",
+      "query": "Gambusia",
+      "accepted_name": "Gambusia",
+      "accepted_gbif_key": 2349552,
+      "matched_gbif_key": 2349552,
+      "source_url": "https://www.gbif.org/species/2349552",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:37214640:03"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Gambusia",
+          "taxonRank": "GENUS",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Gambusia",
+        "accepted_col_xr_key": "KV9VB"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Gammarus pulex",
+      "source_rank": "species",
+      "query": "Gammarus pulex",
+      "accepted_name": "Gammarus pulex",
+      "accepted_gbif_key": 2219853,
+      "matched_gbif_key": 2219853,
+      "source_url": "https://www.gbif.org/species/2219853",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:33047508:05"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Gammarus pulex",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Gastropoda",
+      "source_rank": "class",
+      "query": "Gastropoda",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:26"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Geophilidae",
+      "source_rank": "family",
+      "query": "Geophilidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:24"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Gryllidae",
+      "source_rank": "family",
+      "query": "Gryllidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:19"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Gryllus assimilis",
+      "source_rank": "species",
+      "query": "Gryllus assimilis",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Competing exact same-rank name match",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:38066945:02"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Gryllus assimilis",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Heliotropium polyphyllum",
+      "source_rank": "species",
+      "query": "Heliotropium polyphyllum",
+      "accepted_name": "Euploca polyphylla",
+      "accepted_gbif_key": 7477922,
+      "matched_gbif_key": 2925779,
+      "source_url": "https://www.gbif.org/species/7477922",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_synonym",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "AGR:IND606326415:01"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Heliotropium polyphyllum",
+          "taxonRank": "SPECIES",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Euploca polyphylla",
+        "accepted_col_xr_key": "6HD6B"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Hemidactylus frenatus",
+      "source_rank": "species",
+      "query": "Hemidactylus frenatus",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Competing exact same-rank name match",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:07"
+        }
+      ],
+      "col_xr": {
+        "status": "different_or_unresolved_backbone",
+        "params": {
+          "scientificName": "Hemidactylus frenatus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Hemidactylus frenatus",
+        "accepted_col_xr_key": "6LQ37"
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Hemidactylus mabouia",
+      "source_rank": "species",
+      "query": "Hemidactylus mabouia",
+      "accepted_name": "Hemidactylus mabouia",
+      "accepted_gbif_key": 5959942,
+      "matched_gbif_key": 5959942,
+      "source_url": "https://www.gbif.org/species/5959942",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:11241971:07"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Hemidactylus mabouia",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Hermetia illucens",
+      "source_rank": "species",
+      "query": "Hermetia illucens",
+      "accepted_name": "Hermetia illucens",
+      "accepted_gbif_key": 1577153,
+      "matched_gbif_key": 1577153,
+      "source_url": "https://www.gbif.org/species/1577153",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:32392254:01"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Hermetia illucens",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Hermetia illucens",
+        "accepted_col_xr_key": "3KZZM"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Hesperiidae",
+      "source_rank": "family",
+      "query": "Hesperiidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:16"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Hydrilla verticillata",
+      "source_rank": "species",
+      "query": "Hydrilla verticillata",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Competing exact same-rank name match",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:24695109:01"
+        },
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:24695109:02"
+        }
+      ],
+      "col_xr": {
+        "status": "different_or_unresolved_backbone",
+        "params": {
+          "scientificName": "Hydrilla verticillata",
+          "taxonRank": "SPECIES",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Hydrilla verticillata",
+        "accepted_col_xr_key": "3N52R"
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Hyphydrus ovatus",
+      "source_rank": "species",
+      "query": "Hyphydrus ovatus",
+      "accepted_name": "Hyphydrus ovatus",
+      "accepted_gbif_key": 4469919,
+      "matched_gbif_key": 4469919,
+      "source_url": "https://www.gbif.org/species/4469919",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:40809832:01"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Hyphydrus ovatus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Hyphydrus ovatus",
+        "accepted_col_xr_key": "3NSSH"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Ilyocoris cimicoides",
+      "source_rank": "species",
+      "query": "Ilyocoris cimicoides",
+      "accepted_name": "Ilyocoris cimicoides",
+      "accepted_gbif_key": 4485505,
+      "matched_gbif_key": 4485505,
+      "source_url": "https://www.gbif.org/species/4485505",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:40809832:03"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Ilyocoris cimicoides",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Ilyocoris cimicoides",
+        "accepted_col_xr_key": "3PH9Z"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Ischnura elegans",
+      "source_rank": "species",
+      "query": "Ischnura elegans",
+      "accepted_name": "Ischnura elegans",
+      "accepted_gbif_key": 1423395,
+      "matched_gbif_key": 1423395,
+      "source_url": "https://www.gbif.org/species/1423395",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:40809832:06"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Ischnura elegans",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Ischnura elegans",
+        "accepted_col_xr_key": "6N9HG"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Isoptera",
+      "source_rank": "order",
+      "query": "Isoptera",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:28"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Lactuca sativa",
+      "source_rank": "species",
+      "query": "Lactuca sativa",
+      "accepted_name": "Lactuca sativa",
+      "accepted_gbif_key": 7403263,
+      "matched_gbif_key": 7403263,
+      "source_url": "https://www.gbif.org/species/7403263",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:31940380:01"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Lactuca sativa",
+          "taxonRank": "SPECIES",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Lactuca sativa",
+        "accepted_col_xr_key": "3RTC5"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Lemna valdiviana",
+      "source_rank": "species",
+      "query": "Lemna valdiviana",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Competing exact same-rank name match",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:16380936:01"
+        }
+      ],
+      "col_xr": {
+        "status": "different_or_unresolved_backbone",
+        "params": {
+          "scientificName": "Lemna valdiviana",
+          "taxonRank": "SPECIES",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Lemna valdiviana",
+        "accepted_col_xr_key": "3T4TD"
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Leptodactylus sp.",
+      "source_rank": "genus",
+      "query": "Leptodactylus",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Competing exact same-rank name match",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:11241971:05"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Leptodactylus",
+          "taxonRank": "GENUS",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Loligo opalescens",
+      "source_rank": "species",
+      "query": "Loligo opalescens",
+      "accepted_name": "Doryteuthis opalescens",
+      "accepted_gbif_key": 5855962,
+      "matched_gbif_key": 2290406,
+      "source_url": "https://www.gbif.org/species/5855962",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_synonym",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:31940380:07"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Loligo opalescens",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Doryteuthis opalescens",
+        "accepted_col_xr_key": "37FV5"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Mazuri Tortoise Diet",
+      "source_rank": "common_or_composite",
+      "query": "Mazuri Tortoise Diet",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:39286599:01"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Mazuri low-starch tortoise pellets",
+      "source_rank": "common_or_composite",
+      "query": "Mazuri low-starch tortoise pellets",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:41953772:02"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Microtus agrestis",
+      "source_rank": "species",
+      "query": "Microtus agrestis",
+      "accepted_name": "Microtus agrestis",
+      "accepted_gbif_key": 2438616,
+      "matched_gbif_key": 2438616,
+      "source_url": "https://www.gbif.org/species/2438616",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "PPR:PPR1196264:01"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Microtus agrestis",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Microtus agrestis",
+        "accepted_col_xr_key": "4398S"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Mus musculus",
+      "source_rank": "species",
+      "query": "Mus musculus",
+      "accepted_name": "Mus musculus",
+      "accepted_gbif_key": 7429082,
+      "matched_gbif_key": 7429082,
+      "source_url": "https://www.gbif.org/species/7429082",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:33047508:03"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Mus musculus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Mus musculus",
+        "accepted_col_xr_key": "44NK3"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Musa sp.",
+      "source_rank": "genus",
+      "query": "Musa",
+      "accepted_name": "Musa",
+      "accepted_gbif_key": 2760990,
+      "matched_gbif_key": 2760990,
+      "source_url": "https://www.gbif.org/species/2760990",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:14"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Musa",
+          "taxonRank": "GENUS",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Musa",
+        "accepted_col_xr_key": "8VZJC"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Musca domestica",
+      "source_rank": "species",
+      "query": "Musca domestica",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Competing exact same-rank name match",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:38066945:04"
+        }
+      ],
+      "col_xr": {
+        "status": "different_or_unresolved_backbone",
+        "params": {
+          "scientificName": "Musca domestica",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Musca domestica",
+        "accepted_col_xr_key": "88QC4"
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Myodes glareolus",
+      "source_rank": "species",
+      "query": "Myodes glareolus",
+      "accepted_name": "Myodes glareolus",
+      "accepted_gbif_key": 5706764,
+      "matched_gbif_key": 5706764,
+      "source_url": "https://www.gbif.org/species/5706764",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "PPR:PPR1196264:06"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Myodes glareolus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Myodes glareolus",
+        "accepted_col_xr_key": "454Q4"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Natrix natrix",
+      "source_rank": "species",
+      "query": "Natrix natrix",
+      "accepted_name": "Natrix natrix",
+      "accepted_gbif_key": 6161347,
+      "matched_gbif_key": 6161347,
+      "source_url": "https://www.gbif.org/species/6161347",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "PPR:PPR1196264:07"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Natrix natrix",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Natrix natrix",
+        "accepted_col_xr_key": "745RJ"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Nymphaea sp.",
+      "source_rank": "genus",
+      "query": "Nymphaea",
+      "accepted_name": "Nymphaea",
+      "accepted_gbif_key": 2882411,
+      "matched_gbif_key": 2882411,
+      "source_url": "https://www.gbif.org/species/2882411",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:22458235:03"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Nymphaea",
+          "taxonRank": "GENUS",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Nymphaea",
+        "accepted_col_xr_key": "63GBF"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Nymphalidae",
+      "source_rank": "family",
+      "query": "Nymphalidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:17"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Oncorhynchus mykiss",
+      "source_rank": "species",
+      "query": "Oncorhynchus mykiss",
+      "accepted_name": "Oncorhynchus mykiss",
+      "accepted_gbif_key": 5204019,
+      "matched_gbif_key": 5204019,
+      "source_url": "https://www.gbif.org/species/5204019",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:33047508:02"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Oncorhynchus mykiss",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Oncorhynchus mykiss",
+        "accepted_col_xr_key": "49JFF"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Orconectes rusticus",
+      "source_rank": "species",
+      "query": "Orconectes rusticus",
+      "accepted_name": "Faxonius rusticus",
+      "accepted_gbif_key": 8979506,
+      "matched_gbif_key": 2227081,
+      "source_url": "https://www.gbif.org/species/8979506",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_synonym",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:37214640:01"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Orconectes rusticus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Faxonius rusticus",
+        "accepted_col_xr_key": "7TVTB"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Palaemonetes paludosus",
+      "source_rank": "species",
+      "query": "Palaemonetes paludosus",
+      "accepted_name": "Palaemon paludosus",
+      "accepted_gbif_key": 9036073,
+      "matched_gbif_key": 2225427,
+      "source_url": "https://www.gbif.org/species/9036073",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_synonym",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:16380936:02"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Palaemonetes paludosus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Palaemon paludosus",
+        "accepted_col_xr_key": "9GR5K"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Paratrechina longicornis",
+      "source_rank": "species",
+      "query": "Paratrechina longicornis",
+      "accepted_name": "Paratrechina longicornis",
+      "accepted_gbif_key": 1325561,
+      "matched_gbif_key": 1325561,
+      "source_url": "https://www.gbif.org/species/1325561",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:01"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Paratrechina longicornis",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Paratrechina longicornis",
+        "accepted_col_xr_key": "4DGDP"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Pelophylax",
+      "source_rank": "genus",
+      "query": "Pelophylax",
+      "accepted_name": "Pelophylax",
+      "accepted_gbif_key": 2426629,
+      "matched_gbif_key": 2426629,
+      "source_url": "https://www.gbif.org/species/2426629",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:40809832:11"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Pelophylax",
+          "taxonRank": "GENUS",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Pelophylax",
+        "accepted_col_xr_key": "6KDF"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Penaeus spp.",
+      "source_rank": "genus",
+      "query": "Penaeus",
+      "accepted_name": "Penaeus",
+      "accepted_gbif_key": 2223152,
+      "matched_gbif_key": 2223152,
+      "source_url": "https://www.gbif.org/species/2223152",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:31940380:06"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Penaeus",
+          "taxonRank": "GENUS",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Penaeus",
+        "accepted_col_xr_key": "9XDNB"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Pheidole megacephala",
+      "source_rank": "species",
+      "query": "Pheidole megacephala",
+      "accepted_name": "Pheidole megacephala",
+      "accepted_gbif_key": 1322635,
+      "matched_gbif_key": 1322635,
+      "source_url": "https://www.gbif.org/species/1322635",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:04"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Pheidole megacephala",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Pheidole megacephalus",
+      "source_rank": "species",
+      "query": "Pheidole megacephalus",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Match not exact, confident, rank-specific and kingdom-consistent",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:29"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Pheidole megacephalus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Physalaemus cuvieri",
+      "source_rank": "species",
+      "query": "Physalaemus cuvieri",
+      "accepted_name": "Physalaemus cuvieri",
+      "accepted_gbif_key": 2423581,
+      "matched_gbif_key": 2423581,
+      "source_url": "https://www.gbif.org/species/2423581",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:11241971:06"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Physalaemus cuvieri",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Physalaemus cuvieri",
+        "accepted_col_xr_key": "4HF9B"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Pieridae",
+      "source_rank": "family",
+      "query": "Pieridae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:18"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Platorchestia platensis",
+      "source_rank": "species",
+      "query": "Platorchestia platensis",
+      "accepted_name": "Platorchestia platensis",
+      "accepted_gbif_key": 2218560,
+      "matched_gbif_key": 2218560,
+      "source_url": "https://www.gbif.org/species/2218560",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:30"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Platorchestia platensis",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Platorchestia platensis",
+        "accepted_col_xr_key": "4JNKC"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Poecilia sp.",
+      "source_rank": "genus",
+      "query": "Poecilia",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Match not exact, confident, rank-specific and kingdom-consistent",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:11241971:01"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Poecilia",
+          "taxonRank": "GENUS",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Polypremum procumbens",
+      "source_rank": "species",
+      "query": "Polypremum procumbens",
+      "accepted_name": "Polypremum procumbens",
+      "accepted_gbif_key": 5415472,
+      "matched_gbif_key": 5415472,
+      "source_url": "https://www.gbif.org/species/5415472",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "AGR:IND606326415:03"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Polypremum procumbens",
+          "taxonRank": "SPECIES",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Polypremum procumbens",
+        "accepted_col_xr_key": "6W6QN"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Porcellionidae",
+      "source_rank": "family",
+      "query": "Porcellionidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:23"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Ranatra linearis",
+      "source_rank": "species",
+      "query": "Ranatra linearis",
+      "accepted_name": "Ranatra linearis",
+      "accepted_gbif_key": 5152464,
+      "matched_gbif_key": 5152464,
+      "source_url": "https://www.gbif.org/species/5152464",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:40809832:04"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Ranatra linearis",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Ranatra linearis",
+        "accepted_col_xr_key": "6WQVR"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Rubus sp.",
+      "source_rank": "genus",
+      "query": "Rubus",
+      "accepted_name": "Rubus",
+      "accepted_gbif_key": 2988638,
+      "matched_gbif_key": 2988638,
+      "source_url": "https://www.gbif.org/species/2988638",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:13"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Rubus",
+          "taxonRank": "GENUS",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Rubus",
+        "accepted_col_xr_key": "643JJ"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Scarabaeidae",
+      "source_rank": "family",
+      "query": "Scarabaeidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:07"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Schinus terebinthifolius",
+      "source_rank": "species",
+      "query": "Schinus terebinthifolius",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Match not exact, confident, rank-specific and kingdom-consistent",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:15"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Schinus terebinthifolius",
+          "taxonRank": "SPECIES",
+          "kingdom": "Plantae",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Schistocerca gregaria",
+      "source_rank": "species",
+      "query": "Schistocerca gregaria",
+      "accepted_name": "Schistocerca gregaria",
+      "accepted_gbif_key": 1707320,
+      "matched_gbif_key": 1707320,
+      "source_url": "https://www.gbif.org/species/1707320",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:38066945:03"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Schistocerca gregaria",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Schistocerca gregaria",
+        "accepted_col_xr_key": "4V94G"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Scinax fuscovarius",
+      "source_rank": "species",
+      "query": "Scinax fuscovarius",
+      "accepted_name": "Scinax fuscovarius",
+      "accepted_gbif_key": 5217858,
+      "matched_gbif_key": 5217858,
+      "source_url": "https://www.gbif.org/species/5217858",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:11241971:03"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Scinax fuscovarius",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Scinax fuscovarius",
+        "accepted_col_xr_key": "4VJWS"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Scinax sp.",
+      "source_rank": "genus",
+      "query": "Scinax",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Competing exact same-rank name match",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:11241971:04"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Scinax",
+          "taxonRank": "GENUS",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Scolytidae",
+      "source_rank": "family",
+      "query": "Scolytidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:08"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Scomber scombrus",
+      "source_rank": "species",
+      "query": "Scomber scombrus",
+      "accepted_name": "Scomber scombrus",
+      "accepted_gbif_key": 2374149,
+      "matched_gbif_key": 2374149,
+      "source_url": "https://www.gbif.org/species/2374149",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:31940380:04"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Scomber scombrus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Scomber scombrus",
+        "accepted_col_xr_key": "79XKF"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Selaroides leptolepis",
+      "source_rank": "species",
+      "query": "Selaroides leptolepis",
+      "accepted_name": "Selaroides leptolepis",
+      "accepted_gbif_key": 2391226,
+      "matched_gbif_key": 2391226,
+      "source_url": "https://www.gbif.org/species/2391226",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:33926147:01"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Selaroides leptolepis",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Selaroides leptolepis",
+        "accepted_col_xr_key": "4WD5B"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Siren intermedia",
+      "source_rank": "species",
+      "query": "Siren intermedia",
+      "accepted_name": "Siren intermedia",
+      "accepted_gbif_key": 2432063,
+      "matched_gbif_key": 2432063,
+      "source_url": "https://www.gbif.org/species/2432063",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:37214640:02"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Siren intermedia",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Siren intermedia",
+        "accepted_col_xr_key": "4XR2J"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Solenopsis geminate",
+      "source_rank": "species",
+      "query": "Solenopsis geminate",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "unresolved",
+      "reason": "Match not exact, confident, rank-specific and kingdom-consistent",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:03"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Solenopsis geminate",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Sorex araneus",
+      "source_rank": "species",
+      "query": "Sorex araneus",
+      "accepted_name": "Sorex araneus",
+      "accepted_gbif_key": 8316400,
+      "matched_gbif_key": 8316400,
+      "source_url": "https://www.gbif.org/species/8316400",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "PPR:PPR1196264:04"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Sorex araneus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Sphaerechinus granularis",
+      "source_rank": "species",
+      "query": "Sphaerechinus granularis",
+      "accepted_name": "Sphaerechinus granularis",
+      "accepted_gbif_key": 2278896,
+      "matched_gbif_key": 2278896,
+      "source_url": "https://www.gbif.org/species/2278896",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:31442294:02"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Sphaerechinus granularis",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Sphaerechinus granularis",
+        "accepted_col_xr_key": "4YLFD"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Sympecma fusca",
+      "source_rank": "species",
+      "query": "Sympecma fusca",
+      "accepted_name": "Sympecma fusca",
+      "accepted_gbif_key": 1424207,
+      "matched_gbif_key": 1424207,
+      "source_url": "https://www.gbif.org/species/1424207",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:40809832:07"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Sympecma fusca",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Sympecma fusca",
+        "accepted_col_xr_key": "53P4K"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Sympetrum striolatum",
+      "source_rank": "species",
+      "query": "Sympetrum striolatum",
+      "accepted_name": "Sympetrum striolatum",
+      "accepted_gbif_key": 1428345,
+      "matched_gbif_key": 1428345,
+      "source_url": "https://www.gbif.org/species/1428345",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:40809832:08"
+        }
+      ],
+      "col_xr": {
+        "status": "needs_manual_review",
+        "params": {
+          "scientificName": "Sympetrum striolatum",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": null,
+        "accepted_col_xr_key": null
+      },
+      "taxonomy_disposition": "manual_review_required"
+    },
+    {
+      "source_name": "Talitridae",
+      "source_rank": "family",
+      "query": "Talitridae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:22"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Thripidae",
+      "source_rank": "family",
+      "query": "Thripidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "AGR:IND605752255:21"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Unidentified Aeshnidae",
+      "source_rank": "family",
+      "query": "Unidentified Aeshnidae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:40809832:12"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Unidentified Fabaceae",
+      "source_rank": "family",
+      "query": "Unidentified Fabaceae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:10"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Unidentified Solanaceae",
+      "source_rank": "family",
+      "query": "Unidentified Solanaceae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "higher_rank_not_resolved",
+      "reason": "Source rank retained; resolver does not promote higher-rank labels",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:42420376:09"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "Vipera berus",
+      "source_rank": "species",
+      "query": "Vipera berus",
+      "accepted_name": "Vipera berus",
+      "accepted_gbif_key": 5960862,
+      "matched_gbif_key": 5960862,
+      "source_url": "https://www.gbif.org/species/5960862",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "PPR:PPR1196264:08"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Vipera berus",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Vipera berus",
+        "accepted_col_xr_key": "5BJ7Y"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "Zootoca vivipara",
+      "source_rank": "species",
+      "query": "Zootoca vivipara",
+      "accepted_name": "Zootoca vivipara",
+      "accepted_gbif_key": 9702100,
+      "matched_gbif_key": 9702100,
+      "source_url": "https://www.gbif.org/species/9702100",
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "exact_accepted",
+      "reason": "GBIF source identity only; source rank preserved, historical usage still requires context",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "PPR:PPR1196264:03"
+        }
+      ],
+      "col_xr": {
+        "status": "agrees_with_backbone",
+        "params": {
+          "scientificName": "Zootoca vivipara",
+          "taxonRank": "SPECIES",
+          "kingdom": "Animalia",
+          "checklistKey": "7ddf754f-d193-4cc9-b351-99906754a03b",
+          "strict": "true",
+          "verbose": "true"
+        },
+        "accepted_name": "Zootoca vivipara",
+        "accepted_col_xr_key": "5D7Q2"
+      },
+      "taxonomy_disposition": "dual_source_agreement"
+    },
+    {
+      "source_name": "animal based protein diet",
+      "source_rank": "common_or_composite",
+      "query": "animal based protein diet",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:37904841:02"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "aquatic decapods",
+      "source_rank": "common_or_composite",
+      "query": "aquatic decapods",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:42662227:02"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "aquatic insect larvae",
+      "source_rank": "common_or_composite",
+      "query": "aquatic insect larvae",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:42662227:03"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "banana leaves",
+      "source_rank": "common_or_composite",
+      "query": "banana leaves",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:33193160:01"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "carp",
+      "source_rank": "common_or_composite",
+      "query": "carp",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:42256873:02"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "catfish",
+      "source_rank": "common_or_composite",
+      "query": "catfish",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:42256873:01"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "cattle heart",
+      "source_rank": "common_or_composite",
+      "query": "cattle heart",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:26339550:01"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "cockroaches",
+      "source_rank": "common_or_composite",
+      "query": "cockroaches",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "PPR:PPR1057781:02"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "collard greens",
+      "source_rank": "common_or_composite",
+      "query": "collard greens",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:42787156:02"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "commercial marine carnivorous fish pellets",
+      "source_rank": "non_taxonomic",
+      "query": "commercial marine carnivorous fish pellets",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_priority_source_review_20261224.json",
+          "observation_id": "MED:33926147:02"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "commercial omnivore gel diets",
+      "source_rank": "common_or_composite",
+      "query": "commercial omnivore gel diets",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:42787156:09"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "commercial tortoise pellets",
+      "source_rank": "common_or_composite",
+      "query": "commercial tortoise pellets",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:42787156:08"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "crickets",
+      "source_rank": "common_or_composite",
+      "query": "crickets",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:32392254:02"
+        },
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:37693281:01"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "diced cucumber and watermelon mixture",
+      "source_rank": "common_or_composite",
+      "query": "diced cucumber and watermelon mixture",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:41953772:03"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "earthworm",
+      "source_rank": "common_or_composite",
+      "query": "earthworm",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:32390955:01"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "feces of self, conspecifics and four mammal donor species",
+      "source_rank": "common_or_composite",
+      "query": "feces of self, conspecifics and four mammal donor species",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:41953772:01"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "fermented rapeseed meal",
+      "source_rank": "common_or_composite",
+      "query": "fermented rapeseed meal",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:42510587:01"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "fish",
+      "source_rank": "common_or_composite",
+      "query": "fish",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:42662227:04"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "fish oil supplement",
+      "source_rank": "common_or_composite",
+      "query": "fish oil supplement",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261227.json",
+          "observation_id": "MED:10801396:01"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "fishmeal",
+      "source_rank": "common_or_composite",
+      "query": "fishmeal",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:42510587:02"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "freshwater snails",
+      "source_rank": "common_or_composite",
+      "query": "freshwater snails",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:42662227:01"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "kale",
+      "source_rank": "common_or_composite",
+      "query": "kale",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:42787156:05"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "mealworms",
+      "source_rank": "common_or_composite",
+      "query": "mealworms",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:37693281:02"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "mixed greens",
+      "source_rank": "common_or_composite",
+      "query": "mixed greens",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:39286599:02"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "mustard greens",
+      "source_rank": "common_or_composite",
+      "query": "mustard greens",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:42787156:04"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "native grasses and weeds",
+      "source_rank": "common_or_composite",
+      "query": "native grasses and weeds",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:42787156:01"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "non-citrus fruits",
+      "source_rank": "common_or_composite",
+      "query": "non-citrus fruits",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:42787156:10"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "red and green leaf lettuce",
+      "source_rank": "common_or_composite",
+      "query": "red and green leaf lettuce",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:42787156:06"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "red wriggler worms",
+      "source_rank": "common_or_composite",
+      "query": "red wriggler worms",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:39286599:03"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "romaine",
+      "source_rank": "common_or_composite",
+      "query": "romaine",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:42787156:07"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "soybean meal based protein diet",
+      "source_rank": "common_or_composite",
+      "query": "soybean meal based protein diet",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:37904841:01"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "terrestrial invertebrates",
+      "source_rank": "common_or_composite",
+      "query": "terrestrial invertebrates",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "reptile_publication_review_20261225.json",
+          "observation_id": "MED:42662227:05"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    },
+    {
+      "source_name": "turnip greens",
+      "source_rank": "common_or_composite",
+      "query": "turnip greens",
+      "accepted_name": null,
+      "accepted_gbif_key": null,
+      "matched_gbif_key": null,
+      "source_url": null,
+      "public_eligible": false,
+      "feeding_verdict": null,
+      "status": "non_taxonomic_or_common_name",
+      "reason": "No taxon inferred",
+      "observations": [
+        {
+          "batch": "terrestrial_tortoise_source_review_20261224.json",
+          "observation_id": "MED:42787156:03"
+        }
+      ],
+      "col_xr": {
+        "status": "not_applicable"
+      },
+      "taxonomy_disposition": "not_applicable"
+    }
+  ]
+}

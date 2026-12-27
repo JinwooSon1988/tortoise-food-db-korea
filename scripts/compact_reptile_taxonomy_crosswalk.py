@@ -13,6 +13,7 @@ def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 
 ARTIFACT_PROFILES = {
     RAW_SHA256: (RUN_ID, ARTIFACT_ID, 56),
+    "df07d195921d5772bfdc43f82d013401d17221f53c4005eb4f5991b2035127aa": (52109062609, 17975528755, 150),
     "e96a0bd5b8200f55c1337997a6f9cafcf3c38f5bd8092e649834048bba82641e": (51779112159, 17846466008, 97),
 }
 def compact(raw, inputs):

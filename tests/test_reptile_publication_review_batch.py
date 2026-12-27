@@ -203,4 +203,84 @@ class Dec27BatchTest(unittest.TestCase):
                 self.assertEqual(expected[k],(row["source_name"],row["source_rank"]))
         self.assertEqual(seen,set(expected))
 
+
+class Dec27Batch2Test(unittest.TestCase):
+    def setUp(self):
+        self.prior=ROOT/"reptile_remaining_publication_worklist_20261227.json"
+        self.path=ROOT/"reptile_publication_review_20261227_batch2.json"
+        self.batch=read(self.path)
+
+    def test_exact_partition_and_research_safety(self):
+        result=advance(self.prior,self.path)
+        self.assertEqual(result,read(ROOT/"reptile_remaining_publication_worklist_20261227_batch2.json"))
+        self.assertEqual((result["reviewed_pair_count"],result["pending_pair_count"],result["pending_publication_count"]),(210,375,267))
+        self.assertEqual(result["reviewed_pair_count"]+result["pending_pair_count"],585)
+        self.assertEqual(self.batch["unique_publication_count"],10)
+        self.assertEqual(self.batch["observation_count"],72)
+        self.assertEqual(Counter(r["review_level"] for r in self.batch["reviews"]),{"fulltext":10})
+        self.assertEqual(len(self.batch["followup_source_record_ids"]),4)
+        for o in self.batch["observations"]:
+            self.assertFalse(o["public_eligible"])
+            self.assertIsNone(o["feeding_verdict"])
+            self.assertIsNone(o["food_taxon_id"])
+
+    def test_source_rank_method_and_original_boundaries(self):
+        obs=self.batch["observations"]
+        self.assertEqual(sum(o.get("food_kingdom_as_reported")=="Plantae" for o in obs),25)
+        iran=[o for o in obs if o["source_record_id"]=="36744080"]
+        self.assertEqual(len(iran),30)
+        self.assertTrue(all(o["observation_type"]=="wild_fecal_remains" for o in iran))
+        self.assertEqual(next(o["source_metrics"] for o in iran if o["food_name_as_reported"]=="Poaceae"),{"frequency_of_occurrence_percent":56.4,"seed_count":315})
+        self.assertEqual(next(o["food_rank_as_reported"] for o in iran if o["food_name_as_reported"]=="Poaceae"),"family")
+        desert=[o for o in obs if o["source_record_id"]=="41788176" and o.get("food_kingdom_as_reported")=="Plantae"]
+        self.assertEqual({o["food_name_as_reported"] for o in desert},{"Dactyloctenium sp.","Heliotropium sp.","Euphorbia sp.","Aerva sp."})
+        self.assertTrue(all(o["food_rank_as_reported"]=="genus" for o in desert))
+        molecular=[o for o in obs if o["source_record_id"]=="37122773"]
+        self.assertEqual(len(molecular),12)
+        self.assertTrue(all(o["observation_type"]=="dna_detection_only" for o in molecular))
+        self.assertNotIn("Polylepis",{o["food_name_as_reported"] for o in obs})
+        self.assertNotIn("Asparagus horridus",{o["food_name_as_reported"] for o in obs})
+        grape=[o for o in obs if o["food_name_as_reported"]=="grapes"]
+        self.assertEqual(len(grape),1)
+        self.assertEqual(grape[0]["food_rank_as_reported"],"common_or_composite")
+        self.assertEqual(grape[0]["observation_type"],"controlled_diet_provision")
+
+    def test_archived_crosswalk_and_new_plant_kingdom_check(self):
+        from scripts.resolve_reptile_food_taxonomy import build
+        snap=read(ROOT/"reptile_food_taxonomy_snapshot_20261227.json")
+        self.assertEqual(snap["raw_artifact"]["artifact_id"],17975528755)
+        self.assertEqual(snap["raw_artifact"]["sha256"],"df07d195921d5772bfdc43f82d013401d17221f53c4005eb4f5991b2035127aa")
+        self.assertEqual(snap["taxonomy_disposition_counts"],{"dual_source_agreement":55,"manual_review_required":22,"not_applicable":66})
+        self.assertEqual(len(snap["rows"]),143)
+        expected={}
+        for name,sha in snap["inputs"].items():
+            p=ROOT/name
+            self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(),sha)
+            expected.update({(name,o["observation_id"]):(o["food_name_as_reported"],o["food_rank_as_reported"]) for o in read(p)["observations"]})
+        seen=set()
+        for row in snap["rows"]:
+            self.assertFalse(row["public_eligible"])
+            self.assertIsNone(row["feeding_verdict"])
+            self.assertNotIn("raw",row)
+            for o in row["observations"]:
+                k=(o["batch"],o["observation_id"])
+                self.assertNotIn(k,seen)
+                seen.add(k)
+                self.assertEqual(expected[k],(row["source_name"],row["source_rank"]))
+        self.assertEqual(seen,set(expected))
+        self.assertEqual(len(seen),150)
+        calls=[]
+        def empty(path,params):
+            calls.append((path,params))
+            return {}
+        paths=[ROOT/name for name in snap["inputs"]]+[self.path]
+        with tempfile.TemporaryDirectory() as d:
+            r=build(paths,Path(d)/"crosswalk.json",fetch=empty)
+            self.assertEqual(r["observation_count"],222)
+            self.assertFalse(r["public_eligible"])
+            names={o["food_name_as_reported"].removesuffix(" sp.") for o in self.batch["observations"] if o.get("food_kingdom_as_reported")=="Plantae" and o["food_rank_as_reported"] in {"species","genus"}}
+            for name in names:
+                self.assertTrue(any(p and p.get("kingdom")=="Plantae" and name in (p.get("name"),p.get("scientificName")) for _,p in calls),name)
+            self.assertTrue(all(not row["public_eligible"] and row["feeding_verdict"] is None for row in r["rows"]))
+
 if __name__=="__main__":unittest.main()
