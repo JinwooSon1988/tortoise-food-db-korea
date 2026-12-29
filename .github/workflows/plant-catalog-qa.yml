@@ -17,6 +17,7 @@ on:
       - 'data/feeding_pending_site_v1.json'
       - 'all-plants/index.html'
       - 'taxon/index.html'
+      - 'tests/test_taxon_evidence_counts.cjs'
       - 'taxonomy-home-search.js'
       - 'index.html'
       - 'en/index.html'
@@ -45,6 +46,7 @@ on:
       - 'data/feeding_pending_site_v1.json'
       - 'all-plants/index.html'
       - 'taxon/index.html'
+      - 'tests/test_taxon_evidence_counts.cjs'
       - 'taxonomy-home-search.js'
       - 'index.html'
       - 'en/index.html'
@@ -80,5 +82,7 @@ jobs:
         run: python scripts/qa_plant_catalog_v1.py
       - name: Verify direct-table source provenance, taxonomy and publication exclusions
         run: python tests/test_direct_table_catalog_intake.py
+      - name: Verify bilingual detail evidence counts and safety wording
+        run: node tests/test_taxon_evidence_counts.cjs
       - name: Verify evidence coverage counters against all catalog species
         run: python scripts/check_evidence_coverage.py
