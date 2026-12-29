@@ -1,0 +1,38 @@
+{
+  "reviewed_at": "2026-12-29",
+  "scope": "Follow-up on original-text Aride publication holds; no promotion or grade change.",
+  "findings": [
+    {
+      "scientific": "Pisonia grandis",
+      "status": "hold_for_legacy_key",
+      "notes": "Kew accepts Pisonia grandis R.Br.; Catalogue of Life accepts Ceodes grandis (R.Br.) D.Q.Lu and lists Pisonia grandis R.Br. as original name. GBIF separately lists Pisonia grandis Vieill. ex Guillaumin as a synonym of Ceodes artensis. Pl@ntNet links legacy GBIF 3086265 but the official legacy key endpoint could not be accessed. Aride KBA describes Pisonia grandis in local woodland; this is geographical corroboration, not additional feeding evidence.",
+      "references": [
+        "https://powo.science.kew.org/taxon/604995-1",
+        "https://www.gbif.org/taxon/7TKDL",
+        "https://www.gbif.org/taxon/7TKD5",
+        "https://identify.plantnet.org/reunion/species/Pisonia%20grandis%20R.Br./data",
+        "https://www.keybiodiversityareas.org/en/site/factsheet/6781",
+        "https://www.gbif.org/species/3086265"
+      ]
+    },
+    {
+      "scientific": "Euphorbia pyrifolia",
+      "status": "hold_for_legacy_key",
+      "notes": "Kew accepts Euphorbia pyrifolia Lam. and confirms Seychelles occurrence. Pl@ntNet links legacy GBIF 3065164; the official GBIF legacy key and API endpoints remained inaccessible. No promotion.",
+      "references": [
+        "https://powo.science.kew.org/taxon/347976-1",
+        "https://identify.plantnet.org/reunion/species/Euphorbia%20pyrifolia%20Lam./data",
+        "https://www.gbif.org/species/3065164"
+      ]
+    },
+    {
+      "scientific": "Terminalia cattappa",
+      "status": "hold_for_source_name_resolution",
+      "notes": "Source spelling remains unresolved; broader Seychelles locality references for Terminalia catappa are not confirmation of the specific source identity. Supplementary Table S4 not obtained.",
+      "references": [
+        "https://doi.org/10.1111/rec.70342",
+        "https://powo.science.kew.org/taxon/171034-1"
+      ]
+    }
+  ]
+}

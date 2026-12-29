@@ -58,3 +58,55 @@ stat(s,'원문 확인','1건');
 assert.ok(s.includes('근거 기록 3건 자세히 보기'));
 assert.ok(s.includes('급여 안전성 미확정'));
 console.log('PASS: English singular/plural, Korean, same-source records, community exclusion, review-only, zero-record and safety wording');
+
+ // Real catalog regression: every linked nutrition/toxicity record must appear in
+ // its dedicated visible section, and non-observation-only evidence must not be
+ // presented as if no source existed.
+const catalogDir=path.join(__dirname,'..','data','plant-catalog');
+const catalog=fs.readdirSync(catalogDir).filter(f=>/^taxa-\d{2}\.json$/.test(f)).flatMap(f=>JSON.parse(fs.readFileSync(path.join(catalogDir,f),'utf8')).records);
+const observations=['wild_feeding_observation','captive_feeding_record','community_report','video_observation'];
+const real=catalog.filter(r=>r.feeding_evidence.some(e=>e.type==='nutrition'||e.type==='toxicity'||e.nutrition||e.toxicity));
+assert.ok(real.length>=5,'known nutrition and risk records present');
+for(const lang of ['en','ko']){
+ for(const r of real){
+  const markup=render(lang,r.feeding_evidence);
+  const nut=markup.match(/<section class="panel" id="nutrition"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(nut,r.scientific+' nutrition section');
+  const nutrients=r.feeding_evidence.filter(x=>x.nutrition);
+  if(nutrients.length){
+   assert.ok(!nut.includes('nutrition-missing'),r.scientific+' falsely shown as missing');
+   assert.equal((nut.match(/class="data-record"/g)||[]).length,nutrients.length);
+   for(const e of nutrients){
+    for(const v of Object.values(e.nutrition.values||{}))assert.ok(nut.includes('<dd>'+v+'</dd>'),r.scientific+' missing value '+v);
+    assert.ok(nut.includes(e.nutrition.part[lang]),r.scientific+' missing analytical part');
+    assert.ok(nut.includes(e.locator.replaceAll('&','&amp;').replaceAll("'",'&#39;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;')),r.scientific+' missing source locator');
+   }
+  }else assert.ok(nut.includes('nutrition-missing'));
+  const toxic=r.feeding_evidence.filter(x=>x.toxicity);
+  if(toxic.length){
+   const risk=markup.match(/<section class="panel risk-notice"[\s\S]*?<\/section>/)?.[0];
+   assert.ok(risk,r.scientific+' missing risk display');
+   assert.ok(markup.indexOf('class="panel risk-notice"')<markup.indexOf('aria-labelledby="how-h"'),r.scientific+' risk must precede feeding panel');
+   for(const e of toxic){
+    assert.ok(risk.includes(e.url));
+    if(e.verification==='literature_lead_not_reverified')assert.ok(risk.includes(lang==='ko'?'원문 재확인 전':'original not rechecked'));
+    if(e.verification==='full_text_verified')assert.ok(risk.includes(lang==='ko'?'원문 확인':'Checked in the original'));
+   }
+  }
+ }
+ for(const r of catalog.filter(r=>r.feeding_evidence.length&&!r.feeding_evidence.some(e=>observations.includes(e.type)))){
+  const markup=render(lang,r.feeding_evidence);
+  const decision=markup.slice(markup.indexOf('class="decisionwhy"'),markup.indexOf('class="evidencelink"'));
+  assert.ok(decision.includes('class="decision-finding"'),r.scientific+' non-observation evidence not summarized');
+  assert.ok(!decision.includes('No feeding or other evidence is currently linked'));
+  assert.ok(!decision.includes('현재 연결된 섭식·급여 또는 기타 근거 자료가 없습니다'));
+ }
+}
+// A community report must be labeled as such in the top summary, not as verified research.
+s=render('en',[community]);
+assert.ok(s.slice(s.indexOf('class="decisionwhy"'),s.indexOf('class="evidencelink"')).includes('not verified research'));
+s=render('en',[wild]);
+assert.ok(s.includes('Original source checked and reviewed'));
+assert.ok(s.includes('No linked nutrient analysis'));
+assert.ok(!s.includes('class="panel risk-notice"'));
+console.log('PASS: real catalog nutrition, toxicity, research classification and bilingual summary.');
