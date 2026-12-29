@@ -1,20 +1,20 @@
 {
  "schema_version": "1.0",
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "scope": "Plant taxa confirmed in the GBIF Backbone Taxonomy. A taxon being valid is not feeding evidence; no entry has a feeding grade (feeding_safety_status unassessed = 급여 안전성 미확정).",
  "shard_rule": "taxon_key % 40",
- "count": 22794,
+ "count": 22796,
  "counts": {
-  "entries": 22794,
-  "with_feeding_evidence": 984,
-  "feeding_safety_unassessed": 22794,
+  "entries": 22796,
+  "with_feeding_evidence": 987,
+  "feeding_safety_unassessed": 22796,
   "with_safety_grade": 0,
   "with_english_name": 8405,
   "with_korean_name": 398,
   "evidence_by_type": {
    "captive_feeding_record": 88,
    "wild_diet_not_detected": 83,
-   "wild_feeding_observation": 1190,
+   "wild_feeding_observation": 1196,
    "offered_not_eaten": 28,
    "nutrition": 4,
    "community_report": 42,
@@ -27,21 +27,21 @@
    "full_text_auto_extracted": 17,
    "review_full_text_verified": 262,
    "literature_lead_not_reverified": 50,
-   "reviewed_source_record": 38,
+   "reviewed_source_record": 44,
    "guideline_full_text_verified": 12,
    "abstract_checked": 34,
    "full_text_named_not_extracted": 11,
    "community_report_unverified": 42,
    "video_observation_unverified": 2
   },
-  "evidence_studies": 110,
+  "evidence_studies": 111,
   "evidence_linked_by_name_resolution": {
    "gbif_synonym": 181,
    "orthographic_variant": 11
   },
   "research_status": {
-   "no_record_found": 21806,
-   "evidence_checked_in_full_text": 939,
+   "no_record_found": 21805,
+   "evidence_checked_in_full_text": 942,
    "evidence_auto_extracted": 5,
    "evidence_leads_only": 15,
    "reviewed_not_feeding_evidence": 4,
@@ -304,7 +304,7 @@
   },
   {
    "id": "reviewed-records",
-   "searched": "2026-12-28",
+   "searched": "2026-12-29",
    "summary": {
     "ko": "검토자가 원문을 읽고 승인한 기록입니다.",
     "en": "Records approved by a reviewer who read the original."
@@ -389,12 +389,12 @@
   {
    "file": "taxa-13.json",
    "count": 537,
-   "sha256": "1086f8f85dc4dbb51d0ba8be2677c79d69a276591af70608ed4bc8ed007bcf17"
+   "sha256": "d921c4d4b60678dfb0dbfd0d4869b5a156266c562e28184a02bc98db061d6748"
   },
   {
    "file": "taxa-14.json",
-   "count": 569,
-   "sha256": "b5b22bddf54112a55a66ee51d7ebf128e86a102d02c07bf79c6a4fef114a4e4f"
+   "count": 570,
+   "sha256": "b14e1cd8b27a8094295b2da37b79f18f89521961bde4ac2c6e8bf0b93958ab9d"
   },
   {
    "file": "taxa-15.json",
@@ -413,13 +413,13 @@
   },
   {
    "file": "taxa-18.json",
-   "count": 574,
-   "sha256": "fa41fb5f9fe75d391a30a692cda2e2ef530db54b04fea4ccc5c61b464755ab06"
+   "count": 575,
+   "sha256": "2e1328ae5add15a2858ce5982d55a09d825587fbbb163c4a02fe011cadc9ce88"
   },
   {
    "file": "taxa-19.json",
    "count": 553,
-   "sha256": "39b18ad72d97c5db67e1cf19e848e2bc3d597bf774cbf575710c22cc16e900ce"
+   "sha256": "386c8a6370e103a9d2a02692f73df9fd38d65f851a00503fc2fa255cf485a70f"
   },
   {
    "file": "taxa-20.json",
@@ -519,7 +519,7 @@
   {
    "file": "taxa-39.json",
    "count": 556,
-   "sha256": "451b7013279696778cc7337608401abb649017680a5539d7c024ca05e15409dc"
+   "sha256": "46e5ea061886ef6d8fe3db588cb4b687ff48a03f6a63564a08248f2023ac92ef"
   }
  ]
 }

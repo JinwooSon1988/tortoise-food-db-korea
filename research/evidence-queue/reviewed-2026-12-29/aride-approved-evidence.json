@@ -1,0 +1,246 @@
+{
+  "reviewed_at": "2026-12-29",
+  "base_commit": "792fbf5398c7fb341e5de3d465d4d6a49e3baeb9",
+  "source": {
+    "url": "https://doi.org/10.1111/rec.70342",
+    "full_text": "https://onlinelibrary.wiley.com/doi/full/10.1111/rec.70342",
+    "citation": "Ferreiro-Arias, I., García-Peña, S., Kaiser-Bunbury, C., & Vargas, P. (2026). Individual variability shapes interaction rewiring and fosters ecosystem restoration by reintroduced giant tortoises in the Seychelles. Restoration Ecology 34(4), e70342. DOI: 10.1111/rec.70342.",
+    "supplement_status": "Table S4 unavailable. Only explicitly named taxa in original Results admitted; no plant-specific observation method inferred from merged matrices."
+  },
+  "summary": "Six species-specific records consolidate seven process-level candidates into one record per study/species. Four process candidates held; broader cf./genus reports excluded.",
+  "approved": [
+    {
+      "scientific": "Morinda citrifolia",
+      "catalog_taxon_id": "gbif:5339879",
+      "source_candidate_ids": [
+        "aride2026:Morinda_citrifolia:detritivory",
+        "aride2026:Morinda_citrifolia:frugivory_seed_dispersal"
+      ],
+      "taxonomy": {
+        "basis": "exact pre-existing accepted catalog species with POWO cross-check",
+        "gbif": "https://www.gbif.org/species/5339879",
+        "col": null,
+        "powo": "https://powo.science.kew.org/taxon/756359-1"
+      },
+      "new_catalog_entry": false,
+      "locator": "Results: Tortoise–Plant Interactions (detritivory; frugivory seed dispersal); Methods: Individual-Based Networks; Figure 2",
+      "plant_part": {
+        "ko": "낙엽; 열매 섭식·종자 산포 관련 기록",
+        "en": "Fallen leaves; fruit/seed-dispersal interaction"
+      },
+      "finding": {
+        "ko": "낙엽 섭식과 열매·종자 산포 네트워크 양쪽에 기록됐습니다. 열매·종자 네트워크에서 연결 중심성이 높았으나 이는 섭취량이나 안전성을 뜻하지 않습니다. 이 식물의 직접 관찰과 분변 분석 결과는 본문에서 개별적으로 분리되지 않습니다. 단일 장소·계절의 섭식 생태 연구로 사육 환경의 적정 급여량·빈도·안전성을 확인하지 않았습니다.",
+        "en": "Reported in litter-feeding and fruit/seed-dispersal networks; high network centrality is not intake mass or safety. The main text does not separate focal observations from fecal evidence for this plant. This single-site seasonal study did not establish captive feeding amounts, frequency or safety."
+      },
+      "method": {
+        "ko": "세이셸 아리데섬에 재도입된 자유 생활 알다브라육지거북 10마리. 2019년 2~3월 34일간 187시간 관찰; 직접 관찰, 분변 식물 DNA 분석 및 분변 씨앗 회수 자료를 네트워크별로 결합했습니다.",
+        "en": "Ten free-ranging reintroduced Aldabra giant tortoises on Aride Island, Seychelles; 187 hours over 34 days in February–March 2019. Networks combine focal observations, fecal plant DNA, and recovered seeds as applicable."
+      },
+      "public_eligible": true,
+      "feeding_grade": null,
+      "reviewer": "ChatGPT (AI source review requested by repository owner, 2026-12-29)"
+    },
+    {
+      "scientific": "Artocarpus altilis",
+      "catalog_taxon_id": "gbif:2984573",
+      "source_candidate_ids": [
+        "aride2026:Artocarpus_altilis:detritivory"
+      ],
+      "taxonomy": {
+        "basis": "exact pre-existing accepted catalog species with POWO cross-check",
+        "gbif": "https://www.gbif.org/species/2984573",
+        "col": null,
+        "powo": "https://powo.science.kew.org/taxon/582598-1"
+      },
+      "new_catalog_entry": false,
+      "locator": "Results: Tortoise–Plant Interactions (detritivory); Methods: Individual-Based Networks; Figure 2",
+      "plant_part": {
+        "ko": "낙엽",
+        "en": "Fallen leaves"
+      },
+      "finding": {
+        "ko": "낙엽 섭식 네트워크에 기록됐습니다. 신선한 잎과 다른 부위의 안전성을 확인한 것은 아닙니다. 이 식물의 직접 관찰과 분변 분석 결과는 본문에서 개별적으로 분리되지 않습니다. 단일 장소·계절의 섭식 생태 연구로 사육 환경의 적정 급여량·빈도·안전성을 확인하지 않았습니다.",
+        "en": "Recorded in the litter-feeding network, not evidence of safety of fresh leaves or other parts. The main text does not separate focal observations from fecal evidence for this plant. This single-site seasonal study did not establish captive feeding amounts, frequency or safety."
+      },
+      "method": {
+        "ko": "세이셸 아리데섬에 재도입된 자유 생활 알다브라육지거북 10마리. 2019년 2~3월 34일간 187시간 관찰; 직접 관찰, 분변 식물 DNA 분석 및 분변 씨앗 회수 자료를 네트워크별로 결합했습니다.",
+        "en": "Ten free-ranging reintroduced Aldabra giant tortoises on Aride Island, Seychelles; 187 hours over 34 days in February–March 2019. Networks combine focal observations, fecal plant DNA, and recovered seeds as applicable."
+      },
+      "public_eligible": true,
+      "feeding_grade": null,
+      "reviewer": "ChatGPT (AI source review requested by repository owner, 2026-12-29)"
+    },
+    {
+      "scientific": "Ananas comosus",
+      "catalog_taxon_id": "gbif:5288819",
+      "source_candidate_ids": [
+        "aride2026:Ananas_comosus:frugivory_seed_dispersal"
+      ],
+      "taxonomy": {
+        "basis": "exact pre-existing accepted catalog species with POWO cross-check",
+        "gbif": "https://www.gbif.org/species/5288819",
+        "col": null,
+        "powo": "https://powo.science.kew.org/taxon/77172865-1"
+      },
+      "new_catalog_entry": false,
+      "locator": "Results: Tortoise–Plant Interactions (frugivory seed dispersal); Methods: Individual-Based Networks; Figure 2",
+      "plant_part": {
+        "ko": "열매 섭식·종자 산포 관련 기록(부위별 상세 미확인)",
+        "en": "Fruit/seed-dispersal interaction (specific evidence not separated)"
+      },
+      "finding": {
+        "ko": "열매 섭식·종자 산포 네트워크의 연결 정도가 낮은 식물로 보고됐습니다. 이 식물의 직접 관찰과 분변 분석 결과는 본문에서 개별적으로 분리되지 않습니다. 단일 장소·계절의 섭식 생태 연구로 사육 환경의 적정 급여량·빈도·안전성을 확인하지 않았습니다.",
+        "en": "Reported as a low-degree plant in the fruit/seed-dispersal network. The main text does not separate focal observations from fecal evidence for this plant. This single-site seasonal study did not establish captive feeding amounts, frequency or safety."
+      },
+      "method": {
+        "ko": "세이셸 아리데섬에 재도입된 자유 생활 알다브라육지거북 10마리. 2019년 2~3월 34일간 187시간 관찰; 직접 관찰, 분변 식물 DNA 분석 및 분변 씨앗 회수 자료를 네트워크별로 결합했습니다.",
+        "en": "Ten free-ranging reintroduced Aldabra giant tortoises on Aride Island, Seychelles; 187 hours over 34 days in February–March 2019. Networks combine focal observations, fecal plant DNA, and recovered seeds as applicable."
+      },
+      "public_eligible": true,
+      "feeding_grade": null,
+      "reviewer": "ChatGPT (AI source review requested by repository owner, 2026-12-29)"
+    },
+    {
+      "scientific": "Ficus benghalensis",
+      "catalog_taxon_id": "gbif:5361919",
+      "source_candidate_ids": [
+        "aride2026:Ficus_benghalensis:frugivory_seed_dispersal"
+      ],
+      "taxonomy": {
+        "basis": "exact pre-existing accepted catalog species with POWO cross-check",
+        "gbif": "https://www.gbif.org/species/5361919",
+        "col": null,
+        "powo": "https://powo.science.kew.org/taxon/852482-1"
+      },
+      "new_catalog_entry": false,
+      "locator": "Results: Tortoise–Plant Interactions (frugivory seed dispersal); Methods: Individual-Based Networks; Figure 2",
+      "plant_part": {
+        "ko": "열매 섭식·종자 산포 관련 기록(부위별 상세 미확인)",
+        "en": "Fruit/seed-dispersal interaction (specific evidence not separated)"
+      },
+      "finding": {
+        "ko": "열매 섭식·종자 산포 네트워크의 연결 정도가 낮은 식물로 보고됐습니다. 다른 부위에 관한 결과가 아닙니다. 이 식물의 직접 관찰과 분변 분석 결과는 본문에서 개별적으로 분리되지 않습니다. 단일 장소·계절의 섭식 생태 연구로 사육 환경의 적정 급여량·빈도·안전성을 확인하지 않았습니다.",
+        "en": "Reported as a low-degree plant in the fruit/seed-dispersal network, not evidence for other parts. The main text does not separate focal observations from fecal evidence for this plant. This single-site seasonal study did not establish captive feeding amounts, frequency or safety."
+      },
+      "method": {
+        "ko": "세이셸 아리데섬에 재도입된 자유 생활 알다브라육지거북 10마리. 2019년 2~3월 34일간 187시간 관찰; 직접 관찰, 분변 식물 DNA 분석 및 분변 씨앗 회수 자료를 네트워크별로 결합했습니다.",
+        "en": "Ten free-ranging reintroduced Aldabra giant tortoises on Aride Island, Seychelles; 187 hours over 34 days in February–March 2019. Networks combine focal observations, fecal plant DNA, and recovered seeds as applicable."
+      },
+      "public_eligible": true,
+      "feeding_grade": null,
+      "reviewer": "ChatGPT (AI source review requested by repository owner, 2026-12-29)"
+    },
+    {
+      "scientific": "Asystasia gangetica",
+      "catalog_taxon_id": "gbif:3173254",
+      "source_candidate_ids": [
+        "aride2026:Asystasia_gangetica:browsing_grazing"
+      ],
+      "taxonomy": {
+        "basis": "legacy numeric GBIF species link redirects to accepted COL-backed species page; independent POWO exact accepted name",
+        "gbif": "https://www.gbif.org/species/3173254",
+        "col": "https://www.gbif.org/taxon/J77Z",
+        "powo": "https://powo.science.kew.org/taxon/45742-1"
+      },
+      "new_catalog_entry": true,
+      "locator": "Results: Tortoise–Plant Interactions (browsing grazing); Methods: Individual-Based Networks; Figure 2",
+      "plant_part": {
+        "ko": "원문 결과에서 식물별 부위 미기재",
+        "en": "Plant-specific part not stated"
+      },
+      "finding": {
+        "ko": "살아 있는 식물을 먹는 섭식 네트워크에서 연결 정도가 높은 식물이며 상호작용 강도 지표가 가장 높았습니다. 이는 섭취량이나 안전성을 측정한 것이 아닙니다. 이 식물의 직접 관찰과 분변 분석 결과는 본문에서 개별적으로 분리되지 않습니다. 단일 장소·계절의 섭식 생태 연구로 사육 환경의 적정 급여량·빈도·안전성을 확인하지 않았습니다.",
+        "en": "Among higher-degree plants in the browsing/grazing network, with the highest interaction-strength metric. This is not intake mass or safety. The main text does not separate focal observations from fecal evidence for this plant. This single-site seasonal study did not establish captive feeding amounts, frequency or safety."
+      },
+      "method": {
+        "ko": "세이셸 아리데섬에 재도입된 자유 생활 알다브라육지거북 10마리. 2019년 2~3월 34일간 187시간 관찰; 직접 관찰, 분변 식물 DNA 분석 및 분변 씨앗 회수 자료를 네트워크별로 결합했습니다.",
+        "en": "Ten free-ranging reintroduced Aldabra giant tortoises on Aride Island, Seychelles; 187 hours over 34 days in February–March 2019. Networks combine focal observations, fecal plant DNA, and recovered seeds as applicable."
+      },
+      "public_eligible": true,
+      "feeding_grade": null,
+      "reviewer": "ChatGPT (AI source review requested by repository owner, 2026-12-29)"
+    },
+    {
+      "scientific": "Solanum pimpinellifolium",
+      "catalog_taxon_id": "gbif:2931738",
+      "source_candidate_ids": [
+        "aride2026:Solanum_pimpinellifolium:browsing_grazing"
+      ],
+      "taxonomy": {
+        "basis": "legacy numeric GBIF species link redirects to accepted COL-backed species page; independent POWO exact accepted name",
+        "gbif": "https://www.gbif.org/species/2931738",
+        "col": "https://www.gbif.org/taxon/4Y3RT",
+        "powo": "https://powo.science.kew.org/taxon/820511-1"
+      },
+      "new_catalog_entry": true,
+      "locator": "Results: Tortoise–Plant Interactions (browsing grazing); Methods: Individual-Based Networks; Figure 2",
+      "plant_part": {
+        "ko": "원문 결과에서 식물별 부위 미기재",
+        "en": "Plant-specific part not stated"
+      },
+      "finding": {
+        "ko": "살아 있는 식물을 먹는 섭식 네트워크에서 연결 정도가 높은 식물 중 하나입니다. 열매와 잎 등 먹은 부위가 불명확하여 어느 부위도 급여 권장할 수 없습니다. 이 식물의 직접 관찰과 분변 분석 결과는 본문에서 개별적으로 분리되지 않습니다. 단일 장소·계절의 섭식 생태 연구로 사육 환경의 적정 급여량·빈도·안전성을 확인하지 않았습니다.",
+        "en": "Among higher-degree plants in the browsing/grazing network. The plant-specific part is not established, so neither fruit nor leaves can be recommended. The main text does not separate focal observations from fecal evidence for this plant. This single-site seasonal study did not establish captive feeding amounts, frequency or safety."
+      },
+      "method": {
+        "ko": "세이셸 아리데섬에 재도입된 자유 생활 알다브라육지거북 10마리. 2019년 2~3월 34일간 187시간 관찰; 직접 관찰, 분변 식물 DNA 분석 및 분변 씨앗 회수 자료를 네트워크별로 결합했습니다.",
+        "en": "Ten free-ranging reintroduced Aldabra giant tortoises on Aride Island, Seychelles; 187 hours over 34 days in February–March 2019. Networks combine focal observations, fecal plant DNA, and recovered seeds as applicable."
+      },
+      "public_eligible": true,
+      "feeding_grade": null,
+      "reviewer": "ChatGPT (AI source review requested by repository owner, 2026-12-29)"
+    }
+  ],
+  "held": [
+    {
+      "candidate_id": "aride2026:Pisonia_grandis:detritivory",
+      "reported_name": "Pisonia grandis",
+      "public_eligible": false,
+      "reason": "Kew accepts Pisonia grandis; COL accepts Ceodes grandis; legacy GBIF accepted key not freshly confirmed.",
+      "references": [
+        "https://powo.science.kew.org/taxon/604995-1",
+        "https://www.gbif.org/taxon/7TKDL"
+      ]
+    },
+    {
+      "candidate_id": "aride2026:Terminalia_cattappa:detritivory",
+      "reported_name": "Terminalia cattappa",
+      "public_eligible": false,
+      "reason": "Source spells double t; accepted Terminalia catappa cannot be substituted before confirming source identity.",
+      "references": [
+        "https://www.gbif.org/taxon/55G3X",
+        "https://powo.science.kew.org/taxon/171034-1"
+      ]
+    },
+    {
+      "candidate_id": "aride2026:Euphorbia_pyrifolia:detritivory",
+      "reported_name": "Euphorbia pyrifolia",
+      "public_eligible": false,
+      "reason": "Kew accepts Euphorbia pyrifolia; PlantNet links 3065164; official legacy GBIF page inaccessible.",
+      "references": [
+        "https://powo.science.kew.org/taxon/347976-1",
+        "https://www.gbif.org/species/3065164"
+      ]
+    },
+    {
+      "candidate_id": "aride2026:Terminalia_cattappa:frugivory_seed_dispersal",
+      "reported_name": "Terminalia cattappa",
+      "public_eligible": false,
+      "reason": "Source spells double t; accepted Terminalia catappa cannot be substituted before confirming source identity.",
+      "references": [
+        "https://www.gbif.org/taxon/55G3X",
+        "https://powo.science.kew.org/taxon/171034-1"
+      ]
+    }
+  ],
+  "excluded_unranked": [
+    {
+      "reported_name": "Ficus cf. reflexa",
+      "reason": "Qualifier cf. in litter result; later text uses Ficus reflexa for seed network, not treated as an exact taxonomic match without supplemental identity check."
+    },
+    {
+      "reported_name": "Euphorbia spp.; Lolium spp.; Amaranthus sp.",
+      "reason": "Genus-only reports must not be promoted to individual species."
+    }
+  ]
+}
