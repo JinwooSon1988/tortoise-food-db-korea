@@ -3,19 +3,20 @@
  "generated": "2026-12-31",
  "scope": "Plant taxa confirmed in the GBIF Backbone Taxonomy. A taxon being valid is not feeding evidence; no entry has a feeding grade (feeding_safety_status unassessed = 급여 안전성 미확정).",
  "shard_rule": "taxon_key % 40",
- "count": 22796,
+ "count": 22824,
  "counts": {
-  "entries": 22796,
-  "with_feeding_evidence": 989,
-  "feeding_safety_unassessed": 22796,
+  "entries": 22824,
+  "with_feeding_evidence": 1018,
+  "feeding_safety_unassessed": 22824,
   "with_safety_grade": 0,
   "with_english_name": 8405,
   "with_korean_name": 398,
   "evidence_by_type": {
    "wild_diet_not_detected": 83,
-   "wild_feeding_observation": 1198,
+   "wild_feeding_observation": 1205,
    "offered_not_eaten": 28,
    "captive_feeding_record": 90,
+   "local_ecological_knowledge": 22,
    "community_report": 42,
    "husbandry_recommendation": 8,
    "nutrition": 4,
@@ -25,7 +26,7 @@
   "evidence_by_verification": {
    "full_text_verified": 979,
    "review_full_text_verified": 262,
-   "reviewed_source_record": 48,
+   "reviewed_source_record": 77,
    "full_text_auto_extracted": 17,
    "guideline_full_text_verified": 12,
    "abstract_checked": 34,
@@ -40,9 +41,10 @@
    "orthographic_variant": 11
   },
   "research_status": {
-   "no_record_found": 21803,
-   "evidence_checked_in_full_text": 944,
+   "no_record_found": 21802,
+   "evidence_checked_in_full_text": 951,
    "evidence_auto_extracted": 5,
+   "interview_report_in_full_text": 22,
    "community_reports_only": 25,
    "evidence_leads_only": 15,
    "reviewed_not_feeding_evidence": 4
@@ -317,13 +319,14 @@
   "evidence_leads_only": "only literature leads not yet rechecked in the original",
   "community_reports_only": "only keeper, community or video reports (a reference, not verified research)",
   "reviewed_not_feeding_evidence": "named in a tortoise paper that was read, but not as food (e.g. habitat or plant availability)",
-  "no_record_found": "no feeding record found in the searched corpus; this is not a safety or toxicity finding"
+  "no_record_found": "no feeding record found in the searched corpus; this is not a safety or toxicity finding",
+  "interview_report_in_full_text": "peer-reviewed local ecological knowledge interview report read in the original; not direct observation or verified consumption"
  },
  "shards": [
   {
    "file": "taxa-00.json",
-   "count": 559,
-   "sha256": "f11d47ca8eb06c6e94fdb2e22ade7204ce4b7cc64919eafbc240c192d12e6298"
+   "count": 560,
+   "sha256": "476aed705f47ff7d4514858b697114e175a9fc6e25d3b3b95c798c4d6e268ae2"
   },
   {
    "file": "taxa-01.json",
@@ -337,8 +340,8 @@
   },
   {
    "file": "taxa-03.json",
-   "count": 573,
-   "sha256": "9e895cf730472845365dea7df9c07ee154dd79243fa95719072862d52122e40b"
+   "count": 574,
+   "sha256": "e75d062f9bc1d599afa0fc4ea47c12eadfafab466a37a06bdab62fba9a8aa91b"
   },
   {
    "file": "taxa-04.json",
@@ -347,18 +350,18 @@
   },
   {
    "file": "taxa-05.json",
-   "count": 560,
-   "sha256": "5f30157f29a6035e50dd4069c5bce6d41271358b233dc013e7b024c0ec2bffd3"
+   "count": 561,
+   "sha256": "fb27ae8a26a7a064446eb4c18d2157be492ec5442eee1d6bc0fd566bdd3a6054"
   },
   {
    "file": "taxa-06.json",
-   "count": 530,
-   "sha256": "bf4d75da8add78282a881fb360ce3f6ea4d9b6db99462cfd03702db2d7d4d5b8"
+   "count": 531,
+   "sha256": "53d24537478091e981853cfc651e5515077662f982e22b5f6882b902d0304329"
   },
   {
    "file": "taxa-07.json",
-   "count": 552,
-   "sha256": "0c318bbc0397e33d177d942b65e0bab58b6507afa9cd147cea77c208c0f8989f"
+   "count": 553,
+   "sha256": "a9477b9bfceea36a6a53ade354ed03dbe12792f9a5b452582a7d9d5f0a3007d0"
   },
   {
    "file": "taxa-08.json",
@@ -392,33 +395,33 @@
   },
   {
    "file": "taxa-14.json",
-   "count": 570,
-   "sha256": "b14e1cd8b27a8094295b2da37b79f18f89521961bde4ac2c6e8bf0b93958ab9d"
+   "count": 573,
+   "sha256": "533fb07266ad6afc10df87981472dec279a1aa9ad1c32d543a5dcaa3b46e1ef1"
   },
   {
    "file": "taxa-15.json",
-   "count": 540,
-   "sha256": "2643c8d9e7009fc61e56326d40ce4340cf10fc16778938623e4cd414811f72eb"
+   "count": 541,
+   "sha256": "dee1da3c78fa634d8399d27c2490b12a973d04056557d4beba0642fae17240a7"
   },
   {
    "file": "taxa-16.json",
-   "count": 558,
-   "sha256": "feafd159f2c7cff1fdd8fd12663e7505cbf2f4f8c758622ad7c4b6955b098e0a"
+   "count": 561,
+   "sha256": "c747edc13b179bc8f6cf756bda0ad61e0bbe7532eaa161cea22ae35d12a619f1"
   },
   {
    "file": "taxa-17.json",
-   "count": 559,
-   "sha256": "40568a461605ea65462b5fdafcb2993c68e327a9018600fae6e449ed0e55f37c"
+   "count": 560,
+   "sha256": "eda0fc79e57b6c52fa9cfc82ee5fcf877642d5c2cb994564aa2ee08cd0c29aff"
   },
   {
    "file": "taxa-18.json",
-   "count": 575,
-   "sha256": "2e1328ae5add15a2858ce5982d55a09d825587fbbb163c4a02fe011cadc9ce88"
+   "count": 578,
+   "sha256": "6b08a82c837234ee8dee8aa20a2331a956f132c8fdf7828d5761c200f0991781"
   },
   {
    "file": "taxa-19.json",
-   "count": 553,
-   "sha256": "386c8a6370e103a9d2a02692f73df9fd38d65f851a00503fc2fa255cf485a70f"
+   "count": 555,
+   "sha256": "aabd45cbf15cb12f94d22def43224be9a922fab1d7ad179a150e423599cff768"
   },
   {
    "file": "taxa-20.json",
@@ -427,23 +430,23 @@
   },
   {
    "file": "taxa-21.json",
-   "count": 564,
-   "sha256": "6b6df6d6b28ba3ce85e522eadf8862a761cb5017a3a56c4ecd0a38994146d82e"
+   "count": 565,
+   "sha256": "2ceec2831520f5912d01fcb02e830e6c6803d2f198290112536be57022f25fdc"
   },
   {
    "file": "taxa-22.json",
-   "count": 566,
-   "sha256": "a51c8673bf2e597172190a246de57147ae020cce850c36a5501f0a00f14dc4b4"
+   "count": 567,
+   "sha256": "92acf87a7cb87c215617e14ca88f59d678c057daa416a8c14bc9fecdd00f4884"
   },
   {
    "file": "taxa-23.json",
-   "count": 569,
-   "sha256": "165f4303133992fb7177ac8f78fd6623b14966fe547765859ab4a6add6f019a3"
+   "count": 570,
+   "sha256": "8d769a749e16d3a872e89e00fe0a4485c004187d414994abf7304ec14e7198be"
   },
   {
    "file": "taxa-24.json",
-   "count": 577,
-   "sha256": "28b0f0a59ea6738d3826884729a3613067873966ddf40cbc90a4c5667efd37f4"
+   "count": 578,
+   "sha256": "00981e2c60e5daf179f0ee6e543552956148b5445843de1d7c9ca3b181d3e052"
   },
   {
    "file": "taxa-25.json",
@@ -452,13 +455,13 @@
   },
   {
    "file": "taxa-26.json",
-   "count": 598,
-   "sha256": "1776d45debcebf668374dc289d41645ba36ebad55eb4474aa7b8451e0a9a28e5"
+   "count": 599,
+   "sha256": "ab32d081806e527cc99c05902c694c0cbd5677700f46114f7d5d6c1418684629"
   },
   {
    "file": "taxa-27.json",
    "count": 561,
-   "sha256": "a3e0b8f6c0386eaf2b0f6849603b261cb7e89938c8a83262f156e1076d8d04c0"
+   "sha256": "0f7462877aae454718a81209892cd63139053443010d2dbde4a41dcc6d3e67e4"
   },
   {
    "file": "taxa-28.json",
@@ -492,13 +495,13 @@
   },
   {
    "file": "taxa-34.json",
-   "count": 572,
-   "sha256": "35ce227bcc0b4dd85f00cd63d7309525333d256c7ce7541ac753927da8044130"
+   "count": 573,
+   "sha256": "8899f318c8aba920f1154c01eb5c1af00472de15875eef4c6f64e52de89d7fa1"
   },
   {
    "file": "taxa-35.json",
-   "count": 595,
-   "sha256": "cbc34d6b344e4177f94b848128f32cc1db014eb3fc280cfdd6ad3eb0b1478a25"
+   "count": 596,
+   "sha256": "2124fb5b1f85b92acbd5dfe0223886ae12657cfb7d3204110e50dea0e6cf7e4c"
   },
   {
    "file": "taxa-36.json",
@@ -507,8 +510,8 @@
   },
   {
    "file": "taxa-37.json",
-   "count": 624,
-   "sha256": "24bfe39b66a3bcd2dfce614238686f5b5e086937ea64416e8bf75dbf5775c37c"
+   "count": 626,
+   "sha256": "4ffc20381cff8c0908a6a02978ee467362e115fe976a9987f647e3bdce67dcc9"
   },
   {
    "file": "taxa-38.json",
@@ -517,8 +520,8 @@
   },
   {
    "file": "taxa-39.json",
-   "count": 556,
-   "sha256": "46e5ea061886ef6d8fe3db588cb4b687ff48a03f6a63564a08248f2023ac92ef"
+   "count": 557,
+   "sha256": "f570f006acfaae438badaa727fb5512030f9d7b8aa964b4e61a735c8a1e9ffc9"
   }
  ]
 }

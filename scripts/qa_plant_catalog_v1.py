@@ -20,14 +20,14 @@ from build_bulk_taxon_catalog import bare  # noqa: E402
 
 CAT = ROOT / "data/plant-catalog"
 TYPES = {"wild_feeding_observation", "captive_feeding_record", "husbandry_recommendation", "nutrition", "toxicity", "wild_diet_not_detected",
-         "offered_not_eaten", "community_report", "video_observation"}
+         "offered_not_eaten", "community_report", "video_observation", "local_ecological_knowledge"}
 VERIFICATION = {"full_text_verified", "full_text_named_not_extracted", "literature_lead_not_reverified", "review_full_text_verified",
                 "community_report_unverified", "guideline_full_text_verified", "video_observation_unverified", "abstract_checked",
                 "full_text_auto_extracted", "reviewed_source_record"}
 COMMUNITY = {"community_report_unverified", "video_observation_unverified"}
 CHECKED = {"full_text_verified", "full_text_named_not_extracted", "review_full_text_verified", "guideline_full_text_verified",
            "reviewed_source_record"}
-RESEARCH = {"evidence_checked_in_full_text", "evidence_auto_extracted", "evidence_leads_only", "community_reports_only", "reviewed_not_feeding_evidence", "no_record_found"}
+RESEARCH = {"interview_report_in_full_text", "evidence_checked_in_full_text", "evidence_auto_extracted", "evidence_leads_only", "community_reports_only", "reviewed_not_feeding_evidence", "no_record_found"}
 NUTRITION_BASIS = {"dry_matter", "as_fed", "unstated"}
 NAME_BASIS = {"gbif_synonym", "orthographic_variant"}
 from build_plant_catalog_v1 import P1_HELD_CLAIMS, HANGUL, source_id  # noqa: E402
@@ -86,17 +86,20 @@ for r in records:
             errors.append(f"{r['id']}: internal id {e['source']} shown as the source citation")
         if not e.get("study"):
             errors.append(f"{r['id']}: evidence item without a study id")
+        if e["type"] == "local_ecological_knowledge" and not (e.get("context") == "interview" and e.get("source_class") == "peer_reviewed" and e.get("verification") == "reviewed_source_record" and e.get("method") and e.get("finding")):
+            errors.append(f"{r['id']}: interview record lacks clear provenance or context")
         if e["type"] == "nutrition" and not ((e.get("nutrition") or {}).get("basis") in NUTRITION_BASIS and e["nutrition"].get("part")):
             errors.append(f"{r['id']}: nutrition record without plant part and dry-matter/as-fed basis")
         if e["type"] == "toxicity" and not ((e.get("toxicity") or {}).get("test_animal") and e["toxicity"].get("conditions")):
             errors.append(f"{r['id']}: toxicity record without test animal and conditions")
     research = r.get("research") or {}
-    expect_status = ("evidence_checked_in_full_text" if any(e["verification"] in CHECKED for e in r["feeding_evidence"])
+    expect_status = ("evidence_checked_in_full_text" if any(e["verification"] in CHECKED and e["type"] != "local_ecological_knowledge" for e in r["feeding_evidence"])
+                     else "interview_report_in_full_text" if any(e["type"] == "local_ecological_knowledge" and e["verification"] in CHECKED for e in r["feeding_evidence"])
                      else "evidence_auto_extracted" if any(e["verification"] == "full_text_auto_extracted" for e in r["feeding_evidence"])
                      else "evidence_leads_only" if any(e["verification"] not in COMMUNITY for e in r["feeding_evidence"])
                      else "community_reports_only" if r["feeding_evidence"] else None)
     if research.get("status") not in RESEARCH or not research.get("corpus") or \
-            (expect_status and research["status"] != expect_status) or (not expect_status and research["status"] in ("evidence_checked_in_full_text", "evidence_auto_extracted", "evidence_leads_only", "community_reports_only")):
+            (expect_status and research["status"] != expect_status) or (not expect_status and research["status"] in ("interview_report_in_full_text", "evidence_checked_in_full_text", "evidence_auto_extracted", "evidence_leads_only", "community_reports_only")):
         errors.append(f"{r['id']}: research status missing or inconsistent with the evidence")
     for lang in ("en", "ko"):
         for n in r["common_names"][lang]:
@@ -118,6 +121,8 @@ for f in batch_files:
             errors.append(f"{f.name}: record {x['reported_name']} lacks a typed, sourced study")
         if not re.fullmatch(r"[A-Z][a-z-]+ [a-z][a-z-]+", x["reported_name"]):
             errors.append(f"{f.name}: record name {x['reported_name']} is not a binomial")
+        if x["type"] == "local_ecological_knowledge" and not (x.get("context") == "interview" and x.get("verification") == "reviewed_source_record" and s and s.get("source_class") == "peer_reviewed"):
+            errors.append(f"{f.name}: interview record {x['reported_name']} lacks explicit peer-reviewed interview provenance")
         if (x["verification"] in COMMUNITY or x["type"] in ("community_report", "video_observation")) and x.get("identification") != "binomial_in_source":
             errors.append(f"{f.name}: community or video record {x['reported_name']} linked without a scientific name printed in the source")
         if (x["verification"] in COMMUNITY) != (x["type"] in ("community_report", "video_observation")):
