@@ -1,10 +1,10 @@
 {
  "schema_version": "1.0",
  "batch": "reviewed",
- "built": "2026-12-29",
+ "built": "2026-12-31",
  "corpus": {
   "id": "reviewed-records",
-  "searched": "2026-12-29",
+  "searched": "2026-12-31",
   "summary": {
    "ko": "검토자가 원문을 읽고 승인한 기록입니다.",
    "en": "Records approved by a reviewer who read the original."
@@ -73,6 +73,18 @@
    "context": "wild",
    "study_id": "ferreiro_arias_2026_aride",
    "read": "AI reviewer read original main text; mixed-method limitations retained; not a safety grade",
+   "collected_by": "reviewed-import"
+  },
+  {
+   "source_key": "reviewed_harapan2025_sundaic",
+   "citation": "Harapan, T. S., Ong, L., Agung, A. P., Rafia, R., Tjong, D. H., Novarino, W., & Campos-Arceiz, A. (2025, online). A Slow and Underappreciated Forest Megafauna: Food Habits, Movements, and Multiscale Habitat Preferences of Critically Endangered Sundaic Giant Tortoises (Manouria emys emys). Integrative Zoology. DOI: 10.1111/1749-4877.12965.",
+   "url": "https://doi.org/10.1111/1749-4877.12965",
+   "language": "en",
+   "source_class": "peer_reviewed",
+   "tortoise_taxon": "Manouria emys emys",
+   "context": "wild",
+   "study_id": "harapan_2025_sundaic",
+   "read": "AI reviewer read original Methods, Table 1 and Discussion; wild direct observation separated from interview and casual captive trials; no safety grade",
    "collected_by": "reviewed-import"
   }
  ],
@@ -1079,6 +1091,94 @@
    "method": {
     "ko": "세이셸 아리데섬에 재도입된 자유 생활 알다브라육지거북 10마리. 2019년 2~3월 34일간 187시간 관찰; 직접 관찰, 분변 식물 DNA 분석 및 분변 씨앗 회수 자료를 네트워크별로 결합했습니다.",
     "en": "Ten free-ranging reintroduced Aldabra giant tortoises on Aride Island, Seychelles; 187 hours over 34 days in February–March 2019. Networks combine focal observations, fecal plant DNA, and recovered seeds as applicable."
+   }
+  },
+  {
+   "source_key": "reviewed_harapan2025_sundaic",
+   "reported_name": "Artocarpus integer",
+   "tortoise": "Manouria emys emys",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1 (DO; fruit and seed swallowing); Methods 2.2.1",
+   "plant_part": {
+    "ko": "열매(씨앗을 삼킨 기록 포함)",
+    "en": "Fruit (seed swallowing reported)"
+   },
+   "finding": {
+    "ko": "순다육지거북이 야생에서 이 식물의 열매를 먹고 씨앗을 삼키는 모습이 직접 관찰됐습니다. 표 1은 이 종의 씨앗 배설까지 확인한 기록은 아닙니다. 다른 육지거북 종의 급여 안전성, 사육 시 적정량·빈도 및 다른 식물 부위의 안전성은 검증되지 않았습니다.",
+    "en": "Sundaic giant tortoises were directly observed eating the fruit and swallowing seeds in the field. Table 1 does not document seed defecation for this species. This does not establish feeding safety for other tortoises, captive amounts or frequency, or safety of other plant parts."
+   },
+   "reviewer": "ChatGPT (AI original-source review requested by the repository owner, 2026-12-31)",
+   "method": {
+    "ko": "인도네시아 서수마트라의 산림 연구지에서 추적한 순다육지거북 4마리의 섭식 행동을 7개월간 31일, 약 280시간 직접 관찰했습니다. 말레이반도 주민 인터뷰 자료는 이 기록에 포함하지 않았습니다.",
+    "en": "Direct feeding observations of four tracked Sundaic giant tortoises at a forest research site in West Sumatra, Indonesia: 31 days, about 280 hours over seven months. Interviews in Peninsular Malaysia are not included in this record."
+   }
+  },
+  {
+   "source_key": "reviewed_harapan2025_sundaic",
+   "reported_name": "Ficus racemosa",
+   "tortoise": "Manouria emys emys",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1 (DO; fruit and seed swallowing); Methods 2.2.1",
+   "plant_part": {
+    "ko": "열매(씨앗을 삼킨 기록 포함)",
+    "en": "Fruit (seed swallowing reported)"
+   },
+   "finding": {
+    "ko": "순다육지거북이 야생에서 이 식물의 열매를 먹고 씨앗을 삼키는 모습이 직접 관찰됐습니다. 표 1은 이 종의 씨앗 배설까지 확인한 기록은 아닙니다. 다른 육지거북 종의 급여 안전성, 사육 시 적정량·빈도 및 다른 식물 부위의 안전성은 검증되지 않았습니다.",
+    "en": "Sundaic giant tortoises were directly observed eating the fruit and swallowing seeds in the field. Table 1 does not document seed defecation for this species. This does not establish feeding safety for other tortoises, captive amounts or frequency, or safety of other plant parts."
+   },
+   "reviewer": "ChatGPT (AI original-source review requested by the repository owner, 2026-12-31)",
+   "method": {
+    "ko": "인도네시아 서수마트라의 산림 연구지에서 추적한 순다육지거북 4마리의 섭식 행동을 7개월간 31일, 약 280시간 직접 관찰했습니다. 말레이반도 주민 인터뷰 자료는 이 기록에 포함하지 않았습니다.",
+    "en": "Direct feeding observations of four tracked Sundaic giant tortoises at a forest research site in West Sumatra, Indonesia: 31 days, about 280 hours over seven months. Interviews in Peninsular Malaysia are not included in this record."
+   }
+  },
+  {
+   "source_key": "reviewed_harapan2025_sundaic",
+   "reported_name": "Artocarpus integer",
+   "tortoise": "Manouria emys emys",
+   "type": "captive_feeding_record",
+   "verification": "reviewed_source_record",
+   "context": "captive",
+   "locator": "Discussion 4.1 (casual captive feeding trials; Video S1 cited in text)",
+   "plant_part": {
+    "ko": "씨앗(삼킨 뒤 배설; 급여 형태 미상)",
+    "en": "Seeds (swallowed and defecated; preparation unspecified)"
+   },
+   "finding": {
+    "ko": "연구진의 비공식 사육 급여 시험에서 순다육지거북이 이 식물의 씨앗을 삼킨 뒤 배설할 수 있음이 보고됐습니다. 장기 안전성, 적정량·빈도 또는 다른 육지거북의 급여 적합성을 확인한 시험이 아닙니다.",
+    "en": "The authors report that Sundaic giant tortoises swallowed and defecated the seeds in casual captive feeding trials. The trials did not establish long-term safety, suitable portions or frequency, or suitability for other tortoise species."
+   },
+   "reviewer": "ChatGPT (AI original-source review requested by the repository owner, 2026-12-31)",
+   "method": {
+    "ko": "논의 절에 보고된 비공식 사육 급여 시험. 시험 개체 수, 급여량, 기간 및 안전성 평가 방법은 해당 설명에 제시되지 않았습니다.",
+    "en": "Casual feeding trials in captivity, reported in the Discussion. Sample size, amounts, duration and safety assessment methods are not specified in the passage."
+   }
+  },
+  {
+   "source_key": "reviewed_harapan2025_sundaic",
+   "reported_name": "Durio zibethinus",
+   "tortoise": "Manouria emys emys",
+   "type": "captive_feeding_record",
+   "verification": "reviewed_source_record",
+   "context": "captive",
+   "locator": "Discussion 4.1 (casual captive feeding trials; Video S1 cited in text)",
+   "plant_part": {
+    "ko": "씨앗(삼킨 뒤 배설; 급여 형태 미상)",
+    "en": "Seeds (swallowed and defecated; preparation unspecified)"
+   },
+   "finding": {
+    "ko": "연구진의 비공식 사육 급여 시험에서 순다육지거북이 이 식물의 씨앗을 삼킨 뒤 배설할 수 있음이 보고됐습니다. 장기 안전성, 적정량·빈도 또는 다른 육지거북의 급여 적합성을 확인한 시험이 아닙니다.",
+    "en": "The authors report that Sundaic giant tortoises swallowed and defecated the seeds in casual captive feeding trials. The trials did not establish long-term safety, suitable portions or frequency, or suitability for other tortoise species."
+   },
+   "reviewer": "ChatGPT (AI original-source review requested by the repository owner, 2026-12-31)",
+   "method": {
+    "ko": "논의 절에 보고된 비공식 사육 급여 시험. 시험 개체 수, 급여량, 기간 및 안전성 평가 방법은 해당 설명에 제시되지 않았습니다.",
+    "en": "Casual feeding trials in captivity, reported in the Discussion. Sample size, amounts, duration and safety assessment methods are not specified in the passage."
    }
   }
  ],
