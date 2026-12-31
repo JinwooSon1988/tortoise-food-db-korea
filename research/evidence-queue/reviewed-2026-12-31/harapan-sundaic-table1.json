@@ -4,7 +4,7 @@
  "doi": "10.1111/1749-4877.12965",
  "citation": "Harapan, T. S., Ong, L., Agung, A. P., Rafia, R., Tjong, D. H., Novarino, W., & Campos-Arceiz, A. (2025, online). A Slow and Underappreciated Forest Megafauna: Food Habits, Movements, and Multiscale Habitat Preferences of Critically Endangered Sundaic Giant Tortoises (Manouria emys emys). Integrative Zoology. DOI: 10.1111/1749-4877.12965.",
  "checked": "2026-12-31",
- "scope": "Manouria emys emys only; no assignment of feeding grade. DO is direct observation; LEK is local ecological knowledge interview; do not present LEK as direct research observation.",
+ "scope": "Manouria emys emys only; no assignment of feeding grade. DO is direct observation; LEK is local ecological knowledge interview, linked separately from direct observation.",
  "methods": {
   "DO": "Direct feeding observations of four tracked Sundaic giant tortoises at a forest research site in West Sumatra, Indonesia: 31 days, about 280 hours over seven months. Interviews in Peninsular Malaysia are not included in this record.",
   "LEK": "12 interview groups (21 participants) from Jahai and Temiar communities of Peninsular Malaysia; interview testimony, not direct field observation by authors.",
@@ -19,9 +19,9 @@
    ],
    "method": "DO",
    "seed_handling_reported": [],
-   "status": "held_taxonomy_review",
-   "taxon_id": null,
-   "notes": "No exact match in current bulk catalog; confirm accepted GBIF backbone identity and check reviewed-plant overlap."
+   "status": "linked_direct_observation",
+   "taxon_id": "gbif:5613834",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; source records DO. No safety verdict."
   },
   {
    "row": 2,
@@ -31,9 +31,9 @@
    ],
    "method": "DO",
    "seed_handling_reported": [],
-   "status": "held_taxonomy_review",
-   "taxon_id": null,
-   "notes": "No exact match in current bulk catalog; confirm accepted GBIF backbone identity and check reviewed-plant overlap."
+   "status": "linked_direct_observation",
+   "taxon_id": "gbif:8688934",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; source records DO. No safety verdict."
   },
   {
    "row": 3,
@@ -47,7 +47,7 @@
    "seed_handling_reported": [],
    "status": "held_taxonomy_review",
    "taxon_id": null,
-   "notes": "No exact match in current bulk catalog; confirm accepted GBIF backbone identity and check reviewed-plant overlap."
+   "notes": "source spelling or homonym requires manual taxonomic review; held rather than inferred."
   },
   {
    "row": 4,
@@ -59,9 +59,9 @@
    ],
    "method": "DO",
    "seed_handling_reported": [],
-   "status": "held_taxonomy_review",
-   "taxon_id": null,
-   "notes": "No exact match in current bulk catalog; confirm accepted GBIF backbone identity and check reviewed-plant overlap."
+   "status": "linked_direct_observation",
+   "taxon_id": "gbif:5330776",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; source records DO. No safety verdict."
   },
   {
    "row": 5,
@@ -73,7 +73,7 @@
    "seed_handling_reported": [],
    "status": "held_genus_only",
    "taxon_id": null,
-   "notes": "Species unspecified in table; no arbitrary species assignment."
+   "notes": "species unspecified in original; held rather than inferred."
   },
   {
    "row": 6,
@@ -85,7 +85,7 @@
    "seed_handling_reported": [],
    "status": "held_taxonomy_review",
    "taxon_id": null,
-   "notes": "No exact match in current bulk catalog; confirm accepted GBIF backbone identity and check reviewed-plant overlap."
+   "notes": "source spelling or homonym requires manual taxonomic review; held rather than inferred."
   },
   {
    "row": 7,
@@ -95,9 +95,9 @@
    ],
    "method": "DO",
    "seed_handling_reported": [],
-   "status": "held_taxonomy_review",
-   "taxon_id": null,
-   "notes": "No exact match in current bulk catalog; confirm accepted GBIF backbone identity and check reviewed-plant overlap."
+   "status": "linked_direct_observation",
+   "taxon_id": "gbif:5301704",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; source records DO. No safety verdict."
   },
   {
    "row": 8,
@@ -109,9 +109,9 @@
    "seed_handling_reported": [
     "swallowed"
    ],
-   "status": "held_taxonomy_review",
-   "taxon_id": null,
-   "notes": "No exact match in current bulk catalog; confirm accepted GBIF backbone identity and check reviewed-plant overlap."
+   "status": "linked_direct_observation",
+   "taxon_id": "gbif:2868323",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; source records DO. No safety verdict."
   },
   {
    "row": 9,
@@ -121,9 +121,9 @@
    ],
    "method": "LEK",
    "seed_handling_reported": [],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:7479360",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 10,
@@ -133,9 +133,9 @@
    ],
    "method": "LEK",
    "seed_handling_reported": [],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:3659898",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 11,
@@ -145,9 +145,9 @@
    ],
    "method": "LEK",
    "seed_handling_reported": [],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:3190527",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 12,
@@ -157,9 +157,9 @@
    ],
    "method": "LEK",
    "seed_handling_reported": [],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:3154179",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 13,
@@ -169,9 +169,9 @@
    ],
    "method": "LEK",
    "seed_handling_reported": [],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:3157637",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 14,
@@ -182,9 +182,9 @@
    ],
    "method": "DO",
    "seed_handling_reported": [],
-   "status": "held_taxonomy_review",
-   "taxon_id": null,
-   "notes": "No exact match in current bulk catalog; confirm accepted GBIF backbone identity and check reviewed-plant overlap."
+   "status": "linked_direct_observation",
+   "taxon_id": "gbif:4157182",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; source records DO. No safety verdict."
   },
   {
    "row": 15,
@@ -194,9 +194,9 @@
    ],
    "method": "LEK",
    "seed_handling_reported": [],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:7330405",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 16,
@@ -206,9 +206,9 @@
    ],
    "method": "LEK",
    "seed_handling_reported": [],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:3714626",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 17,
@@ -218,9 +218,9 @@
    ],
    "method": "LEK",
    "seed_handling_reported": [],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:8397536",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 18,
@@ -230,9 +230,9 @@
    ],
    "method": "LEK",
    "seed_handling_reported": [],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:3063658",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 19,
@@ -244,7 +244,7 @@
    "seed_handling_reported": [],
    "status": "held_taxonomy_review",
    "taxon_id": null,
-   "notes": "No exact match in current bulk catalog; confirm accepted GBIF backbone identity and check reviewed-plant overlap."
+   "notes": "source spelling or homonym requires manual taxonomic review; held rather than inferred."
   },
   {
    "row": 20,
@@ -256,7 +256,7 @@
    "seed_handling_reported": [],
    "status": "held_interview_classification",
    "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "notes": "competing same-name species match; held rather than inferred."
   },
   {
    "row": 21,
@@ -268,9 +268,9 @@
    "seed_handling_reported": [
     "swallowed"
    ],
-   "status": "held_taxonomy_review",
-   "taxon_id": null,
-   "notes": "No exact match in current bulk catalog; confirm accepted GBIF backbone identity and check reviewed-plant overlap."
+   "status": "linked_direct_observation",
+   "taxon_id": "gbif:4073136",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; source records DO. No safety verdict."
   },
   {
    "row": 22,
@@ -283,9 +283,9 @@
     "swallowed",
     "defecated"
    ],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:4260174",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 23,
@@ -297,9 +297,9 @@
    "seed_handling_reported": [
     "swallowed"
    ],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:5597755",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 24,
@@ -311,9 +311,9 @@
    "seed_handling_reported": [
     "swallowed"
    ],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:3850934",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 25,
@@ -327,7 +327,7 @@
    ],
    "status": "held_interview_classification",
    "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "notes": "source spelling or homonym requires manual taxonomic review; held rather than inferred."
   },
   {
    "row": 26,
@@ -339,9 +339,9 @@
    "seed_handling_reported": [
     "swallowed"
    ],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:3851341",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 27,
@@ -367,9 +367,9 @@
    "seed_handling_reported": [
     "swallowed"
    ],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:3764827",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 29,
@@ -381,9 +381,9 @@
    "seed_handling_reported": [
     "swallowed"
    ],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:7776286",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 30,
@@ -397,7 +397,7 @@
    ],
    "status": "held_interview_classification",
    "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "notes": "competing same-name species match; held rather than inferred."
   },
   {
    "row": 31,
@@ -425,7 +425,7 @@
    ],
    "status": "held_genus_only",
    "taxon_id": null,
-   "notes": "Species unspecified in table; no arbitrary species assignment."
+   "notes": "species unspecified in original; held rather than inferred."
   },
   {
    "row": 33,
@@ -438,9 +438,9 @@
     "swallowed",
     "defecated"
    ],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:5570919",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 34,
@@ -453,9 +453,9 @@
     "swallowed",
     "defecated"
    ],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:5570055",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 35,
@@ -468,9 +468,9 @@
     "swallowed",
     "defecated"
    ],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:7262383",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 36,
@@ -483,9 +483,9 @@
     "swallowed",
     "defecated"
    ],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:5572617",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 37,
@@ -495,9 +495,9 @@
    ],
    "method": "LEK",
    "seed_handling_reported": [],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:5564979",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 38,
@@ -507,9 +507,9 @@
    ],
    "method": "LEK",
    "seed_handling_reported": [],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:3182357",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   },
   {
    "row": 39,
@@ -521,7 +521,7 @@
    "seed_handling_reported": [],
    "status": "held_genus_only",
    "taxon_id": null,
-   "notes": "Species unspecified in table; no arbitrary species assignment."
+   "notes": "species unspecified in original; held rather than inferred."
   },
   {
    "row": 40,
@@ -533,9 +533,9 @@
    "seed_handling_reported": [
     "swallowed"
    ],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "Keep interview evidence separate from direct observations; verify species identity and add an explicit interview evidence presentation before release."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:5577338",
+   "notes": "Exact accepted GBIF Backbone species confirmed via official name match and detail API; separate peer-reviewed LEK interview report, not direct observation or safety verdict."
   }
  ],
  "additional_captive_trials": [
@@ -575,5 +575,13 @@
    "candidate": "Walsura pinnata",
    "status": "held; punctuation variant and interview classification"
   }
- ]
+ ],
+ "taxonomy_resolution": {
+  "checked": "2026-12-31",
+  "official_api": "https://api.gbif.org/v1/species/",
+  "audit": "harapan-gbif-resolution-20261231.json",
+  "accepted_proposals": 29,
+  "new_taxa": 28,
+  "workflow_url": "https://github.com/JinwooSon1988/tortoise-food-db-korea/actions/runs/52953446787"
+ }
 }

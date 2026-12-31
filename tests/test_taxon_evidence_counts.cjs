@@ -19,7 +19,7 @@ function render(lang, evidence, pending=[], leads=[]) {
   const document = {documentElement:{lang},head:{appendChild(x){return x;}},getElementById:node,querySelector:node,createElement:()=>({})};
   const window = {addEventListener(){}};
   vm.runInNewContext(script,{window,document,location:{origin:'https://example.com',pathname:'/taxon/',href:'https://example.com/taxon/'},console,URLSearchParams});
-  window.testRender({id:'gbif:123',scientific:'Testus plantus',feeding_evidence:evidence,research:{status:'evidence_checked_in_full_text',corpus:'reviewed-records'}},pending,leads);
+  window.testRender({id:'gbif:123',scientific:'Testus plantus',feeding_evidence:evidence,research:{status:evidence.length&&evidence.every(e=>e.type==='local_ecological_knowledge')?'interview_report_in_full_text':'evidence_checked_in_full_text',corpus:'reviewed-records'}},pending,leads);
   return node('view').innerHTML;
 }
 const wild={type:'wild_feeding_observation',verification:'reviewed_source_record',tortoise:'Testudo graeca',source:'Example',study:'same',reported_name:'Testus plantus'};
@@ -126,3 +126,15 @@ console.log('PASS: real catalog nutrition, toxicity, research classification and
   assert.ok(!only.includes('id="literature-leads-h"'),'empty candidate panel hidden');
  }
  console.log('PASS: checked DOI deduplicated, distinct/abstract-only leads retained, Korean and English counts agree.');
+
+ // A peer-reviewed interview is neither a direct feeding observation nor a safety verdict.
+ const interview={...wild,type:'local_ecological_knowledge',context:'interview',finding:{ko:'인터뷰 진술이며 직접 관찰 아님',en:'Interview testimony, not direct observation'},method:{ko:'주민 인터뷰',en:'Resident interviews'}};
+ for(const lang of ['en','ko']){
+  const markup=render(lang,[interview]);
+  stat(markup,lang==='en'?'Wild and captive feeding records':'야생·사육 섭식 기록',lang==='en'?'0 records':'0건');
+  stat(markup,lang==='en'?'Local interview reports':'현지 주민 인터뷰 보고',lang==='en'?'1 record':'1건');
+  assert.ok(markup.includes(lang==='en'?'Original interview report checked (not direct observation)':'원문 확인 · 인터뷰 진술 (직접 관찰 아님)'));
+  assert.ok(markup.includes(lang==='en'?'Feeding safety not established':'급여 안전성 미확정'));
+  assert.ok(markup.includes(lang==='en'?'Interview reports checked in the original (not direct observations)':'원문 확인: 현지 주민 인터뷰 보고 (직접 관찰 아님)'));
+ }
+ console.log('PASS: local interview reports retain provenance and are excluded from wild/captive counts.');

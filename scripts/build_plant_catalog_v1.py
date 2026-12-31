@@ -65,7 +65,7 @@ def p1_held_claims():
 
 
 P1_HELD_CLAIMS = p1_held_claims()
-EVIDENCE_TYPES = ("wild_feeding_observation", "captive_feeding_record", "husbandry_recommendation", "nutrition", "toxicity")
+EVIDENCE_TYPES = ("wild_feeding_observation", "captive_feeding_record", "local_ecological_knowledge", "husbandry_recommendation", "nutrition", "toxicity")
 BATCH_DIR = "data/catalog-evidence"
 
 
@@ -234,8 +234,10 @@ def resolve(n, m):
 
 
 def research_status(evidence, rejected):
-    if any(e["verification"] in CHECKED_LEVELS for e in evidence):
+    if any(e["verification"] in CHECKED_LEVELS and e["type"] != "local_ecological_knowledge" for e in evidence):
         return "evidence_checked_in_full_text"
+    if any(e["type"] == "local_ecological_knowledge" and e["verification"] in CHECKED_LEVELS for e in evidence):
+        return "interview_report_in_full_text"
     if any(e["verification"] in AUTO_LEVELS for e in evidence):
         return "evidence_auto_extracted"
     if any(e["verification"] not in COMMUNITY_LEVELS for e in evidence):
@@ -416,6 +418,7 @@ def main():
                  "evidence_auto_extracted": "feeding records found automatically in an open full text and re-found verbatim; not yet read by a person",
                  "evidence_leads_only": "only literature leads not yet rechecked in the original",
                  "community_reports_only": "only keeper, community or video reports (a reference, not verified research)",
+                 "interview_report_in_full_text": "peer-reviewed local ecological knowledge interview report read in the original; not direct observation or verified consumption",
                  "reviewed_not_feeding_evidence": "named in a tortoise paper that was read, but not as food (e.g. habitat or plant availability)",
                  "no_record_found": "no feeding record found in the searched corpus; this is not a safety or toxicity finding"},
              "shards": meta}

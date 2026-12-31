@@ -104,15 +104,29 @@ for i in issues.values():
 
 page = (ROOT / "all-plants/index.html").read_text(encoding="utf-8")
 for needle in ("data/feeding_pending_site_v1.json", "ledger?.site_feeding_pending",
-               "v==='feeding_pending'?r.feedingRecordPending", "feedingRecordPending:feedingIds.has(t.taxon_id)",
+               "const effectiveVerdict=r=>r.feedingRecordPending?'feeding_pending':r.verdict", "(!v||effectiveVerdict(r)===v)", "feedingRecordPending:feedingIds.has(t.taxon_id)",
                "'Feeding records found (under review)'", "'급여 기록 있음 (검증 중)'", "function feedHTML(r)",
                "'원문 보기 ↗'", "'Open the original ↗'"):
     if needle not in page:
         errors.append("all-plants/index.html missing: " + needle)
+# The live catalog now uses one native details element, not the old nested div/details markup.
+# Keep the ordering check fail-closed, but validate the current accessible structure.
 f = page[page.index("function feedHTML(r)"):page.index("function emptyHTML(){")]
-ret, body = f[f.index("return '<div class=\"feedrec\""):], f[f.index("const body="):]
-if not (ret.index("feedsum") < ret.index("<details>") < ret.index("+body+") and body.index("<dl>") < body.index("feedsrc")):
-    errors.append("feeding record block is not ordered summary -> details -> original link")
+ret_start = f.find("return '<details class=\"feedrec\"")
+body_start = f.find("const body=")
+ret = f[ret_start:] if ret_start >= 0 else ""
+body = f[body_start:] if body_start >= 0 else ""
+ret_parts = [ret.find(x) for x in ("<summary>", "</summary>", "feedsum", "+body+", "</details>")]
+body_parts = [body.find(x) for x in ("<dl>", "feedsrc", "href=")]
+if not (all(x >= 0 for x in ret_parts + body_parts)
+        and ret_parts == sorted(ret_parts) and body_parts == sorted(body_parts)):
+    errors.append("feeding record block is not ordered accessible summary -> evidence details -> original link")
+# Interview evidence is available but must not count as a directly observed feeding record.
+feed_types = re.search(r"const feedTypes=new Set\(\[([^\]]+)\]\)", page)
+if not feed_types or "local_ecological_knowledge" in feed_types.group(1):
+    errors.append("interview testimony leaked into direct/feed-record filter")
+if "item.hasInterviewEvidence=" not in page or "Local interview report (not direct observation)" not in page:
+    errors.append("interview provenance is not displayed in the catalog")
 if "plant_feeding_evidence_links.json" in page:
     errors.append("catalog still derives feeding_pending from unverified links")
 en = (ROOT / "en/all-plants/index.html").read_text(encoding="utf-8")
