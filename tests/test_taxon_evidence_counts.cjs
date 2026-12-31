@@ -9,8 +9,8 @@ const match = html.match(/<script>\s*([\s\S]*?)<\/script>/);
 assert.ok(match, 'inline taxon renderer exists');
 const boot = /boot\(\)\.catch\(err=>\{console\.error\('Plant detail initialization failed:',err\);state='error';render\(\)\}\);/;
 assert.ok(boot.test(match[1]), 'instrument only the final boot call');
-const script = match[1].replace(boot, 'window.testRender=(record,pendingRecords)=>{rec=record;pending={[record.id]:pendingRecords};state="done";render();};');
-function render(lang, evidence, pending=[]) {
+const script = match[1].replace(boot, 'window.testRender=(record,pendingRecords,leads)=>{rec=record;pending={[record.id]:pendingRecords};researchLeads={[record.id]:{literature_leads:leads}};state="done";render();};');
+function render(lang, evidence, pending=[], leads=[]) {
   const nodes = new Map();
   function node(key) {
     if (!nodes.has(key)) nodes.set(key, {innerHTML:'',textContent:'',addEventListener(){},querySelector(){return null;}});
@@ -19,7 +19,7 @@ function render(lang, evidence, pending=[]) {
   const document = {documentElement:{lang},head:{appendChild(x){return x;}},getElementById:node,querySelector:node,createElement:()=>({})};
   const window = {addEventListener(){}};
   vm.runInNewContext(script,{window,document,location:{origin:'https://example.com',pathname:'/taxon/',href:'https://example.com/taxon/'},console,URLSearchParams});
-  window.testRender({id:'gbif:123',scientific:'Testus plantus',feeding_evidence:evidence},pending);
+  window.testRender({id:'gbif:123',scientific:'Testus plantus',feeding_evidence:evidence,research:{status:'evidence_checked_in_full_text',corpus:'reviewed-records'}},pending,leads);
   return node('view').innerHTML;
 }
 const wild={type:'wild_feeding_observation',verification:'reviewed_source_record',tortoise:'Testudo graeca',source:'Example',study:'same',reported_name:'Testus plantus'};
@@ -110,3 +110,19 @@ assert.ok(s.includes('Original source checked and reviewed'));
 assert.ok(s.includes('No linked nutrient analysis'));
 assert.ok(!s.includes('class="panel risk-notice"'));
 console.log('PASS: real catalog nutrition, toxicity, research classification and bilingual summary.');
+
+ // A source already checked for this taxon cannot also appear as an unreviewed lead.
+ const reviewedDOI={...wild,url:'https://doi.org/10.1111/1749-4877.12965'};
+ const duplicate={title:'Already reviewed source',url:'http://dx.doi.org/10.1111/1749-4877.12965?utm_source=example'};
+ const distinct={title:'Separate unreviewed source',url:'https://doi.org/10.1111/1749-4877.55555'};
+ const abstract={...captive,url:distinct.url};
+ for(const lang of ['en','ko']){
+  const result=render(lang,[reviewedDOI,{...reviewedDOI,type:'captive_feeding_record'},abstract],[],[duplicate,distinct]);
+  assert.ok(!result.includes(duplicate.title),'checked DOI must not reappear as unreviewed');
+  assert.ok(result.includes(distinct.title),'abstract-only source still needs review');
+  assert.ok(result.includes(lang==='ko'?'추가 문헌 검색 결과 (1)':'Additional literature search results (1)'));
+  assert.ok(result.includes(lang==='ko'?'추가 문헌 검색 후보 1건':'There are 1 additional literature search hits'));
+  const only=render(lang,[reviewedDOI],[],[duplicate]);
+  assert.ok(!only.includes('id="literature-leads-h"'),'empty candidate panel hidden');
+ }
+ console.log('PASS: checked DOI deduplicated, distinct/abstract-only leads retained, Korean and English counts agree.');

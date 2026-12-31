@@ -182,8 +182,20 @@ function batch002HTML(r){
  }).join('');
  return '<section class="panel"><h2>'+T('추가 출처 자료 (Batch 002)','Additional source records (Batch 002)')+' ('+items.length+')</h2><p class="note">'+T('원문에 기재된 정확한 식물 학명으로만 연결했습니다. 섭식 관찰, 사육지침, 커뮤니티 기록은 근거 수준이 다르며 이 목록만으로 안전성이나 권장 급여량을 판단하지 않습니다.','Matched only exact scientific plant names printed in the sources. Observations, guidelines and community reports have different evidence strength; these records alone do not establish safety or recommended amounts.')+'</p>'+lines+(items.length>50?'<p>'+T('표시 상한 50건','Showing first 50 records')+'</p>':'')+'</section>';
 }
-function researchLeadHTML(r){
+// An exact matching source already checked for this plant belongs in evidence, not the unreviewed queue.
+function literatureSourceIdentity(value){
+ const raw=String(value||'').trim();
+ const doi=raw.match(/^https?:\/\/(?:dx\.)?doi\.org\/(10\.[0-9]{4,9}\/[^?#]+)(?:[?#].*)?$/i);
+ if(doi){try{return 'doi:'+decodeURIComponent(doi[1]).toLowerCase()}catch(_){return 'doi:'+doi[1].toLowerCase()}}
+ return /^https?:\/\//i.test(raw)?raw.replace(/#.*$/,''):'';
+}
+function unreviewedLiteratureLeads(r){
  const entries=(researchLeads[r.id]||{}).literature_leads||[];
+ const checkedSources=new Set((r.feeding_evidence||[]).filter(x=>CHECKED.includes(x.verification)).map(x=>literatureSourceIdentity(x.url)).filter(Boolean));
+ return entries.filter(x=>!checkedSources.has(literatureSourceIdentity(x.url)));
+}
+function researchLeadHTML(r){
+ const entries=unreviewedLiteratureLeads(r);
  if(!entries.length)return '';
  const related=/(tortoise|testudo|gopherus|chelonoidis|geochelone|agrionemys|astrochelys|aldabrachelys|kinixys|malacochersus|homopus|psammobates|stigmochelys|manouria|indotestudo|hermann.?s|herbivor|grazing|forag|feeding ecology|dietary|food plant)/i;
  const species=String(r.scientific||'').trim().toLowerCase();
@@ -244,7 +256,7 @@ function render(){const view=$('view');const nl=$('navlist');if(nl)nl.textConten
  const pendingReview=feed.length;
  const linkedCount=ev.length+feed.length;
  const rs=r.research&&RS[r.research.status],cor=(corpus||[]).find(c=>!c.summary),more=(corpus||[]).filter(c=>c.summary);
- const leadCount=((researchLeads[r.id]||{}).literature_leads||[]).length;
+ const leadCount=unreviewedLiteratureLeads(r).length;
  const research=rs?'<section class="panel" aria-labelledby="rs-h"><h2 id="rs-h">'+T('조사 현황','Research status')+'</h2><p><b>'+esc(en()?rs[1]:rs[0])+'</b></p>'+
  (leadCount?'<p class="note">'+T('추가 문헌 검색 후보 '+leadCount+'건이 연결되어 있습니다. 아직 원문에서 육지거북 섭식 근거가 확인된 것은 아니므로 기존 조사 상태 및 급여 판정은 변경되지 않습니다.','There are '+leadCount+' additional literature search hits. These have not been verified as tortoise feeding evidence, so the original research status and feeding verdict remain unchanged.')+'</p>':'')+
  (cor?'<p class="note">'+T('조사 범위: '+esc(cor.searched)+' 기준 Europe PMC·OpenAlex 오픈액세스 문헌 검색, 원문 '+((cor.full_texts_read_by_machine||{}).europe_pmc_jats_xml+(cor.full_texts_read_by_machine||{}).openalex_open_access_pdf)+'편을 기계로 선별한 뒤 거북 식성 논문은 사람이 원문을 확인.'+(more.length?'':' 유료 논문·도서·사육자 커뮤니티는 아직 포함되지 않았습니다.'),
