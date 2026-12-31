@@ -1,0 +1,27 @@
+name: GBIF evidence queue resolution
+on:
+  pull_request:
+    paths:
+      - 'scripts/resolve_gbif_evidence_queue.py'
+      - 'tests/test_gbif_evidence_resolution.py'
+      - 'research/evidence-queue/reviewed-2026-12-31/harapan-sundaic-table1.json'
+      - '.github/workflows/gbif-evidence-resolution.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check resolver safeguards
+        run: python -m unittest discover -s tests -p test_gbif_evidence_resolution.py
+      - name: Retrieve official GBIF taxon candidates
+        run: python scripts/resolve_gbif_evidence_queue.py --workers 6 --output research-output/harapan-gbif-review.json
+      - name: Retain research results
+        uses: actions/upload-artifact@v4
+        with:
+          name: harapan-gbif-review
+          path: research-output/harapan-gbif-review.json
+          retention-days: 30
