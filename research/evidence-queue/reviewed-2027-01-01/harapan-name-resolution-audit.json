@@ -1,0 +1,200 @@
+{
+ "schema_version": "1.0",
+ "checked": "2027-01-01",
+ "study": "harapan_2025_sundaic",
+ "doi": "10.1111/1749-4877.12965",
+ "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13362274/",
+ "prior_gbif_audit": "research/evidence-queue/reviewed-2026-12-31/harapan-gbif-resolution-20261231.json",
+ "scope": "Source-row-specific reviewed mappings only. Context-based identification is not specimen verification, a safety verdict, or a general-purpose synonym rule. Genus-only observations remain held.",
+ "resolved": [
+  {
+   "row": 3,
+   "reported_name": "Alocasia macrorrhiza",
+   "context": "wild",
+   "basis": "spelling",
+   "accepted": "Alocasia macrorrhizos",
+   "authorship": "(L.) G.Don",
+   "taxon_key": 5329904,
+   "identification_sources": [
+    "https://powo.science.kew.org/taxon/60444565-2",
+    "https://biorepo.neonscience.org/portal/taxa/index.php?taxon=5130",
+    "https://www.gbif.org/species/5329904"
+   ],
+   "note": {
+    "ko": "GBIF와 Kew는 Alocasia macrorrhizos를 인정하며 NEON 표본 데이터베이스는 원문 철자를 철자 변이로 명시합니다.",
+    "en": "GBIF and Kew accept A. macrorrhizos; the NEON specimen portal explicitly lists A. macrorrhiza as an orthographic variant."
+   },
+   "gbif_alternatives": [
+    {
+     "usageKey": 7803965,
+     "acceptedUsageKey": 5329904,
+     "canonicalName": "Alocasia macrorrhizos",
+     "scientificName": "Alocasia macrorrhizos (L.) Schott",
+     "rank": "SPECIES",
+     "status": "SYNONYM",
+     "matchType": "EXACT",
+     "confidence": 100,
+     "kingdom": "Plantae",
+     "family": "Araceae",
+     "order": "Alismatales",
+     "genus": "Alocasia",
+     "note": "Similarity: name=110; authorship=0; kingdom=10; rank=6; status=0; score=126"
+    }
+   ]
+  },
+  {
+   "row": 6,
+   "reported_name": "Rhapidophora korthalsii",
+   "context": "wild",
+   "basis": "spelling",
+   "accepted": "Rhaphidophora korthalsii",
+   "authorship": "Schott",
+   "taxon_key": 5329733,
+   "identification_sources": [
+    "https://powo.science.kew.org/taxon/88513-1",
+    "https://www.gbif.org/species/5329733"
+   ],
+   "note": {
+    "ko": "원문 속명에서 h가 빠진 표기를 그대로 보존했습니다. GBIF와 Kew의 인정 학명 및 수마트라 분포를 대조했습니다.",
+    "en": "The source omits an h in the genus. The accepted spelling and Sumatran distribution agree with GBIF and Kew."
+   },
+   "gbif_alternatives": []
+  },
+  {
+   "row": 19,
+   "reported_name": "Cyrtandra pendula",
+   "context": "wild",
+   "basis": "geographic_homonym",
+   "accepted": "Cyrtandra pendula",
+   "authorship": "Blume",
+   "taxon_key": 5589488,
+   "identification_sources": [
+    "https://powo.science.kew.org/taxon/379835-1",
+    "https://powo.science.kew.org/taxon/379289-1",
+    "https://www.gbif.org/species/5589488"
+   ],
+   "note": {
+    "ko": "수마트라 현장 관찰과 Kew 분포를 대조해 Blume의 종으로 연결했습니다. 동명이명 Nadeaud는 타히티 분포의 다른 종에 해당합니다. 원문에는 명명자가 없어 지리적 문맥에 따른 동정입니다.",
+    "en": "The Sumatran field context supports C. pendula Blume (Kew: Sumatra); the Nadeaud homonym refers to a Tahitian taxon. The paper omits authorship, so this is a context-based identification."
+   },
+   "gbif_alternatives": [
+    {
+     "usageKey": 7683608,
+     "acceptedUsageKey": 5589408,
+     "canonicalName": "Cyrtandra pendula",
+     "scientificName": "Cyrtandra pendula Nadeaud",
+     "rank": "SPECIES",
+     "status": "SYNONYM",
+     "matchType": "EXACT",
+     "confidence": 54,
+     "kingdom": "Plantae",
+     "family": "Gesneriaceae",
+     "order": "Lamiales",
+     "genus": "Cyrtandra",
+     "note": "Similarity: name=110; authorship=-72; kingdom=10; rank=6; status=0; score=54"
+    }
+   ]
+  },
+  {
+   "row": 20,
+   "reported_name": "Irvingia malayana",
+   "context": "interview",
+   "basis": "accepted_author",
+   "accepted": "Irvingia malayana",
+   "authorship": "Oliv. ex A.W.Benn.",
+   "taxon_key": 5380959,
+   "identification_sources": [
+    "https://powo.science.kew.org/taxon/813775-1",
+    "https://www.gbif.org/species/5380959"
+   ],
+   "note": {
+    "ko": "GBIF의 명명자 불확실 데이터와 달리 Kew는 Oliv. ex A.W.Benn.의 종을 인정하며 말레이반도 분포를 확인합니다.",
+    "en": "Kew accepts Irvingia malayana Oliv. ex A.W.Benn. and lists Malaya; the competing GBIF entry has doubtful status, not an independently accepted species."
+   },
+   "gbif_alternatives": [
+    {
+     "usageKey": 7778854,
+     "canonicalName": "Irvingia malayana",
+     "scientificName": "Irvingia malayana Oliver, 1890",
+     "rank": "SPECIES",
+     "status": "DOUBTFUL",
+     "matchType": "EXACT",
+     "confidence": 99,
+     "kingdom": "Plantae",
+     "family": "Irvingiaceae",
+     "order": "Malpighiales",
+     "genus": "Irvingia",
+     "note": "Similarity: name=110; authorship=0; kingdom=10; rank=6; status=-5; score=121"
+    }
+   ]
+  },
+  {
+   "row": 25,
+   "reported_name": "Walsura. pinnata",
+   "context": "interview",
+   "basis": "punctuation",
+   "accepted": "Walsura pinnata",
+   "authorship": "Hassk.",
+   "taxon_key": 3851390,
+   "identification_sources": [
+    "https://powo.science.kew.org/taxon/579940-1",
+    "https://www.gbif.org/species/3851390"
+   ],
+   "note": {
+    "ko": "원문 속명 뒤 마침표를 보존했습니다. GBIF와 Kew에서 인정 학명 Walsura pinnata 및 말레이반도 분포를 확인했습니다.",
+    "en": "The period after the genus in the source is preserved; GBIF and Kew agree on Walsura pinnata, which Kew records in Malaya."
+   },
+   "gbif_alternatives": []
+  },
+  {
+   "row": 30,
+   "reported_name": "Artocarpus elasticus",
+   "context": "interview",
+   "basis": "accepted_author",
+   "accepted": "Artocarpus elasticus",
+   "authorship": "Reinw. ex Blume",
+   "taxon_key": 7425575,
+   "identification_sources": [
+    "https://powo.science.kew.org/taxon/850378-1",
+    "https://www.gbif.org/species/7425575"
+   ],
+   "note": {
+    "ko": "Kew는 Reinw. ex Blume의 종을 인정하며 말레이반도 분포를 확인합니다. GBIF의 Reinw. 단독 명명자 항목은 불확실 상태입니다.",
+    "en": "Kew accepts Artocarpus elasticus Reinw. ex Blume and lists Malaya; the alternate Reinw. entry in GBIF is doubtful, not an independently accepted species."
+   },
+   "gbif_alternatives": [
+    {
+     "usageKey": 2984578,
+     "canonicalName": "Artocarpus elasticus",
+     "scientificName": "Artocarpus elasticus Reinw.",
+     "rank": "SPECIES",
+     "status": "DOUBTFUL",
+     "matchType": "EXACT",
+     "confidence": 99,
+     "kingdom": "Plantae",
+     "family": "Moraceae",
+     "order": "Rosales",
+     "genus": "Artocarpus",
+     "note": "Similarity: name=110; authorship=0; kingdom=10; rank=6; status=-5; score=121"
+    }
+   ]
+  }
+ ],
+ "held": [
+  {
+   "row": 5,
+   "reported_name": "Homalomena sp.",
+   "reason": "No species-level name printed; do not infer species."
+  },
+  {
+   "row": 32,
+   "reported_name": "Ficus sp.",
+   "reason": "No species-level name printed; do not infer species."
+  },
+  {
+   "row": 39,
+   "reported_name": "Piper sp.",
+   "reason": "No species-level name printed; do not infer species."
+  }
+ ]
+}

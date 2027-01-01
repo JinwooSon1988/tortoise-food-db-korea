@@ -94,7 +94,7 @@ function evHTML(x){const L=en()?'en':'ko',NR=T('원문 미기재','Not reported 
  const c=CTX[x.context],nr=x.name_resolution,sc=SC[x.source_class],nu=x.nutrition,tx=x.toxicity;
  return '<div class="ev"><p><b>'+esc(x.tortoise||'')+'</b><span class="tag">'+esc(v)+'</span>'+(c?'<span class="tag">'+esc(en()?c[1]:c[0])+'</span>':'')+(sc?'<span class="tag">'+esc(en()?sc[1]:sc[0])+'</span>':'')+'</p>'+
  '<p>'+T('원문 표기','Name in the source')+': <i lang="la">'+esc(x.reported_name)+'</i></p>'+
- (nr?'<p class="note">'+(nr.basis==='gbif_synonym'?T('GBIF에서 이 종의 동의어로 처리되는 이름이라 이 종에 연결했습니다.','GBIF treats this name as a synonym of this species, so it is linked here.'):T('철자 변이(어미 차이)로 이 종에 연결했습니다.','Linked here as a spelling variant (ending only).'))+'</p>':'')+
+ (x.identity_review?'<p class="note">'+T('학명 확인: ','Scientific name review: ')+esc(locText(x.identity_review.note))+'</p>':(nr?'<p class="note">'+(nr.basis==='gbif_synonym'?T('GBIF에서 이 종의 동의어로 처리되는 이름이라 이 종에 연결했습니다.','GBIF treats this name as a synonym of this species, so it is linked here.'):T('철자 변이(어미 차이)로 이 종에 연결했습니다.','Linked here as a spelling variant (ending only).'))+'</p>':''))+
  (x.type==='local_ecological_knowledge'?'<p class="note">'+T('연구진이 직접 관찰한 섭식이 아니라 논문에 수록된 주민 인터뷰 보고입니다.','This is interview testimony reported in the paper, not a feeding observation by the researchers.')+'</p>':'')+(x.finding?'<p>'+esc(x.finding[L])+'</p>':'')+
  (x.method?'<p>'+T('조사 방법','Method')+': '+esc(x.method[L])+'</p>':'')+
  (x.outcome||x.platform?'<p>'+(x.platform?T('게시 위치','Posted on')+': '+esc(x.platform)+(x.outcome?' · ':''):'')+(x.outcome?esc((OUT[x.outcome]||[x.outcome,x.outcome])[en()?1:0]):'')+'</p>':'')+

@@ -1,10 +1,10 @@
 {
  "schema_version": "1.0",
  "batch": "reviewed",
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "corpus": {
   "id": "reviewed-records",
-  "searched": "2026-12-31",
+  "searched": "2027-01-01",
   "summary": {
    "ko": "검토자가 원문을 읽고 승인한 기록입니다.",
    "en": "Records approved by a reviewer who read the original."
@@ -1817,6 +1817,186 @@
    "method": {
     "ko": "말레이반도 자하이(Jahai)·테미아르(Temiar) 지역 공동체의 주민 21명(12개 인터뷰 그룹)에게 식물 열매 섭식과 씨앗 처리에 관해 문의한 현지 생태 지식(LEK) 조사입니다. 연구진의 직접 관찰과는 별개이며, 이 식물에 답한 주민 수 및 관찰 횟수는 원문 표에서 식물별로 제시되지 않았습니다.",
     "en": "Local ecological knowledge (LEK) interviews about fruit consumption and seed handling with 21 residents in 12 interview groups from Jahai and Temiar communities of Peninsular Malaysia. This is separate from researchers' direct observations; plant-specific respondent and observation counts are not given in the table."
+   }
+  },
+  {
+   "source_key": "reviewed_harapan2025_sundaic",
+   "reported_name": "Alocasia macrorrhiza",
+   "tortoise": "Manouria emys emys",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, DO (direct observation); Methods 2.2.1",
+   "plant_part": {
+    "ko": "잎·새순·꽃",
+    "en": "Leaves, Shoots, Flowers"
+   },
+   "finding": {
+    "ko": "순다육지거북이 산림에서 이 식물의 잎·새순·꽃을 먹는 모습이 직접 관찰됐습니다. 이 기록은 다른 부위·다른 육지거북 종의 급여 안전성이나 사육 시 적정량·빈도를 입증하지 않습니다.",
+    "en": "Sundaic giant tortoises were directly observed consuming leaves, shoots, flowers in the forest. This does not establish safety of other parts, other tortoise species, or captive portions and frequency."
+   },
+   "reviewer": "ChatGPT (AI original-source and Kew/GBIF taxonomic review requested by repository owner, 2027-01-01)",
+   "method": {
+    "ko": "인도네시아 서수마트라의 산림 연구지에서 추적한 순다육지거북 4마리의 섭식 행동을 7개월간 31일, 약 280시간 직접 관찰했습니다. 말레이반도 주민 인터뷰 자료는 이 기록에 포함하지 않았습니다.",
+    "en": "Direct feeding observations of four tracked Sundaic giant tortoises at a forest research site in West Sumatra, Indonesia: 31 days, about 280 hours over seven months. Interviews in Peninsular Malaysia are not included in this record."
+   },
+   "identity_review": {
+    "audit": "research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json",
+    "row": 3,
+    "note": {
+     "ko": "GBIF와 Kew는 Alocasia macrorrhizos를 인정하며 NEON 표본 데이터베이스는 원문 철자를 철자 변이로 명시합니다.",
+     "en": "GBIF and Kew accept A. macrorrhizos; the NEON specimen portal explicitly lists A. macrorrhiza as an orthographic variant."
+    }
+   }
+  },
+  {
+   "source_key": "reviewed_harapan2025_sundaic",
+   "reported_name": "Rhapidophora korthalsii",
+   "tortoise": "Manouria emys emys",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, DO (direct observation); Methods 2.2.1",
+   "plant_part": {
+    "ko": "잎",
+    "en": "Leaves"
+   },
+   "finding": {
+    "ko": "순다육지거북이 산림에서 이 식물의 잎을 먹는 모습이 직접 관찰됐습니다. 이 기록은 다른 부위·다른 육지거북 종의 급여 안전성이나 사육 시 적정량·빈도를 입증하지 않습니다.",
+    "en": "Sundaic giant tortoises were directly observed consuming leaves in the forest. This does not establish safety of other parts, other tortoise species, or captive portions and frequency."
+   },
+   "reviewer": "ChatGPT (AI original-source and Kew/GBIF taxonomic review requested by repository owner, 2027-01-01)",
+   "method": {
+    "ko": "인도네시아 서수마트라의 산림 연구지에서 추적한 순다육지거북 4마리의 섭식 행동을 7개월간 31일, 약 280시간 직접 관찰했습니다. 말레이반도 주민 인터뷰 자료는 이 기록에 포함하지 않았습니다.",
+    "en": "Direct feeding observations of four tracked Sundaic giant tortoises at a forest research site in West Sumatra, Indonesia: 31 days, about 280 hours over seven months. Interviews in Peninsular Malaysia are not included in this record."
+   },
+   "identity_review": {
+    "audit": "research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json",
+    "row": 6,
+    "note": {
+     "ko": "원문 속명에서 h가 빠진 표기를 그대로 보존했습니다. GBIF와 Kew의 인정 학명 및 수마트라 분포를 대조했습니다.",
+     "en": "The source omits an h in the genus. The accepted spelling and Sumatran distribution agree with GBIF and Kew."
+    }
+   }
+  },
+  {
+   "source_key": "reviewed_harapan2025_sundaic",
+   "reported_name": "Cyrtandra pendula",
+   "tortoise": "Manouria emys emys",
+   "type": "wild_feeding_observation",
+   "verification": "reviewed_source_record",
+   "context": "wild",
+   "locator": "Table 1, DO (direct observation); Methods 2.2.1",
+   "plant_part": {
+    "ko": "꽃",
+    "en": "Flowers"
+   },
+   "finding": {
+    "ko": "순다육지거북이 산림에서 이 식물의 꽃을 먹는 모습이 직접 관찰됐습니다. 이 기록은 다른 부위·다른 육지거북 종의 급여 안전성이나 사육 시 적정량·빈도를 입증하지 않습니다.",
+    "en": "Sundaic giant tortoises were directly observed consuming flowers in the forest. This does not establish safety of other parts, other tortoise species, or captive portions and frequency."
+   },
+   "reviewer": "ChatGPT (AI original-source and Kew/GBIF taxonomic review requested by repository owner, 2027-01-01)",
+   "method": {
+    "ko": "인도네시아 서수마트라의 산림 연구지에서 추적한 순다육지거북 4마리의 섭식 행동을 7개월간 31일, 약 280시간 직접 관찰했습니다. 말레이반도 주민 인터뷰 자료는 이 기록에 포함하지 않았습니다.",
+    "en": "Direct feeding observations of four tracked Sundaic giant tortoises at a forest research site in West Sumatra, Indonesia: 31 days, about 280 hours over seven months. Interviews in Peninsular Malaysia are not included in this record."
+   },
+   "identity_review": {
+    "audit": "research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json",
+    "row": 19,
+    "note": {
+     "ko": "수마트라 현장 관찰과 Kew 분포를 대조해 Blume의 종으로 연결했습니다. 동명이명 Nadeaud는 타히티 분포의 다른 종에 해당합니다. 원문에는 명명자가 없어 지리적 문맥에 따른 동정입니다.",
+     "en": "The Sumatran field context supports C. pendula Blume (Kew: Sumatra); the Nadeaud homonym refers to a Tahitian taxon. The paper omits authorship, so this is a context-based identification."
+    }
+   }
+  },
+  {
+   "source_key": "reviewed_harapan2025_sundaic",
+   "reported_name": "Irvingia malayana",
+   "tortoise": "Manouria emys emys",
+   "type": "local_ecological_knowledge",
+   "verification": "reviewed_source_record",
+   "context": "interview",
+   "locator": "Table 1, LEK (local ecological knowledge interviews); Methods 2.2.1",
+   "plant_part": {
+    "ko": "열매",
+    "en": "Fruit"
+   },
+   "finding": {
+    "ko": "현지 주민 인터뷰에서 순다육지거북이 이 식물의 열매를 먹는다고 보고됐습니다. 연구진의 직접 관찰이 아니며 급여 안전성과 적정량·빈도를 입증하지 않습니다.",
+    "en": "Local residents reported consumption of the fruit by Sundaic giant tortoises. This is interview testimony, not a direct observation by researchers; it does not establish feeding safety, portions or frequency."
+   },
+   "reviewer": "ChatGPT (AI original-source and Kew/GBIF taxonomic review requested by repository owner, 2027-01-01)",
+   "method": {
+    "ko": "말레이반도 자하이(Jahai)·테미아르(Temiar) 지역 공동체의 주민 21명(12개 인터뷰 그룹)에게 식물 열매 섭식과 씨앗 처리에 관해 문의한 현지 생태 지식(LEK) 조사입니다. 연구진의 직접 관찰과는 별개이며, 이 식물에 답한 주민 수 및 관찰 횟수는 원문 표에서 식물별로 제시되지 않았습니다.",
+    "en": "Local ecological knowledge (LEK) interviews about fruit consumption and seed handling with 21 residents in 12 interview groups from Jahai and Temiar communities of Peninsular Malaysia. This is separate from researchers' direct observations; plant-specific respondent and observation counts are not given in the table."
+   },
+   "identity_review": {
+    "audit": "research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json",
+    "row": 20,
+    "note": {
+     "ko": "GBIF의 명명자 불확실 데이터와 달리 Kew는 Oliv. ex A.W.Benn.의 종을 인정하며 말레이반도 분포를 확인합니다.",
+     "en": "Kew accepts Irvingia malayana Oliv. ex A.W.Benn. and lists Malaya; the competing GBIF entry has doubtful status, not an independently accepted species."
+    }
+   }
+  },
+  {
+   "source_key": "reviewed_harapan2025_sundaic",
+   "reported_name": "Walsura. pinnata",
+   "tortoise": "Manouria emys emys",
+   "type": "local_ecological_knowledge",
+   "verification": "reviewed_source_record",
+   "context": "interview",
+   "locator": "Table 1, LEK (local ecological knowledge interviews); Methods 2.2.1",
+   "plant_part": {
+    "ko": "열매(씨앗을 삼킨 기록 포함)",
+    "en": "Fruit (seed swallowing reported)"
+   },
+   "finding": {
+    "ko": "현지 주민 인터뷰에서 순다육지거북이 이 식물의 열매를 먹는다고 보고됐습니다. 씨앗을 삼킨다는 보고도 있었으나 배설까지 확인한 기록은 아닙니다. 연구진의 직접 관찰이 아니며 급여 안전성과 적정량·빈도를 입증하지 않습니다.",
+    "en": "Local residents reported consumption of the fruit by Sundaic giant tortoises. Seed swallowing was also reported; seed defecation was not documented for this plant in Table 1. This is interview testimony, not a direct observation by researchers; it does not establish feeding safety, portions or frequency."
+   },
+   "reviewer": "ChatGPT (AI original-source and Kew/GBIF taxonomic review requested by repository owner, 2027-01-01)",
+   "method": {
+    "ko": "말레이반도 자하이(Jahai)·테미아르(Temiar) 지역 공동체의 주민 21명(12개 인터뷰 그룹)에게 식물 열매 섭식과 씨앗 처리에 관해 문의한 현지 생태 지식(LEK) 조사입니다. 연구진의 직접 관찰과는 별개이며, 이 식물에 답한 주민 수 및 관찰 횟수는 원문 표에서 식물별로 제시되지 않았습니다.",
+    "en": "Local ecological knowledge (LEK) interviews about fruit consumption and seed handling with 21 residents in 12 interview groups from Jahai and Temiar communities of Peninsular Malaysia. This is separate from researchers' direct observations; plant-specific respondent and observation counts are not given in the table."
+   },
+   "identity_review": {
+    "audit": "research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json",
+    "row": 25,
+    "note": {
+     "ko": "원문 속명 뒤 마침표를 보존했습니다. GBIF와 Kew에서 인정 학명 Walsura pinnata 및 말레이반도 분포를 확인했습니다.",
+     "en": "The period after the genus in the source is preserved; GBIF and Kew agree on Walsura pinnata, which Kew records in Malaya."
+    }
+   }
+  },
+  {
+   "source_key": "reviewed_harapan2025_sundaic",
+   "reported_name": "Artocarpus elasticus",
+   "tortoise": "Manouria emys emys",
+   "type": "local_ecological_knowledge",
+   "verification": "reviewed_source_record",
+   "context": "interview",
+   "locator": "Table 1, LEK (local ecological knowledge interviews); Methods 2.2.1",
+   "plant_part": {
+    "ko": "열매(씨앗을 삼킨 기록 포함)",
+    "en": "Fruit (seed swallowing reported)"
+   },
+   "finding": {
+    "ko": "현지 주민 인터뷰에서 순다육지거북이 이 식물의 열매를 먹는다고 보고됐습니다. 씨앗을 삼킨다는 보고도 있었으나 배설까지 확인한 기록은 아닙니다. 연구진의 직접 관찰이 아니며 급여 안전성과 적정량·빈도를 입증하지 않습니다.",
+    "en": "Local residents reported consumption of the fruit by Sundaic giant tortoises. Seed swallowing was also reported; seed defecation was not documented for this plant in Table 1. This is interview testimony, not a direct observation by researchers; it does not establish feeding safety, portions or frequency."
+   },
+   "reviewer": "ChatGPT (AI original-source and Kew/GBIF taxonomic review requested by repository owner, 2027-01-01)",
+   "method": {
+    "ko": "말레이반도 자하이(Jahai)·테미아르(Temiar) 지역 공동체의 주민 21명(12개 인터뷰 그룹)에게 식물 열매 섭식과 씨앗 처리에 관해 문의한 현지 생태 지식(LEK) 조사입니다. 연구진의 직접 관찰과는 별개이며, 이 식물에 답한 주민 수 및 관찰 횟수는 원문 표에서 식물별로 제시되지 않았습니다.",
+    "en": "Local ecological knowledge (LEK) interviews about fruit consumption and seed handling with 21 residents in 12 interview groups from Jahai and Temiar communities of Peninsular Malaysia. This is separate from researchers' direct observations; plant-specific respondent and observation counts are not given in the table."
+   },
+   "identity_review": {
+    "audit": "research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json",
+    "row": 30,
+    "note": {
+     "ko": "Kew는 Reinw. ex Blume의 종을 인정하며 말레이반도 분포를 확인합니다. GBIF의 Reinw. 단독 명명자 항목은 불확실 상태입니다.",
+     "en": "Kew accepts Artocarpus elasticus Reinw. ex Blume and lists Malaya; the alternate Reinw. entry in GBIF is doubtful, not an independently accepted species."
+    }
    }
   }
  ],

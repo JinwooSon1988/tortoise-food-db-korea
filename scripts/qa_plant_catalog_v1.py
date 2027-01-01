@@ -29,8 +29,8 @@ CHECKED = {"full_text_verified", "full_text_named_not_extracted", "review_full_t
            "reviewed_source_record"}
 RESEARCH = {"interview_report_in_full_text", "evidence_checked_in_full_text", "evidence_auto_extracted", "evidence_leads_only", "community_reports_only", "reviewed_not_feeding_evidence", "no_record_found"}
 NUTRITION_BASIS = {"dry_matter", "as_fed", "unstated"}
-NAME_BASIS = {"gbif_synonym", "orthographic_variant"}
-from build_plant_catalog_v1 import P1_HELD_CLAIMS, HANGUL, source_id  # noqa: E402
+NAME_BASIS = {"gbif_synonym", "orthographic_variant", "reviewed_source_spelling"}
+from build_plant_catalog_v1 import P1_HELD_CLAIMS, HANGUL, source_id, reviewed_identity  # noqa: E402
 errors = []
 load = lambda p: json.loads(Path(p).read_text(encoding="utf-8"))
 
@@ -77,6 +77,14 @@ for r in records:
         if (e["reported_name"], source_id(e.get("url"))) in P1_HELD_CLAIMS:
             errors.append(f"{r['id']}: evidence from a P1-held claim {e['reported_name']} ({e.get('url')})")
         nr = e.get("name_resolution")
+        try:
+            ir = reviewed_identity(e["reported_name"], e)
+            if ir and (ir["accepted"] != r["scientific"] or ir["taxon_key"] != key or ir["authorship"] != r["authorship"]):
+                errors.append(f"{r['id']}: reviewed identity disagrees with published taxonomy")
+            if nr and nr.get("basis") == "reviewed_source_spelling" and (not ir or nr.get("gbif_usage_key") != key):
+                errors.append(f"{r['id']}: spelling resolution lacks matching source-specific audit")
+        except (ValueError, KeyError, TypeError, OSError) as exc:
+            errors.append(f"{r['id']}: invalid reviewed identity: {exc}")
         if e["reported_name"] != r["scientific"] and not (nr and nr.get("basis") in NAME_BASIS and nr.get("reported") == e["reported_name"]
                                                         and nr.get("accepted") == r["scientific"]):
             errors.append(f"{r['id']}: evidence reported as {e['reported_name']} linked to {r['scientific']}")
@@ -119,7 +127,13 @@ for f in batch_files:
         s = src.get(x["source_key"])
         if not s or not s.get("citation") or not s.get("url") or not s.get("study_id") or x["type"] not in TYPES or x["verification"] not in VERIFICATION:
             errors.append(f"{f.name}: record {x['reported_name']} lacks a typed, sourced study")
-        if not re.fullmatch(r"[A-Z][a-z-]+ [a-z][a-z-]+", x["reported_name"]):
+        ir = None
+        if x.get("identity_review") and s:
+            try:
+                ir = reviewed_identity(x["reported_name"], dict(x, study=s["study_id"], url=s["url"], context=x.get("context") or s.get("context")))
+            except (ValueError, KeyError, TypeError, OSError) as exc:
+                errors.append(f"{f.name}: invalid reviewed identity: {exc}")
+        if not re.fullmatch(r"[A-Z][a-z-]+ [a-z][a-z-]+", x["reported_name"]) and not (ir and ir["basis"] == "punctuation"):
             errors.append(f"{f.name}: record name {x['reported_name']} is not a binomial")
         if x["type"] == "local_ecological_knowledge" and not (x.get("context") == "interview" and x.get("verification") == "reviewed_source_record" and s and s.get("source_class") == "peer_reviewed"):
             errors.append(f"{f.name}: interview record {x['reported_name']} lacks explicit peer-reviewed interview provenance")
