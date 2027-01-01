@@ -180,7 +180,7 @@ def evidence_sources():
             for k in ("source_class", "language"):
                 if s.get(k):
                     item[k] = s[k]
-            for k in ("nutrition", "toxicity", "identification", "outcome", "platform"):
+            for k in ("nutrition", "toxicity", "identification", "outcome", "platform", "identity_review"):
                 if r.get(k):
                     item[k] = r[k]
             items.append((r["reported_name"], item))
@@ -205,6 +205,31 @@ def evidence_sources():
             sid = source_id(it.get("url"))
             it["source"] = cited.get(sid) or (("DOI " + sid[4:]) if sid.startswith("doi:") else it.get("url") or it["study"])
     return items
+
+
+def reviewed_identity(name, item):
+    """Validate an explicit source-row-specific mapping; never apply a reviewed spelling to other sources."""
+    meta = item.get("identity_review")
+    if not meta:
+        return None
+    path = meta.get("audit", "")
+    if not re.fullmatch(r"research/evidence-queue/reviewed-\d{4}-\d{2}-\d{2}/[a-z0-9-]+-audit\.json", path):
+        raise ValueError("Invalid name-resolution audit path")
+    audit = load(path)
+    rows = [r for r in audit["resolved"] if r["row"] == meta.get("row")]
+    if len(rows) != 1:
+        raise ValueError("Missing or duplicate reviewed identity row")
+    row = rows[0]
+    if (audit["study"] != item.get("study") or source_id(audit["doi"]) != source_id(item.get("url"))
+            or row["reported_name"] != name or row["context"] != item.get("context")
+            or item.get("verification") != "reviewed_source_record" or row["note"] != meta.get("note")
+            or not re.fullmatch(r"[A-Z][a-z-]+ [a-z][a-z-]+", row["accepted"])
+            or not isinstance(row["taxon_key"], int) or row["taxon_key"] <= 0
+            or row["basis"] not in ("spelling", "punctuation", "geographic_homonym", "accepted_author")
+            or not any(u.startswith("https://powo.science.kew.org/") for u in row["identification_sources"])
+            or f"https://www.gbif.org/species/{row['taxon_key']}" not in row["identification_sources"]):
+        raise ValueError(f"Invalid or mis-scoped reviewed identity: {name}")
+    return row
 
 
 def orthographic_variant(a, b):
@@ -282,17 +307,28 @@ def main():
     batches = [load(str(p.relative_to(ROOT))) for p in batch_files()]
     rejected_names = {n for b in batches for x in b.get("reviewed_not_feeding_evidence", []) for n in x["names"]}
     binomial = lambda n: re.fullmatch(r"[A-Z][a-z]+ [a-z][a-z-]+", n)
-    match = gbif_match({n for n, _ in ev if binomial(n)} | {n for n in rejected_names if binomial(n)}, a.gbif_dir / "evidence_match.json")
+    match = gbif_match({n for n, item in ev if binomial(n) and not item.get("identity_review")} | {n for n in rejected_names if binomial(n)}, a.gbif_dir / "evidence_match.json")
     ev_by_key, ev_unlinked, resolved_by = {}, Counter(), Counter()
     for n, item in ev:
         if (n, source_id(item.get("url"))) in P1_HELD_CLAIMS:
             ev_unlinked["p1_identity_hold"] += 1; continue
-        key, basis = resolve(n, match.get(n) or {})
+        reviewed = reviewed_identity(n, item)
+        if reviewed:
+            key = str(reviewed["taxon_key"])
+            basis = "reviewed_source_spelling" if n != reviewed["accepted"] else None
+            g = species.get(key)
+            if g and (g.get("canonicalName") != reviewed["accepted"] or
+                      g.get("authorship") != reviewed["authorship"] or
+                      g.get("taxonomicStatus") != "ACCEPTED" or g.get("rank") != "SPECIES" or
+                      g.get("kingdom") != "Plantae"):
+                raise ValueError(f"Reviewed identity no longer agrees with GBIF: {n}")
+        else:
+            key, basis = resolve(n, match.get(n) or {})
         if key is None:
             ev_unlinked["no_exact_accepted_gbif_species"] += 1; continue
         item = dict(item, reported_name=n)
         if basis:
-            item["name_resolution"] = {"basis": basis, "reported": n, "gbif_usage_key": (match[n] or {}).get("usageKey")}
+            item["name_resolution"] = {"basis": basis, "reported": n, "gbif_usage_key": reviewed["taxon_key"] if reviewed else (match[n] or {}).get("usageKey")}
             resolved_by[basis] += 1
         lst = ev_by_key.setdefault(key, [])
         if item not in lst:

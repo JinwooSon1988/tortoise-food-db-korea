@@ -45,9 +45,17 @@
    ],
    "method": "DO",
    "seed_handling_reported": [],
-   "status": "held_taxonomy_review",
-   "taxon_id": null,
-   "notes": "source spelling or homonym requires manual taxonomic review; held rather than inferred."
+   "status": "linked_direct_observation",
+   "taxon_id": "gbif:5329904",
+   "notes": "Source-specific reviewed name resolution; see research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json row 3. No safety verdict.",
+   "identity_review": {
+    "audit": "research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json",
+    "row": 3,
+    "note": {
+     "ko": "GBIF와 Kew는 Alocasia macrorrhizos를 인정하며 NEON 표본 데이터베이스는 원문 철자를 철자 변이로 명시합니다.",
+     "en": "GBIF and Kew accept A. macrorrhizos; the NEON specimen portal explicitly lists A. macrorrhiza as an orthographic variant."
+    }
+   }
   },
   {
    "row": 4,
@@ -83,9 +91,17 @@
    ],
    "method": "DO",
    "seed_handling_reported": [],
-   "status": "held_taxonomy_review",
-   "taxon_id": null,
-   "notes": "source spelling or homonym requires manual taxonomic review; held rather than inferred."
+   "status": "linked_direct_observation",
+   "taxon_id": "gbif:5329733",
+   "notes": "Source-specific reviewed name resolution; see research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json row 6. No safety verdict.",
+   "identity_review": {
+    "audit": "research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json",
+    "row": 6,
+    "note": {
+     "ko": "원문 속명에서 h가 빠진 표기를 그대로 보존했습니다. GBIF와 Kew의 인정 학명 및 수마트라 분포를 대조했습니다.",
+     "en": "The source omits an h in the genus. The accepted spelling and Sumatran distribution agree with GBIF and Kew."
+    }
+   }
   },
   {
    "row": 7,
@@ -242,9 +258,17 @@
    ],
    "method": "DO",
    "seed_handling_reported": [],
-   "status": "held_taxonomy_review",
-   "taxon_id": null,
-   "notes": "source spelling or homonym requires manual taxonomic review; held rather than inferred."
+   "status": "linked_direct_observation",
+   "taxon_id": "gbif:5589488",
+   "notes": "Source-specific reviewed name resolution; see research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json row 19. No safety verdict.",
+   "identity_review": {
+    "audit": "research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json",
+    "row": 19,
+    "note": {
+     "ko": "수마트라 현장 관찰과 Kew 분포를 대조해 Blume의 종으로 연결했습니다. 동명이명 Nadeaud는 타히티 분포의 다른 종에 해당합니다. 원문에는 명명자가 없어 지리적 문맥에 따른 동정입니다.",
+     "en": "The Sumatran field context supports C. pendula Blume (Kew: Sumatra); the Nadeaud homonym refers to a Tahitian taxon. The paper omits authorship, so this is a context-based identification."
+    }
+   }
   },
   {
    "row": 20,
@@ -254,9 +278,17 @@
    ],
    "method": "LEK",
    "seed_handling_reported": [],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "competing same-name species match; held rather than inferred."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:5380959",
+   "notes": "Source-specific reviewed name resolution; see research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json row 20. No safety verdict.",
+   "identity_review": {
+    "audit": "research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json",
+    "row": 20,
+    "note": {
+     "ko": "GBIF의 명명자 불확실 데이터와 달리 Kew는 Oliv. ex A.W.Benn.의 종을 인정하며 말레이반도 분포를 확인합니다.",
+     "en": "Kew accepts Irvingia malayana Oliv. ex A.W.Benn. and lists Malaya; the competing GBIF entry has doubtful status, not an independently accepted species."
+    }
+   }
   },
   {
    "row": 21,
@@ -325,9 +357,17 @@
    "seed_handling_reported": [
     "swallowed"
    ],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "source spelling or homonym requires manual taxonomic review; held rather than inferred."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:3851390",
+   "notes": "Source-specific reviewed name resolution; see research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json row 25. No safety verdict.",
+   "identity_review": {
+    "audit": "research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json",
+    "row": 25,
+    "note": {
+     "ko": "원문 속명 뒤 마침표를 보존했습니다. GBIF와 Kew에서 인정 학명 Walsura pinnata 및 말레이반도 분포를 확인했습니다.",
+     "en": "The period after the genus in the source is preserved; GBIF and Kew agree on Walsura pinnata, which Kew records in Malaya."
+    }
+   }
   },
   {
    "row": 26,
@@ -395,9 +435,17 @@
    "seed_handling_reported": [
     "swallowed"
    ],
-   "status": "held_interview_classification",
-   "taxon_id": null,
-   "notes": "competing same-name species match; held rather than inferred."
+   "status": "linked_interview_report",
+   "taxon_id": "gbif:7425575",
+   "notes": "Source-specific reviewed name resolution; see research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json row 30. No safety verdict.",
+   "identity_review": {
+    "audit": "research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json",
+    "row": 30,
+    "note": {
+     "ko": "Kew는 Reinw. ex Blume의 종을 인정하며 말레이반도 분포를 확인합니다. GBIF의 Reinw. 단독 명명자 항목은 불확실 상태입니다.",
+     "en": "Kew accepts Artocarpus elasticus Reinw. ex Blume and lists Malaya; the alternate Reinw. entry in GBIF is doubtful, not an independently accepted species."
+    }
+   }
   },
   {
    "row": 31,
@@ -557,23 +605,23 @@
  "taxonomy_notes": [
   {
    "reported": "Alocasia macrorrhiza",
-   "candidate": "Alocasia macrorrhizos",
-   "status": "held; confirm orthographic resolution and reviewed-plant overlap"
+   "candidate": "Alocasia macrorrhizos (L.) G.Don",
+   "status": "resolved in research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json"
   },
   {
    "reported": "Rhapidophora korthalsii",
-   "candidate": "Rhaphidophora korthalsii",
-   "status": "held; confirm orthographic resolution and GBIF key"
+   "candidate": "Rhaphidophora korthalsii Schott",
+   "status": "resolved in research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json"
   },
   {
    "reported": "Cyrtandra pendula",
    "candidate": "Cyrtandra pendula Blume",
-   "status": "held; homonym check"
+   "status": "resolved in research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json"
   },
   {
    "reported": "Walsura. pinnata",
-   "candidate": "Walsura pinnata",
-   "status": "held; punctuation variant and interview classification"
+   "candidate": "Walsura pinnata Hassk.",
+   "status": "resolved in research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json"
   }
  ],
  "taxonomy_resolution": {
@@ -582,6 +630,12 @@
   "audit": "harapan-gbif-resolution-20261231.json",
   "accepted_proposals": 29,
   "new_taxa": 28,
-  "workflow_url": "https://github.com/JinwooSon1988/tortoise-food-db-korea/actions/runs/52953446787"
+  "workflow_url": "https://github.com/JinwooSon1988/tortoise-food-db-korea/actions/runs/52953446787",
+  "followup": {
+   "checked": "2027-01-01",
+   "audit": "research/evidence-queue/reviewed-2027-01-01/harapan-name-resolution-audit.json",
+   "resolved": 6,
+   "held_genus_only": 3
+  }
  }
 }
